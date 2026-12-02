@@ -13,7 +13,7 @@ const API = `${WEB}/api`;
 const OUT = process.argv[3] || path.join(here, 'out');
 const ALLOWED_ORIGIN = process.env.ALLOWED_ORIGIN || 'http://localhost:8080';
 const PASSWORD = process.env.DEMO_USER_PASSWORD || 'demo-2026';
-const { io } = createRequire(path.join(here, '../../apps/web/package.json'))('socket.io-client');
+const { io } = createRequire(path.join(here, '../../src/apps/web/package.json'))('socket.io-client');
 fs.mkdirSync(OUT, { recursive: true });
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));

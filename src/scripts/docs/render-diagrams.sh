@@ -8,7 +8,7 @@ set -euo pipefail
 
 FORMAT="${1:-svg}"
 VERSION=1.2024.7
-ROOT="$(cd "$(dirname "$0")/../.." && pwd)"
+ROOT="$(cd "$(dirname "$0")/../../.." && pwd)"
 CACHE="${PLANTUML_CACHE:-$HOME/.cache/ai-corp}"
 JAR="$CACHE/plantuml-$VERSION.jar"
 URL="https://repo1.maven.org/maven2/net/sourceforge/plantuml/plantuml/$VERSION/plantuml-$VERSION.jar"

@@ -16,7 +16,7 @@ import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { createRequire } from 'node:module';
 
-const root = resolve(dirname(fileURLToPath(import.meta.url)), '../..');
+const root = resolve(dirname(fileURLToPath(import.meta.url)), '../../..');
 const thesisDir = join(root, 'docs/thesis');
 const outPdf = resolve(process.argv[2] ?? join(thesisDir, 'AI-CORP-thesis.pdf'));
 const work = process.env.THESIS_WORK_DIR ?? mkdtempSync(join(tmpdir(), 'thesis-'));

@@ -1,5 +1,7 @@
 # Kịch bản demo bảo vệ luận văn (15 phút)
 
+> Từ ngày 02/12/2026, toàn bộ mã nguồn nằm trong thư mục `src/`; các lệnh dưới đây chạy trong `src/`.
+
 **Đề tài:** Design and Development of a Multi-Agent Platform for Object-Oriented Enterprise Workflow Automation
 
 Kịch bản này dùng dữ liệu demo dựng sẵn (`scripts/demo/seed-demo.mjs`) và LLM kịch bản (`scripts/demo/demo-llm.cjs`), nên mọi bước đều lặp lại được, không phụ thuộc mạng hay khóa API. Mọi con số dưới đây là số đo thật trong repo (nguồn ghi ở cột cuối của bảng *Số liệu*).
