@@ -45,7 +45,12 @@ export function createServer() {
     // createApp() already returns an Express application: mount it as is
     server.use(built);
   } else {
-    for (const [key, controller] of Object.entries((built || {}) as Record<string, any>)) {
+    const entries = Object.entries((built || {}) as Record<string, any>);
+    // When createApp() also returns services or repositories, expose only the controllers
+    const controllers = entries.some(([key]) => /Controller$/.test(key))
+      ? entries.filter(([key]) => /Controller$/.test(key))
+      : entries;
+    for (const [key, controller] of controllers) {
       if (!controller || typeof controller !== 'object') continue;
       for (const name of handlerNames(controller)) {
         const route: RouteInfo = { method: 'POST', path: `/api/${kebab(key)}/${kebab(name)}`, controller: key, handler: name };

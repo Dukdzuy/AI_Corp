@@ -4,7 +4,7 @@ import * as path from 'path';
 import { TemplateService } from '../../../src/modules/agents/services/template.service';
 import { OOADArtifactService } from '../../../src/modules/agents/services/ooad-artifact.service';
 import { ProjectWorkspace } from '../../../src/modules/workspace/project-workspace.service';
-import { PROTECTED_SKELETON_PATHS, displayName } from '../../../src/modules/agents/services/ooad-view-model';
+import { PROTECTED_SKELETON_PATHS, displayName, toPascalCase, toCamelCase, toKebabCase } from '../../../src/modules/agents/services/ooad-view-model';
 import { JestReportMapper } from '../../../src/modules/agents/services/jest-report.mapper';
 import { TestImportCheck } from '../../../src/modules/agents/services/test-import-check';
 import { DevActionStrategy } from '../../../src/modules/agents/strategies/DevActionStrategy';
@@ -212,5 +212,21 @@ describe('Findings of the second real-LLM run', () => {
     expect(report.rows[0].coverage).toBe('Failing');
     expect(report.coveragePercent).toBe(0);
     expect(TraceabilityService.qcPassed(report)).toBe(false);
+  });
+});
+
+describe('Findings of the third real-LLM run', () => {
+  it('keeps the letters of Vietnamese names in generated identifiers', () => {
+    expect(toCamelCase('Quản lý danh mục sách')).toBe('quanLyDanhMucSach');
+    expect(toPascalCase('Đăng ký mượn sách')).toBe('DangKyMuonSach');
+    expect(toKebabCase('Trả sách')).toBe('tra-sach');
+    expect(toPascalCase('Place Order')).toBe('PlaceOrder');
+  });
+
+  it('exposes only controllers as routes when createApp() also returns services', async () => {
+    const files = await new OOADArtifactService(new TemplateService(), new ProjectWorkspace(os.tmpdir()))
+      .renderSkeleton({ projectName: 'Shop', useCases: useCaseData.useCases, domainModel, architecture, patterns });
+    const server = files.find(f => f.path === 'src/server.ts')?.content || '';
+    expect(server).toContain('/Controller$/.test(key)');
   });
 });

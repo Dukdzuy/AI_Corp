@@ -16,8 +16,17 @@ import {
 // Naming helpers
 // ---------------------------------------------------------------------------
 
-function words(value: string): string[] {
+/** Removes diacritics so Vietnamese names keep their letters: "Quản lý sách" -> "Quan ly sach" */
+export function stripDiacritics(value: string): string {
   return value
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .replace(/đ/g, 'd')
+    .replace(/Đ/g, 'D');
+}
+
+function words(value: string): string[] {
+  return stripDiacritics(value)
     .replace(/([a-z0-9])([A-Z])/g, '$1 $2')
     .split(/[^A-Za-z0-9]+/)
     .filter(Boolean);
