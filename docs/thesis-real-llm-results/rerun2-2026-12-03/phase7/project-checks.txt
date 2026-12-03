@@ -1,0 +1,75 @@
+
+=== Online_Bookstore (cca51734-04a3-4102-aedb-c90ca453361f)
+npm install ok; jest 6/6 passed, 0 failed; smoke passed; UC tests 5 (0 empty); stub methods 0
+server: yes; use-case routes real 2/5; all routes real 10/21 (non-null 4), "Not implemented" 0
+       400 /api/order/handle-place-order {"customerId":"id-1","items":[{"id":"id-1","quantity":1}],"quantity":2} -> {"error":"Cannot read properties of undefined (reading 'street')"}
+       400 /api/book/handle-browse-catalogue {"category":"sample-category","searchTerm":"sample-searchTerm"} -> {"error":"No books found for criteria"}
+  REAL 200 /api/book/handle-manage-catalogue {"id":"id-1","isbn":"sample-isbn","title":"Sample title","description":"Requested by the c -> {"success":true,"bookId":"id-1","message":"Catalogue updated successfully"}
+  REAL 200 /api/book/handle-update-stock-levels {"bookId":"id-1","quantity":2} -> {"success":true,"bookId":"id-1","newStockQuantity":2,"message":"Stock quantity updated"}
+       400 /api/order/handle-cancel-order {"orderId":"id-1"} -> {"error":"Order exists in system check failed: Order not found"}
+       400 /api/order-service/place-order {"customerId":"id-1","items":[{"id":"id-1","quantity":1}],"quantity":2,"shippingAddress":" -> {"error":"All address fields are required"}
+  REAL 200 /api/book-repository/save {"id":"id-1","isbn":"sample-isbn","title":"Sample title","description":"Requested by the c -> null
+  REAL 200 /api/order-repository/save {"id":"id-1","isbn":"sample-isbn","title":"Sample title","description":"Requested by the c -> null
+       400 /api/book-service/get-by-id {"id":"id-1"} -> {"error":"Book with id [object Object] not found"}
+       400 /api/book-service/browse-catalogue {"category":"sample-category","searchTerm":"sample-searchTerm"} -> {"error":"b.getCategory is not a function"}
+       400 /api/order-service/get-by-id {"id":"id-1"} -> {"error":"Order with id [object Object] not found"}
+  REAL 200 /api/book-repository/find-by-id {} -> null
+       400 /api/book-repository/find-by-isbn {"isbn":"sample-isbn"} -> {"error":"book.getIsbn is not a function"}
+  REAL 200 /api/book-repository/find-all {} -> [{"id":"id-1","isbn":"sample-isbn","title":"Sample title","description":"Requested by the customer","category"
+  REAL 200 /api/order-repository/find-by-id {} -> null
+  REAL 200 /api/order-repository/find-all {} -> [{"id":"id-1","isbn":"sample-isbn","title":"Sample title","description":"Requested by the customer","category"
+       400 /api/book-service/manage-catalogue {"id":"id-1","isbn":"sample-isbn","title":"Sample title","description":"Requested by the c -> {"error":"book.getIsbn is not a function"}
+       400 /api/book-service/update-stock-levels {"bookId":"id-1","quantity":2} -> {"error":"book.updateStock is not a function"}
+       400 /api/order-service/cancel-order {"orderId":"id-1"} -> {"error":"order.getStatus is not a function"}
+  REAL 200 /api/book-repository/delete {"id":"id-1"} -> null
+  REAL 200 /api/order-repository/delete {"id":"id-1"} -> null
+
+=== Legacy_Billing (1de76679-1667-47ee-a1ec-6ba6ab6b6d57)
+npm install ok; jest 11/11 passed, 0 failed; smoke passed; UC tests 10 (0 empty); stub methods 0
+server: yes; use-case routes real 3/6; all routes real 9/15 (non-null 6), "Not implemented" 0
+       400 /api/invoice/handle-record-payment {"invoiceId":"id-1","amount":100,"currency":"sample-currency","paymentDate":"2026-12-06T03 -> {"error":"Invoice not found"}
+  REAL 200 /api/payment/handle-record-payment {"invoiceId":"id-1","amount":100,"currency":"sample-currency","paymentDate":"2026-12-06T03 -> {"success":true}
+       400 /api/invoice/handle-issue-invoice {"orderId":"id-1","billingAddress":"sample-billingAddress","city":"sample-city","zipCode": -> {"error":"Order not found"}
+  REAL 200 /api/invoice/handle-generate-overdue-invoice-report {"currentDate":"2026-12-06T03:43:24.129Z"} -> {"reportDate":"2026-12-06T03:43:24.129Z","count":0,"overdueInvoices":[]}
+  REAL 200 /api/invoice/handle-search-invoice-history {"status":"PENDING","startDate":"2026-12-06T03:43:24.132Z","endDate":"2026-12-06T03:43:24. -> {"count":0,"invoices":[]}
+       400 /api/invoice/handle-cancel-invoice {"invoiceId":"id-1","reason":"Requested by the customer"} -> {"error":"Invoice not found"}
+  REAL 200 /api/order/create-order {"id":"id-1","orderId":"id-1","status":"PENDING","customerTaxInfo":"sample-customerTaxInfo -> {"success":true,"orderId":"id-1","id":"id-1"}
+       400 /api/invoice-service/record-payment {"invoiceId":"id-1","amount":100,"currency":"sample-currency","paymentDate":"2026-12-06T03 -> {"error":"Invoice not found"}
+       400 /api/invoice-service/issue-invoice {"orderId":"id-1","billingAddress":"sample-billingAddress","city":"sample-city","zipCode": -> {"error":"order.lineItems.reduce is not a function"}
+  REAL 200 /api/order-service/save-order {"id":"id-1","orderId":"id-1","status":"PENDING","customerTaxInfo":"sample-customerTaxInfo -> null
+  REAL 200 /api/invoice-service/get-by-id {"json":"sample-json"} -> null
+  REAL 200 /api/invoice-service/generate-overdue-invoice-report {"currentDate":"2026-12-06T03:43:24.144Z"} -> {"reportDate":"2026-12-06T03:43:24.144Z","count":0,"overdueInvoices":[]}
+  REAL 200 /api/invoice-service/search-invoice-history {"status":"PENDING","startDate":"2026-12-06T03:43:24.144Z","endDate":"2026-12-06T03:43:24. -> {"count":0,"invoices":[]}
+  REAL 200 /api/order-service/get-by-id {"json":"sample-json"} -> null
+       400 /api/invoice-service/cancel-invoice {"invoiceId":"id-1","reason":"Requested by the customer"} -> {"error":"Invoice not found"}
+
+=== Unsafe_Portal (c16761ec-2a84-4b1d-a62d-99ca5d89c643)
+npm install ok; jest 7/7 passed, 0 failed; smoke passed; UC tests 6 (0 empty); stub methods 0
+server: yes; use-case routes real 3/5; all routes real 3/5 (non-null 3), "Not implemented" 0
+  REAL 200 /api/purchase-order/handle-submit-purchase-order {"id":"id-1","orderId":"id-1","partnerId":"id-1","items":[{"id":"id-1","quantity":1}],"qua -> {"id":"id-1","status":"Pending Approval"}
+  REAL 200 /api/partner/handle-track-order-status {"partnerId":"id-1","orderId":"id-1"} -> {"id":"id-1","orderId":"id-1","status":"Pending Approval","createdAt":"2026-12-03T03:43:34.856Z","lines":[{"qu
+  REAL 200 /api/purchase-order/handle-cancel-purchase-order {"id":"id-1","reason":"Requested by the customer"} -> {"id":"id-1","status":"Cancelled","cancellationReason":"Requested by the customer"}
+       400 /api/purchase-order/handle-approve-purchase-order {"id":"id-1","managerId":"id-1","comments":"Requested by the customer"} -> {"error":"Order is not in Pending Approval state"}
+       400 /api/partner/handle-manage-partner-accounts {"id":"id-1","partnerId":"id-1","name":"Sample name","email":"alice@example.com","isActive -> {"error":"Account ID not found"}
+
+=== Library_Loans_(design) (4b8f4ed5-f2bf-4553-bcc0-cbb27e8303f7)
+npm install ok; jest 1/1 passed, 0 failed; smoke passed; UC tests 0 (0 empty); stub methods 5
+server: yes; use-case routes real 0/5; all routes real 0/5 (non-null 0), "Not implemented" 5
+       400 /api/book/handle-borrow-book {} -> {"error":"Not implemented: UC-001 Borrow Book"}
+       400 /api/book/handle-return-book {} -> {"error":"Not implemented: UC-002 Return Book"}
+       400 /api/book/handle-reserve-book-on-loan {} -> {"error":"Not implemented: UC-003 Reserve Book on Loan"}
+       400 /api/member/handle-pay-late-fees {} -> {"error":"Not implemented: UC-004 Pay Late Fees"}
+       400 /api/member/handle-manage-member-accounts {} -> {"error":"Not implemented: UC-005 Manage Member Accounts"}
+
+=== Clinic_Booking (d627f74e-3d94-42ec-9f42-63db7fd83e15)
+npm install ok; jest 2/2 passed, 0 failed; smoke passed; UC tests 1 (0 empty); stub methods 0
+server: yes; use-case routes real 5/9; all routes real 5/9 (non-null 5), "Not implemented" 0
+  REAL 200 /api/doctor/handle-create-doctor {"id":"id-1","name":"Sample name","credentials":"sample-credentials"} -> {"id":"id-1","name":"Sample name","credentials":"sample-credentials","schedules":[]}
+  REAL 200 /api/patient/handle-register-patient {"id":"id-1","name":"Sample name","email":"alice@example.com"} -> {"id":"id-1","name":"Sample name","email":"alice@example.com"}
+  REAL 200 /api/schedule/handle-publish-weekly-schedule {"doctorId":"id-1","scheduleId":"id-1","startDate":"2026-12-06T03:43:54.322Z","endDate":"2 -> {"success":true,"scheduleId":"id-1","doctorId":"id-1","slotsCount":24}
+       400 /api/appointment/handle-book-appointment {"patientId":"id-1","doctorId":"id-1","scheduleId":"id-1","slotStartTime":"2026-12-06T03:4 -> {"error":"Invalid time value"}
+       400 /api/appointment/handle-reschedule-appointment {"appointmentId":"id-1","patientId":"id-1","newScheduleId":"id-1","newSlotStartTime":"2026 -> {"error":"Appointment not found"}
+  REAL 200 /api/doctor/handle-get-doctor {"id":"id-1"} -> …lue":"Available"}},{"startTime":null,"endTime":null,"status":{"value":"Available"}},{"startTime":null,"endTim
+  REAL 200 /api/patient/handle-get-patient {"id":"id-1"} -> {"id":"id-1","name":"Sample name","email":"alice@example.com"}
+       400 /api/appointment/handle-cancel-appointment {"appointmentId":"id-1","patientId":"id-1"} -> {"error":"Appointment not found"}
+       400 /api/appointment/handle-confirm-arrival {"appointmentId":"id-1"} -> {"error":"Appointment not found"}

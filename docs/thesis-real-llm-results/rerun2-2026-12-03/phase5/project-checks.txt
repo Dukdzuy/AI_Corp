@@ -1,0 +1,9 @@
+
+=== Thu_vien_so_API (bb51b7c2-4b6d-4568-b312-3085b9a713b4)
+npm install ok; jest 10/18 passed, 8 failed; smoke passed; UC tests 17 (0 empty); stub methods 0
+server: yes; use-case routes real 3/5; all routes real 3/5 (non-null 3), "Not implemented" 0
+  REAL 200 /api/student/handle-tmki-mtili-us {"keyword":"sample-keyword","author":"sample-author","category":"sample-category","publica -> []
+  REAL 200 /api/student/handle-mnsch-kthu-ts {"studentId":"id-1","digitalBookId":"id-1"} -> {"loan":{"id":"loan_avjmbsz","loanId":"loan_avjmbsz","borrowDate":"2026-12-03T03:44:15.809Z","dueDate":"2026-1
+  REAL 200 /api/student/handle-tr-sch-kthu-ts {"loanId":"loan_avjmbsz"} -> {"message":"Trả sách thành công và đã giải phóng tài nguyên","bookId":"id-1"}
+       400 /api/student/handle-qu-nldanh-mcsch {"librarianId":"loan_avjmbsz","action":"2026-12-06T03:44:15.814Z","bookDetails":"sample-bo -> {"error":"Thủ thư chưa đăng nhập hoặc không có quyền quản trị"}
+       400 /api/student/handle-bocoth-ng-kmntr {"librarianId":"loan_avjmbsz","reportType":"sample-reportType","startDate":"2026-12-06T03: -> {"error":"Thủ thư chưa đăng nhập"}

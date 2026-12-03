@@ -1,0 +1,19 @@
+GET /api -> {"project":"Thư viện số (API)","routes":[{"method":"POST","path":"/api/student/handle-tim-kiem-tai-lieu-so","controller":"studentController","handler":"handleTimKiemTaiLieuSo"},{"method":"POST","path":"/api/student/handle-muon-tai-lieu-so","controller":"studentController","handler":"handleMuonTaiLieuSo"},{"method":"POST","path":"/api/student/handle-tra-tai-lieu-so","controller":"studentController"
+200 /api/student/handle-tim-kiem-tai-lieu-so {"keyword":"clean"}
+    -> {"success":true,"data":[{"id":"d1","documentId":"DOC001","title":"Clean Code","author":"Robert C. Martin","category":"Programming","status":"Available"}]}
+200 /api/student/handle-quan-ly-danh-muc-tai-lieu {"action":"CREATE","id":"d2","documentId":"DOC002","title":"Lập trình hướng đối tượng","author":"Nguyễn Văn B","category":"Programming"}
+    -> {"success":true,"message":"Document created successfully"}
+200 /api/student/handle-quan-ly-danh-muc-tai-lieu {"action":"UPDATE","id":"d2","title":"Phân tích thiết kế hướng đối tượng"}
+    -> {"success":true,"message":"Document updated successfully"}
+200 /api/student/handle-tim-kiem-tai-lieu-so {"category":"Programming"}
+    -> {"success":true,"data":[{"id":"d1","documentId":"DOC001","title":"Clean Code","author":"Robert C. Martin","category":"Programming","status":"Available"},{"id":"d2","documentId":"DOC002","title":"Phân tích thiết kế hướng đối tượng","author":"Nguyễn Văn B","category":"Programming","status":"Available"
+200 /api/student/handle-muon-tai-lieu-so {"studentId":"s1","documentId":"d1"}
+    -> {"success":true,"message":"Loan successful","transactionId":"TX-1796269989937","dueDate":"2026-12-17T03:53:09.937Z"}
+400 /api/student/handle-muon-tai-lieu-so {"studentId":"s1","documentId":"d1"}
+    -> {"error":"Document is not available"}
+200 /api/student/handle-tra-tai-lieu-so {"studentId":"s1","documentId":"d1"}
+    -> {"success":true,"message":"Document returned successfully"}
+200 /api/student/handle-bao-cao-thong-ke-muon-tra {"startDate":"2026-01-01","endDate":"2027-01-01"}
+    -> {"success":true,"report":{"startDate":"2026-01-01","endDate":"2027-01-01","totalLoans":1,"totalActive":0,"totalReturned":1}}
+200 /api/student/handle-quan-ly-danh-muc-tai-lieu {"action":"DELETE","id":"d2"}
+    -> {"success":true,"message":"Document deleted successfully"}

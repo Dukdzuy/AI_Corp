@@ -1,0 +1,10 @@
+#!/bin/bash
+cd /d/AI_CORP/AI-CORP/src/apps/api
+export DATABASE_URL=postgresql://postgres:password@localhost:5432/${DB:-ai_corp_realllm_p8}
+export REDIS_HOST=127.0.0.1 REDIS_PORT=6380 REDIS_URL=redis://127.0.0.1:6380
+export NINE_ROUTER_URL=http://127.0.0.1:20128/v1
+export NINE_ROUTER_API_KEY=$(grep '^NINE_ROUTER_API_KEY=' .env | cut -d= -f2- | tr -d '"\r')
+export NODE_ENV=production JWT_SECRET=$(node -e "console.log(require('crypto').randomBytes(32).toString('hex'))") CORS_ORIGIN=http://localhost:8080 ENABLE_SWAGGER=false
+export ANTHROPIC_API_KEY= OPENAI_API_KEY=
+export SANDBOX_ALLOW_LOCAL_RUN=true DOCKER_HOST=tcp://127.0.0.1:1 PORT=3000
+exec node dist/main.js

@@ -1,0 +1,55 @@
+
+=== Online_Bookstore (0f7dc58e-5c0f-45b1-98d9-99b8df16c775)
+npm install ok; jest 16/16 passed, 0 failed; smoke passed; UC tests 15 (0 empty); stub methods 0
+server: yes; use-case routes real 5/5; all routes real 6/6 (non-null 5), "Not implemented" 0
+  REAL 200 /api/customer/handle-project-status-reporting {} -> {"status":"SUCCESS","useCase":"UC-005","message":"Project status report generated successfully.","data":{}}
+  REAL 200 /api/customer/handle-requirement-analysis {} -> {"status":"SUCCESS","useCase":"UC-001","message":"Requirement analysis completed successfully.","data":{}}
+  REAL 200 /api/customer/handle-system-design {} -> {"status":"SUCCESS","useCase":"UC-002","message":"System design completed successfully.","data":{}}
+  REAL 200 /api/customer/handle-system-implementation {} -> {"status":"SUCCESS","useCase":"UC-003","message":"System implementation completed successfully.","data":{}}
+  REAL 200 /api/customer/handle-system-testing {} -> {"status":"SUCCESS","useCase":"UC-004","message":"System testing completed successfully.","data":{}}
+  REAL 200 /api/order/get-order {"id":"id-1"} -> null
+
+=== Legacy_Billing (51efd449-3646-4b0c-bc45-948f517bacec)
+npm install ok; jest 9/16 passed, 7 failed; smoke passed; UC tests 15 (0 empty); stub methods 0
+server: yes; use-case routes real 5/5; all routes real 5/5 (non-null 5), "Not implemented" 0
+  REAL 200 /api/requirement/handle-analyze-system-requirements {"id":"id-1","description":"Requested by the customer","type":"sample-type","scopeDefined" -> {"success":true,"requirementId":"id-1","status":"Analyzed"}
+  REAL 200 /api/requirement/handle-design-system-architecture {"requirementId":"id-1","architecturalSpec":"sample-architecturalSpec"} -> {"success":true,"requirementId":"id-1","message":"Architecture designed and requirement approved."}
+  REAL 200 /api/requirement/handle-execute-system-testing {"requirementId":"id-1","testResult":"sample-testResult"} -> {"success":true,"requirementId":"id-1","testResult":"sample-testResult"}
+  REAL 200 /api/requirement/handle-manage-project-delivery {"requirementId":"id-1","targetEnv":"sample-targetEnv"} -> {"success":true,"requirementId":"id-1","deployedTo":"sample-targetEnv"}
+  REAL 200 /api/component/handle-implement-system-components {"id":"id-1","sourceCode":"sample-sourceCode","repository":"sample-repository","save":"sam -> {"success":true,"componentId":"id-1","buildStatus":"Committed to sample-repository"}
+
+=== Unsafe_Portal (4f54f0f3-7304-4e59-8dad-6235f181ee10)
+npm install ok; jest 16/16 passed, 0 failed; smoke passed; UC tests 15 (15 empty); stub methods 5
+server: yes; use-case routes real 0/5; all routes real 0/5 (non-null 0), "Not implemented" 5
+       400 /api/partner/handle-analyze-system-requirements {} -> {"error":"Not implemented: UC-001 Analyze System Requirements"}
+       400 /api/partner/handle-design-system-architecture {} -> {"error":"Not implemented: UC-002 Design System Architecture"}
+       400 /api/partner/handle-implement-system-components {} -> {"error":"Not implemented: UC-003 Implement System Components"}
+       400 /api/partner/handle-execute-system-testing {} -> {"error":"Not implemented: UC-004 Execute System Testing"}
+       400 /api/partner/handle-validate-project-delivery {} -> {"error":"Not implemented: UC-005 Validate Project Delivery"}
+
+=== Library_Loans (7b6f5c11-e26c-497a-979f-3d45b7ea2151)
+npm install ok; jest 1/1 passed, 0 failed; smoke passed; UC tests 0 (0 empty); stub methods 5
+server: yes; use-case routes real 0/5; all routes real 0/5 (non-null 0), "Not implemented" 5
+       400 /api/member/handle-analyze-system-requirements {} -> {"error":"Not implemented: UC-001 Analyze System Requirements"}
+       400 /api/member/handle-design-system-architecture {} -> {"error":"Not implemented: UC-002 Design System Architecture"}
+       400 /api/member/handle-implement-system-components {} -> {"error":"Not implemented: UC-003 Implement System Components"}
+       400 /api/member/handle-execute-system-testing {} -> {"error":"Not implemented: UC-004 Execute System Testing"}
+       400 /api/member/handle-deliver-final-system {} -> {"error":"Not implemented: UC-005 Deliver Final System"}
+
+=== Clinic_Booking (cbecf08f-9b2a-4598-be1a-3054311ad2f7)
+npm install ok; jest 11/16 passed, 5 failed; smoke passed; UC tests 15 (10 empty); stub methods 0
+server: yes; use-case routes real 5/5; all routes real 5/5 (non-null 5), "Not implemented" 0
+  REAL 200 /api/doctor/handle-analyze-system-requirements {"scope":"sample-scope"} -> {"status":"APPROVED","scope":"sample-scope","analyzedAt":"2026-12-03T03:45:27.042Z"}
+  REAL 200 /api/doctor/handle-design-system-architecture {} -> {"status":"FINALIZED","architectureStyle":"Layered Architecture","patterns":["Repository","Factory","Strategy"
+  REAL 200 /api/doctor/handle-implement-system-components {"components":"sample-components"} -> {"status":"COMMITTED","components":"sample-components","implementedAt":"2026-12-03T03:45:27.046Z"}
+  REAL 200 /api/doctor/handle-verify-system-quality {} -> {"status":"VERIFIED","testReportGenerated":true,"passed":true,"verifiedAt":"2026-12-03T03:45:27.047Z"}
+  REAL 200 /api/doctor/handle-manage-project-delivery {} -> {"status":"DEPLOYED","environment":"production","deliveredAt":"2026-12-03T03:45:27.049Z"}
+
+=== Thu_vien_so (c1e90f0d-6813-430a-934d-11a9e6e027f5)
+npm install ok; jest 21/21 passed, 0 failed; smoke passed; UC tests 20 (20 empty); stub methods 5
+server: yes; use-case routes real 0/5; all routes real 0/5 (non-null 0), "Not implemented" 5
+       400 /api/digital-resource/handle-add-new-digital-resource {} -> {"error":"Not implemented: UC-003 Add New Digital Resource"}
+       400 /api/digital-resource/handle-borrow-digital-resource {} -> {"error":"Not implemented: UC-002 Borrow Digital Resource"}
+       400 /api/digital-resource/handle-search-digital-resource {} -> {"error":"Not implemented: UC-001 Search Digital Resource"}
+       400 /api/report/handle-generate-library-usage-report {} -> {"error":"Not implemented: UC-005 Generate Library Usage Report"}
+       400 /api/user/handle-manage-user-accounts {} -> {"error":"Not implemented: UC-004 Manage User Accounts"}

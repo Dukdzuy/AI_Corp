@@ -1,0 +1,3 @@
+# Exported reports and zipped projects: never convert line endings
+*.pdf binary
+*.zip binary

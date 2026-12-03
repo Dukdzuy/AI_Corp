@@ -1,0 +1,32 @@
+[
+  {
+    "id": "c1e90f0d-6813-430a-934d-11a9e6e027f5",
+    "label": "Thu_vien_so_API",
+    "hasServer": true,
+    "hasSmoke": true,
+    "npmInstall": "ok",
+    "jestExit": 0,
+    "suites": "6/6",
+    "testsPassed": 21,
+    "testsFailed": 0,
+    "testsTotal": 21,
+    "smoke": "passed",
+    "failedSuites": [],
+    "serverStarts": true,
+    "health": {
+      "status": 200,
+      "body": "{\"status\":\"ok\",\"routes\":5}"
+    },
+    "api": {
+      "status": 200,
+      "body": "{\"project\":\"Generated Project\",\"routes\":[{\"method\":\"POST\",\"path\":\"/api/digital-resource/handle-search-digital-resource\",\"controller\":\"digitalResourceController\",\"handler\":\"handleSearchDigitalResource\"},{\"method\":\"POST\",\"path\":\"/api/digital-resource/handle-borrow-digital-resource\",\"controller\":\"digitalResourceController\",\"handler\":\"handleBorrowDigitalResource\"},{\"method\":\"POST\",\"path\":\"/api/digital-resource/handle-add-new-digital-resource\",\"controller\":\"digitalResourceController\",\"handler\":\"handleAddNewDigitalResource\"},{\"method\":\"POST\",\"path\":\"/api/user/handle-manage-user-accounts\",\"controller\":\"userController\",\"handler\":\"handleManageUserAccounts\"},{\"method\":\"POST\",\"path\":\"/api/report/handle-generate-library-usage-report\",\"controller\":\"reportController\",\"handler\":\"handleGenerateLibraryUsageReport\"}]}"
+    },
+    "routeCount": 5,
+    "post": {
+      "path": "/api/digital-resource/handle-search-digital-resource",
+      "status": 400,
+      "body": "{\"error\":\"Not implemented: UC-001 Search Digital Resource\"}"
+    },
+    "home": 200
+  }
+]

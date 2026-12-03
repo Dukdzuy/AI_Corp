@@ -1,0 +1,84 @@
+[
+  {
+    "event": "webhook.test",
+    "valid": true,
+    "data": {
+      "message": "Test delivery from AI Corp",
+      "subscribedEvents": [
+        "project.created",
+        "workflow.started",
+        "quality.gate.evaluated",
+        "approval.requested",
+        "workflow.completed",
+        "report.generated"
+      ]
+    }
+  },
+  {
+    "event": "project.created",
+    "valid": true,
+    "data": {
+      "name": "Thư viện số (API)",
+      "budget": 5
+    }
+  },
+  {
+    "event": "workflow.started",
+    "valid": true,
+    "data": {
+      "runId": "370637e1-d777-4464-afe9-5b8248f760c6",
+      "definition": "ooad-software-project"
+    }
+  },
+  {
+    "event": "quality.gate.evaluated",
+    "valid": true,
+    "data": {
+      "gateId": "ooad_gate",
+      "passed": true,
+      "score": 100,
+      "failedChecks": []
+    }
+  },
+  {
+    "event": "approval.requested",
+    "valid": true,
+    "data": {
+      "approvalId": "c0e55972-6135-44cd-bb7b-824802ad82af",
+      "runId": "370637e1-d777-4464-afe9-5b8248f760c6",
+      "approvalType": "project_completion"
+    }
+  },
+  {
+    "event": "workflow.completed",
+    "valid": true,
+    "data": {
+      "runId": "370637e1-d777-4464-afe9-5b8248f760c6"
+    }
+  },
+  {
+    "event": "project.created",
+    "valid": true,
+    "data": {
+      "name": "Weekly report demo",
+      "budget": null
+    }
+  },
+  {
+    "event": "workflow.started",
+    "valid": true,
+    "data": {
+      "runId": "032a1d54-cd32-42a1-98e9-8f798a0f3017",
+      "definition": "default-project-workflow"
+    }
+  },
+  {
+    "event": "report.generated",
+    "valid": true,
+    "data": {
+      "period": "2026-W49",
+      "path": "reports/weekly-2026-W49.md",
+      "totalCost": 0
+    }
+  }
+]

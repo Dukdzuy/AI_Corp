@@ -1,0 +1,627 @@
+{
+  "db": "ai_corp_realllm_p8_p5",
+  "collectedAt": "2026-12-03T03:28:32.003Z",
+  "agents": [
+    {
+      "role": "ARCHITECT",
+      "modelRouteConfig": {
+        "model": "gemini/gemini-3.5-flash-lite",
+        "provider": "opencode",
+        "providerId": "a2c1534c-1939-4067-9627-61773ec343f2",
+        "fallbackProvider": "opencode"
+      }
+    },
+    {
+      "role": "BA",
+      "modelRouteConfig": {
+        "model": "gemini/gemini-3.1-flash-lite-preview",
+        "provider": "opencode",
+        "providerId": "a2c1534c-1939-4067-9627-61773ec343f2",
+        "fallbackProvider": "opencode"
+      }
+    },
+    {
+      "role": "CEO",
+      "modelRouteConfig": {
+        "model": "gemini/gemini-3.1-flash-lite-preview",
+        "provider": "opencode",
+        "providerId": "a2c1534c-1939-4067-9627-61773ec343f2",
+        "fallbackProvider": "opencode"
+      }
+    },
+    {
+      "role": "DEV",
+      "modelRouteConfig": {
+        "model": "gemini/gemini-3.5-flash-lite",
+        "provider": "opencode",
+        "providerId": "a2c1534c-1939-4067-9627-61773ec343f2",
+        "fallbackProvider": "opencode"
+      }
+    },
+    {
+      "role": "MARKETING",
+      "modelRouteConfig": {
+        "model": "gemini/gemini-3.1-flash-lite-preview",
+        "provider": "opencode",
+        "providerId": "a2c1534c-1939-4067-9627-61773ec343f2",
+        "fallbackProvider": "opencode"
+      }
+    },
+    {
+      "role": "PM",
+      "modelRouteConfig": {
+        "model": "gemini/gemini-3.1-flash-lite-preview",
+        "provider": "opencode",
+        "providerId": "a2c1534c-1939-4067-9627-61773ec343f2",
+        "fallbackProvider": "opencode"
+      }
+    },
+    {
+      "role": "QA",
+      "modelRouteConfig": {
+        "model": "gemini/gemini-3.5-flash-lite",
+        "provider": "opencode",
+        "providerId": "a2c1534c-1939-4067-9627-61773ec343f2",
+        "fallbackProvider": "opencode"
+      }
+    },
+    {
+      "role": "QC",
+      "modelRouteConfig": {
+        "model": "gemini/gemini-3.1-flash-lite-preview",
+        "provider": "opencode",
+        "providerId": "a2c1534c-1939-4067-9627-61773ec343f2",
+        "fallbackProvider": "opencode"
+      }
+    }
+  ],
+  "projects": [
+    {
+      "name": "Thư viện số (API)",
+      "id": "c1e90f0d-6813-430a-934d-11a9e6e027f5",
+      "projectStatus": "completed",
+      "runStatus": "completed",
+      "durationS": 70,
+      "steps": 10,
+      "failedSteps": [
+        "ARCHITECT/design: OOAD schema validation failed for DomainModel: [{\"code\":\"invalid_type\",\"expected\":\"string\",\"received\":\"undefined\",\"path\":[\"entities\",1,\"methods\",1,\"params\"],\"message\":\"Required\"}]"
+      ],
+      "stepRetries": 0,
+      "devRuns": 1,
+      "qaReviews": 1,
+      "qaVerdicts": [
+        null
+      ],
+      "gatePassRate": 100,
+      "lastGateScore": 100,
+      "useCases": 5,
+      "entities": 4,
+      "patterns": 4,
+      "ucTestCoverage": 100,
+      "traceability": {
+        "executed": true,
+        "passingCount": 5,
+        "failingCount": 0,
+        "totalCount": 5,
+        "missingUseCases": [],
+        "failingUseCases": [],
+        "testsPassed": 21,
+        "testsFailed": 0,
+        "generatedAt": "2026-12-03T03:26:49.656Z"
+      },
+      "codeQualityScore": 100,
+      "llmCalls": 16,
+      "tokens": 63447,
+      "promptTokens": 50944,
+      "completionTokens": 12503,
+      "cost": 0,
+      "llmMs": 46376,
+      "fallbacks": 16,
+      "models": [
+        "CEO:gemini-3.1-flash-lite",
+        "BA:gemini-3.1-flash-lite",
+        "ARCHITECT:gemini-3.5-flash-lite",
+        "PM:gemini-3.1-flash-lite",
+        "DEV:gemini-3.5-flash-lite",
+        "QC:gemini-3.1-flash-lite",
+        "QA:gemini-3.5-flash-lite",
+        "MARKETING:gemini-3.1-flash-lite"
+      ]
+    },
+    {
+      "name": "Weekly report demo",
+      "id": "bc9e55ca-6231-4de5-8bcc-3ffe7534fcc4",
+      "projectStatus": "active",
+      "runStatus": "running",
+      "durationS": null,
+      "steps": 10,
+      "failedSteps": [
+        "ARCHITECT/design: OOAD schema validation failed for DomainModel: [{\"code\":\"invalid_type\",\"expected\":\"string\",\"received\":\"undefined\",\"path\":[\"entities\",0,\"methods\",1,\"params\"],\"message\":\"Required\"}]"
+      ],
+      "stepRetries": 1,
+      "devRuns": 2,
+      "qaReviews": 1,
+      "qaVerdicts": [
+        null
+      ],
+      "gatePassRate": 100,
+      "lastGateScore": 100,
+      "useCases": 5,
+      "entities": 4,
+      "patterns": 4,
+      "ucTestCoverage": 0,
+      "traceability": {
+        "executed": true,
+        "passingCount": 0,
+        "failingCount": 2,
+        "totalCount": 5,
+        "missingUseCases": [
+          "UC-002",
+          "UC-003",
+          "UC-005"
+        ],
+        "failingUseCases": [
+          "UC-001",
+          "UC-004"
+        ],
+        "testsPassed": 5,
+        "testsFailed": 4,
+        "generatedAt": "2026-12-03T03:28:07.549Z"
+      },
+      "codeQualityScore": 100,
+      "llmCalls": 17,
+      "tokens": 81937,
+      "promptTokens": 64973,
+      "completionTokens": 16964,
+      "cost": 0,
+      "llmMs": 52735,
+      "fallbacks": 17,
+      "models": [
+        "CEO:gemini-3.1-flash-lite",
+        "BA:gemini-3.1-flash-lite",
+        "ARCHITECT:gemini-3.5-flash-lite",
+        "PM:gemini-3.1-flash-lite",
+        "DEV:gemini-3.5-flash-lite",
+        "QC:gemini-3.1-flash-lite",
+        "QA:gemini-3.5-flash-lite"
+      ]
+    }
+  ],
+  "roleStats": [
+    {
+      "role": "CEO",
+      "steps": 3,
+      "p50": 3672,
+      "p95": 8707,
+      "max": 8707,
+      "llmP50": 3205,
+      "platformP50": 628,
+      "platformP95": 867,
+      "platformMax": 867,
+      "llmCalls": 3
+    },
+    {
+      "role": "BA",
+      "steps": 2,
+      "p50": 3508,
+      "p95": 5320,
+      "max": 5320,
+      "llmP50": 3136,
+      "platformP50": 372,
+      "platformP95": 418,
+      "platformMax": 418,
+      "llmCalls": 2
+    },
+    {
+      "role": "ARCHITECT",
+      "steps": 2,
+      "p50": 9839,
+      "p95": 10199,
+      "max": 10199,
+      "llmP50": 8912,
+      "platformP50": 890,
+      "platformP95": 927,
+      "platformMax": 927,
+      "llmCalls": 12
+    },
+    {
+      "role": "PM",
+      "steps": 2,
+      "p50": 2986,
+      "p95": 3716,
+      "max": 3716,
+      "llmP50": 2494,
+      "platformP50": 462,
+      "platformP95": 492,
+      "platformMax": 492,
+      "llmCalls": 2
+    },
+    {
+      "role": "DEV",
+      "steps": 3,
+      "p50": 6895,
+      "p95": 6967,
+      "max": 6967,
+      "llmP50": 6163,
+      "platformP50": 646,
+      "platformP95": 732,
+      "platformMax": 732,
+      "llmCalls": 3
+    },
+    {
+      "role": "QC",
+      "steps": 2,
+      "p50": 15059,
+      "p95": 20269,
+      "max": 20269,
+      "llmP50": 7342,
+      "platformP50": 7717,
+      "platformP95": 11833,
+      "platformMax": 11833,
+      "llmCalls": 4
+    },
+    {
+      "role": "QA",
+      "steps": 2,
+      "p50": 2654,
+      "p95": 3410,
+      "max": 3410,
+      "llmP50": 1875,
+      "platformP50": 779,
+      "platformP95": 892,
+      "platformMax": 892,
+      "llmCalls": 2
+    },
+    {
+      "role": "MARKETING",
+      "steps": 1,
+      "p50": 2277,
+      "p95": 2277,
+      "max": 2277,
+      "llmP50": 1856,
+      "platformP50": 421,
+      "platformP95": 421,
+      "platformMax": 421,
+      "llmCalls": 1
+    }
+  ],
+  "overall": {
+    "steps": 17,
+    "p50": 5320,
+    "p95": 20269,
+    "p99": 20269,
+    "max": 20269,
+    "platformP50": 646,
+    "platformP95": 11833,
+    "platformMax": 11833,
+    "over2sPlatform": [
+      "QC/test 11833ms",
+      "QC/test 7717ms"
+    ]
+  },
+  "steps": [
+    {
+      "id": "fc23c01e-6b5e-4548-8fb5-5714cde98546",
+      "projectId": "c1e90f0d-6813-430a-934d-11a9e6e027f5",
+      "workflowRunId": "370637e1-d777-4464-afe9-5b8248f760c6",
+      "nodeId": "start",
+      "agentRole": "CEO",
+      "status": "completed",
+      "retryCount": 0,
+      "startedAt": "2026-12-03T03:25:58.243",
+      "completedAt": "2026-12-03T03:26:01.915",
+      "durationMs": 3672,
+      "error": null,
+      "qa_approved": null,
+      "llmCalls": 1,
+      "llmMs": 2805,
+      "platformMs": 867
+    },
+    {
+      "id": "30bdf598-9163-4cdf-9d78-064a30dad20c",
+      "projectId": "c1e90f0d-6813-430a-934d-11a9e6e027f5",
+      "workflowRunId": "03bbc407-18e3-4ea5-8996-77480e919ce8",
+      "nodeId": "analyze",
+      "agentRole": "BA",
+      "status": "completed",
+      "retryCount": 0,
+      "startedAt": "2026-12-03T03:26:01.968",
+      "completedAt": "2026-12-03T03:26:05.476",
+      "durationMs": 3508,
+      "error": null,
+      "qa_approved": null,
+      "llmCalls": 1,
+      "llmMs": 3136,
+      "platformMs": 372
+    },
+    {
+      "id": "46f98565-7037-40b7-b092-ac1855cec986",
+      "projectId": "c1e90f0d-6813-430a-934d-11a9e6e027f5",
+      "workflowRunId": "03bbc407-18e3-4ea5-8996-77480e919ce8",
+      "nodeId": "design",
+      "agentRole": "ARCHITECT",
+      "status": "failed",
+      "retryCount": 0,
+      "startedAt": "2026-12-03T03:26:05.486",
+      "completedAt": "2026-12-03T03:26:08.278",
+      "durationMs": 2785,
+      "error": "OOAD schema validation failed for DomainModel: [{\"code\":\"invalid_type\",\"expected\":\"string\",\"received\":\"undefined\",\"path\":[\"entities\",1,\"methods\",1,\"params\"],\"message\":\"Required\"}]",
+      "qa_approved": null,
+      "llmCalls": 1,
+      "llmMs": 2620,
+      "platformMs": 165
+    },
+    {
+      "id": "8ac07958-af7b-4c60-9dd5-a4df9fb6b367",
+      "projectId": "c1e90f0d-6813-430a-934d-11a9e6e027f5",
+      "workflowRunId": "03bbc407-18e3-4ea5-8996-77480e919ce8",
+      "nodeId": "design",
+      "agentRole": "ARCHITECT",
+      "status": "completed",
+      "retryCount": 0,
+      "startedAt": "2026-12-03T03:26:09.291",
+      "completedAt": "2026-12-03T03:26:19.13",
+      "durationMs": 9839,
+      "error": null,
+      "qa_approved": null,
+      "llmCalls": 6,
+      "llmMs": 8912,
+      "platformMs": 927
+    },
+    {
+      "id": "a07d5fac-5611-4b9f-bfb5-f0dcf244550b",
+      "projectId": "c1e90f0d-6813-430a-934d-11a9e6e027f5",
+      "workflowRunId": "370637e1-d777-4464-afe9-5b8248f760c6",
+      "nodeId": "breakdown",
+      "agentRole": "PM",
+      "status": "completed",
+      "retryCount": 0,
+      "startedAt": "2026-12-03T03:26:19.865",
+      "completedAt": "2026-12-03T03:26:22.851",
+      "durationMs": 2986,
+      "error": null,
+      "qa_approved": null,
+      "llmCalls": 1,
+      "llmMs": 2494,
+      "platformMs": 492
+    },
+    {
+      "id": "b8039e3e-c4e0-4bcc-bcaf-53c250fa0365",
+      "projectId": "c1e90f0d-6813-430a-934d-11a9e6e027f5",
+      "workflowRunId": "a0a7f598-5602-4a2a-8ec0-c3432f3aaabf",
+      "nodeId": "develop",
+      "agentRole": "DEV",
+      "status": "completed",
+      "retryCount": 0,
+      "startedAt": "2026-12-03T03:26:22.934",
+      "completedAt": "2026-12-03T03:26:29.829",
+      "durationMs": 6895,
+      "error": null,
+      "qa_approved": null,
+      "llmCalls": 1,
+      "llmMs": 6163,
+      "platformMs": 732
+    },
+    {
+      "id": "a9dd37a2-cbe9-4daf-8dce-df37be3a6278",
+      "projectId": "c1e90f0d-6813-430a-934d-11a9e6e027f5",
+      "workflowRunId": "a0a7f598-5602-4a2a-8ec0-c3432f3aaabf",
+      "nodeId": "test",
+      "agentRole": "QC",
+      "status": "completed",
+      "retryCount": 0,
+      "startedAt": "2026-12-03T03:26:29.885",
+      "completedAt": "2026-12-03T03:26:50.154",
+      "durationMs": 20269,
+      "error": null,
+      "qa_approved": null,
+      "llmCalls": 2,
+      "llmMs": 8436,
+      "platformMs": 11833
+    },
+    {
+      "id": "ea4cbf2b-5c64-4482-8b51-9927add2f872",
+      "projectId": "c1e90f0d-6813-430a-934d-11a9e6e027f5",
+      "workflowRunId": "a0a7f598-5602-4a2a-8ec0-c3432f3aaabf",
+      "nodeId": "review",
+      "agentRole": "QA",
+      "status": "completed",
+      "retryCount": 0,
+      "startedAt": "2026-12-03T03:26:50.165",
+      "completedAt": "2026-12-03T03:26:52.819",
+      "durationMs": 2654,
+      "error": null,
+      "qa_approved": null,
+      "llmCalls": 1,
+      "llmMs": 1875,
+      "platformMs": 779
+    },
+    {
+      "id": "21baa587-eb53-400e-b637-6659b98cd1d5",
+      "projectId": "c1e90f0d-6813-430a-934d-11a9e6e027f5",
+      "workflowRunId": "370637e1-d777-4464-afe9-5b8248f760c6",
+      "nodeId": "market",
+      "agentRole": "MARKETING",
+      "status": "completed",
+      "retryCount": 0,
+      "startedAt": "2026-12-03T03:26:53.103",
+      "completedAt": "2026-12-03T03:26:55.38",
+      "durationMs": 2277,
+      "error": null,
+      "qa_approved": null,
+      "llmCalls": 1,
+      "llmMs": 1856,
+      "platformMs": 421
+    },
+    {
+      "id": "1eda7343-8e78-43ba-aa56-bca966660aa0",
+      "projectId": "c1e90f0d-6813-430a-934d-11a9e6e027f5",
+      "workflowRunId": "370637e1-d777-4464-afe9-5b8248f760c6",
+      "nodeId": "end",
+      "agentRole": "CEO",
+      "status": "completed",
+      "retryCount": 0,
+      "startedAt": "2026-12-03T03:26:59.305",
+      "completedAt": "2026-12-03T03:27:08.012",
+      "durationMs": 8707,
+      "error": null,
+      "qa_approved": null,
+      "llmCalls": 1,
+      "llmMs": 8079,
+      "platformMs": 628
+    },
+    {
+      "id": "1bbd54d9-a83a-4c1a-9220-d4e49e84bcf5",
+      "projectId": "bc9e55ca-6231-4de5-8bcc-3ffe7534fcc4",
+      "workflowRunId": "032a1d54-cd32-42a1-98e9-8f798a0f3017",
+      "nodeId": "start",
+      "agentRole": "CEO",
+      "status": "completed",
+      "retryCount": 0,
+      "startedAt": "2026-12-03T03:27:18.961",
+      "completedAt": "2026-12-03T03:27:22.57",
+      "durationMs": 3609,
+      "error": null,
+      "qa_approved": null,
+      "llmCalls": 1,
+      "llmMs": 3205,
+      "platformMs": 404
+    },
+    {
+      "id": "1b603ec0-b497-489c-85c9-6af34864b5bf",
+      "projectId": "bc9e55ca-6231-4de5-8bcc-3ffe7534fcc4",
+      "workflowRunId": "032a1d54-cd32-42a1-98e9-8f798a0f3017",
+      "nodeId": "analyze",
+      "agentRole": "BA",
+      "status": "completed",
+      "retryCount": 0,
+      "startedAt": "2026-12-03T03:27:22.616",
+      "completedAt": "2026-12-03T03:27:27.936",
+      "durationMs": 5320,
+      "error": null,
+      "qa_approved": null,
+      "llmCalls": 1,
+      "llmMs": 4902,
+      "platformMs": 418
+    },
+    {
+      "id": "f8b1e0e2-c090-48e1-9c82-6af7d9fb8c44",
+      "projectId": "bc9e55ca-6231-4de5-8bcc-3ffe7534fcc4",
+      "workflowRunId": "032a1d54-cd32-42a1-98e9-8f798a0f3017",
+      "nodeId": "design",
+      "agentRole": "ARCHITECT",
+      "status": "failed",
+      "retryCount": 0,
+      "startedAt": "2026-12-03T03:27:27.981",
+      "completedAt": "2026-12-03T03:27:30.669",
+      "durationMs": 2683,
+      "error": "OOAD schema validation failed for DomainModel: [{\"code\":\"invalid_type\",\"expected\":\"string\",\"received\":\"undefined\",\"path\":[\"entities\",0,\"methods\",1,\"params\"],\"message\":\"Required\"}]",
+      "qa_approved": null,
+      "llmCalls": 1,
+      "llmMs": 2466,
+      "platformMs": 217
+    },
+    {
+      "id": "161e90a2-3485-4739-91f8-b2cfdc546bc0",
+      "projectId": "bc9e55ca-6231-4de5-8bcc-3ffe7534fcc4",
+      "workflowRunId": "032a1d54-cd32-42a1-98e9-8f798a0f3017",
+      "nodeId": "design",
+      "agentRole": "ARCHITECT",
+      "status": "completed",
+      "retryCount": 1,
+      "startedAt": "2026-12-03T03:27:31.682",
+      "completedAt": "2026-12-03T03:27:41.881",
+      "durationMs": 10199,
+      "error": null,
+      "qa_approved": null,
+      "llmCalls": 6,
+      "llmMs": 9309,
+      "platformMs": 890
+    },
+    {
+      "id": "beacd771-167a-4225-b785-8b6ff93fb281",
+      "projectId": "bc9e55ca-6231-4de5-8bcc-3ffe7534fcc4",
+      "workflowRunId": "032a1d54-cd32-42a1-98e9-8f798a0f3017",
+      "nodeId": "breakdown",
+      "agentRole": "PM",
+      "status": "completed",
+      "retryCount": 0,
+      "startedAt": "2026-12-03T03:27:42.366",
+      "completedAt": "2026-12-03T03:27:46.082",
+      "durationMs": 3716,
+      "error": null,
+      "qa_approved": null,
+      "llmCalls": 1,
+      "llmMs": 3254,
+      "platformMs": 462
+    },
+    {
+      "id": "9402fe2b-1972-4f2e-9588-ecbf5f5ab6ff",
+      "projectId": "bc9e55ca-6231-4de5-8bcc-3ffe7534fcc4",
+      "workflowRunId": "032a1d54-cd32-42a1-98e9-8f798a0f3017",
+      "nodeId": "develop",
+      "agentRole": "DEV",
+      "status": "completed",
+      "retryCount": 0,
+      "startedAt": "2026-12-03T03:27:46.122",
+      "completedAt": "2026-12-03T03:27:52.891",
+      "durationMs": 6769,
+      "error": null,
+      "qa_approved": null,
+      "llmCalls": 1,
+      "llmMs": 6123,
+      "platformMs": 646
+    },
+    {
+      "id": "761478ce-be84-42a8-87b4-291767053975",
+      "projectId": "bc9e55ca-6231-4de5-8bcc-3ffe7534fcc4",
+      "workflowRunId": "032a1d54-cd32-42a1-98e9-8f798a0f3017",
+      "nodeId": "test",
+      "agentRole": "QC",
+      "status": "completed",
+      "retryCount": 0,
+      "startedAt": "2026-12-03T03:27:53.08",
+      "completedAt": "2026-12-03T03:28:08.139",
+      "durationMs": 15059,
+      "error": null,
+      "qa_approved": null,
+      "llmCalls": 2,
+      "llmMs": 7342,
+      "platformMs": 7717
+    },
+    {
+      "id": "e7d47de1-1bec-4105-aa08-2aa2667bcd4e",
+      "projectId": "bc9e55ca-6231-4de5-8bcc-3ffe7534fcc4",
+      "workflowRunId": "032a1d54-cd32-42a1-98e9-8f798a0f3017",
+      "nodeId": "review",
+      "agentRole": "QA",
+      "status": "completed",
+      "retryCount": 0,
+      "startedAt": "2026-12-03T03:28:08.336",
+      "completedAt": "2026-12-03T03:28:11.746",
+      "durationMs": 3410,
+      "error": null,
+      "qa_approved": null,
+      "llmCalls": 1,
+      "llmMs": 2518,
+      "platformMs": 892
+    },
+    {
+      "id": "128230c5-4535-4213-b5f1-919b302d1066",
+      "projectId": "bc9e55ca-6231-4de5-8bcc-3ffe7534fcc4",
+      "workflowRunId": "032a1d54-cd32-42a1-98e9-8f798a0f3017",
+      "nodeId": "develop",
+      "agentRole": "DEV",
+      "status": "completed",
+      "retryCount": 0,
+      "startedAt": "2026-12-03T03:28:12.119",
+      "completedAt": "2026-12-03T03:28:19.086",
+      "durationMs": 6967,
+      "error": null,
+      "qa_approved": null,
+      "llmCalls": 1,
+      "llmMs": 6403,
+      "platformMs": 564
+    }
+  ]
+}

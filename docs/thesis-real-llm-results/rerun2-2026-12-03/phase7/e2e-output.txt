@@ -1,0 +1,26 @@
+PASS  readiness through nginx: database, Redis and LLM gateway healthy  — database healthy, redis healthy, ninerouter healthy
+PASS  liveness endpoint
+PASS  Swagger disabled in production (ENABLE_SWAGGER=false)
+PASS  CORS only for CORS_ORIGIN  — http://localhost:8080 → http://localhost:8080, evil.example → null
+PASS  single-page app routes served by nginx
+PASS  realtime: Socket.IO through nginx accepts the login token
+PASS  realtime: a forged token is disconnected
+PASS  demo projects present
+PASS  4 demo projects completed  — Online Bookstore: completed; Legacy Billing: completed; Unsafe Portal: completed; Library Loans (design): completed; Clinic Booking: paused
+PASS  Online Bookstore has its OOAD artifacts, code and tests  — 42 files
+PASS  Online Bookstore: OOAD gate passed and acceptance tests executed  — gate 100%, coverage 100%, tests 6 passed
+FAIL  Legacy Billing: DEV refined the code before QA
+FAIL  Unsafe Portal: QA sent the code back to DEV once  — 1 DEV steps, 1 QA reviews
+PASS  RBAC: the viewer cannot create a project
+PASS  Clinic Booking waits for the board member's approval
+PASS  viewer cannot answer the approval
+PASS  viewer cannot answer the approval over the WebSocket either  — {"status":"error","message":"Answer approvals with POST /api/approvals/:id/approve or /reject"}
+PASS  an approval is answered once: a second answer is refused  — 409
+PASS  after the approval the CEO closes Clinic Booking  — completed
+PASS  PDF export of a demo project  — 38699 bytes
+PASS  agent analytics cover the 8 roles  — ARCHITECT, BA, CEO, MARKETING, PM, QA, DEV, QC
+PASS  self-registration gives the viewer role (SIGNUP_ROLE default)  — 201 viewer
+PASS  LLM providers: the 9Router gateway is imported, keys are never returned  — 9Router (openai-compatible, key …••••218a, 21 models)
+PASS  audit log records the demo (logins, project creation, approval)  — access.denied, auth.register, auth.login, project.export, workflow.completed, agent.task_completed, approval.reject, approval.approve, approval.requested, quality.gate.evaluated, project.create, workflow.started
+
+22/24 checks passed

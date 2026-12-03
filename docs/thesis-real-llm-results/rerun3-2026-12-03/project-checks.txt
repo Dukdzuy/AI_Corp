@@ -1,0 +1,9 @@
+
+=== Thu_vien_so_API (06043d86-9b0c-4774-b9bd-c48c2ddf473e)
+npm install ok; jest 5/6 passed, 1 failed; smoke passed; UC tests 5 (0 empty); stub methods 0
+server: yes; use-case routes real 2/5; all routes real 2/5 (non-null 2), "Not implemented" 0
+  REAL 200 /api/student/handle-tim-kiem-tai-lieu-so {"keyword":"sample-keyword","category":"sample-category","author":"sample-author","toLower -> {"success":true,"data":[]}
+       400 /api/student/handle-muon-tai-lieu-so {"studentId":"id-1","documentId":"id-1"} -> {"error":"Student not found"}
+       400 /api/student/handle-tra-tai-lieu-so {"studentId":"id-1","documentId":"id-1"} -> {"error":"Active loan transaction not found for this student and document"}
+       400 /api/student/handle-quan-ly-danh-muc-tai-lieu {"action":"2026-12-06T03:52:55.149Z","id":"id-1","documentId":"id-1","title":"Sample title -> {"error":"Invalid action"}
+  REAL 200 /api/student/handle-bao-cao-thong-ke-muon-tra {"startDate":"2026-12-06T03:52:55.153Z","endDate":"2026-12-06T03:52:55.153Z"} -> {"success":true,"report":{"startDate":"2026-12-06T03:52:55.153Z","endDate":"2026-12-06T03:52:55.153Z","totalLo

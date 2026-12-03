@@ -1,0 +1,50 @@
+
+=== Online Bookstore (cca51734)
+200 /api/book/handle-manage-catalogue {"id":"b1","isbn":"978-0132350884","title":"Clean Code","description":"Agile craftsmanship","categor
+    -> {"success":true,"bookId":"b1","message":"Catalogue updated successfully"}
+200 /api/book/handle-browse-catalogue {"category":"Software"}
+    -> [{"id":"b1","isbn":"978-0132350884","title":"Clean Code","description":"Agile craftsmanship","category":"Software","price":{"amount":30,"currency":"USD"},"stockQuantity":10}]
+200 /api/book/handle-update-stock-levels {"bookId":"b1","quantity":12}
+    -> {"success":true,"bookId":"b1","newStockQuantity":12,"message":"Stock quantity updated"}
+200 /api/order/handle-place-order {"customerId":"c1","items":[{"bookId":"b1","quantity":2}],"shippingAddress":{"street":"1 Le Loi","ci
+    -> {"orderId":"rn5mzl6","status":"Pending","totalCost":{"amount":60,"currency":"USD"},"message":"Order record created successfully"}
+200 /api/order/handle-cancel-order {"orderId":"rn5mzl6"}
+    -> {"orderId":"rn5mzl6","status":"Cancelled","message":"Order status updated to Cancelled and stock reverted"}
+
+=== Legacy Billing (1de76679)
+200 /api/order/create-order {"id":"o1","orderId":"o1","status":"COMPLETED","customerTaxInfo":"TAX-1","lineItems":[{"description"
+    -> {"success":true,"orderId":"o1","id":"o1"}
+200 /api/invoice/handle-issue-invoice {"orderId":"o1","billingAddress":"1 Le Loi","city":"HCMC","zipCode":"700000","country":"VN","dueDate
+    -> {"id":"inv-1796269612244","invoiceId":"INV-703619","status":"Open","issueDate":"2026-12-03T03:46:52.244Z","dueDate":"2027-01-02T03:46:52.244Z","totalAmount":{"amount":null,"currency":"USD"},"billingAddress":{}}
+200 /api/invoice/handle-record-payment {"invoiceId":"INV-703619","amount":100,"currency":"USD","paymentDate":"2026-12-10"}
+    -> {"invoiceId":"INV-703619","status":"Open","receiptNumber":"RCP-17NP5QZ","issuedAt":"2026-12-03T03:46:52.248Z","paymentsCount":1}
+200 /api/invoice/handle-search-invoice-history {"startDate":"2026-01-01","endDate":"2027-01-01"}
+    -> {"count":1,"invoices":[{"id":"inv-1796269612244","invoiceId":"INV-703619","status":"Open","issueDate":"2026-12-03T03:46:52.244Z","dueDate":"2027-01-02T03:46:52.244Z","totalAmount":{"amount":null,"currency":"USD"}}]}
+200 /api/invoice/handle-generate-overdue-invoice-report {"currentDate":"2027-02-01"}
+    -> {"reportDate":"2027-02-01T00:00:00.000Z","count":1,"overdueInvoices":[{"id":"inv-1796269612244","invoiceId":"INV-703619","dueDate":"2027-01-02T03:46:52.244Z","totalAmount":{"amount":null,"currency":"USD"}}]}
+
+=== Unsafe Portal (c16761ec)
+200 /api/purchase-order/handle-submit-purchase-order {"id":"po1","orderId":"po1","partnerId":"p1","items":[{"productId":"x","quantity":3,"unitPrice":10}]
+    -> {"id":"po1","status":"Pending Approval"}
+200 /api/partner/handle-track-order-status {"partnerId":"p1","orderId":"po1"}
+    -> {"id":"po1","orderId":"po1","status":"Pending Approval","createdAt":"2026-12-03T03:46:54.474Z","lines":[{"quantity":3,"unitPrice":10}]}
+200 /api/purchase-order/handle-approve-purchase-order {"id":"po1","managerId":"m1","comments":"ok"}
+    -> {"id":"po1","status":"Approved"}
+200 /api/purchase-order/handle-submit-purchase-order {"id":"po2","orderId":"po2","partnerId":"p1","items":[{"productId":"y","quantity":1,"unitPrice":5}]}
+    -> {"id":"po2","status":"Pending Approval"}
+200 /api/purchase-order/handle-cancel-purchase-order {"id":"po2","reason":"changed mind"}
+    -> {"id":"po2","status":"Cancelled","cancellationReason":"changed mind"}
+
+=== Clinic Booking (d627f74e)
+200 /api/doctor/handle-create-doctor {"id":"d1","name":"Dr An","credentials":"MD"}
+    -> {"id":"d1","name":"Dr An","credentials":"MD","schedules":[]}
+200 /api/patient/handle-register-patient {"id":"p1","name":"Binh","email":"binh@example.com"}
+    -> {"id":"p1","name":"Binh","email":"binh@example.com"}
+200 /api/schedule/handle-publish-weekly-schedule {"doctorId":"d1","scheduleId":"s1","startDate":"2026-12-07T08:00:00.000Z","endDate":"2026-12-11T17:0
+    -> {"success":true,"scheduleId":"s1","doctorId":"d1","slotsCount":2}
+200 /api/doctor/handle-get-doctor {"id":"d1"}
+    -> {"id":"d1","name":"Dr An","credentials":"MD","schedules":[{"id":"s1","startDate":"2026-12-07T08:00:00.000Z","endDate":"2026-12-11T17:00:00.000Z","timeSlots":[{"startTime":"2026-12-07T08:00:00.000Z","endTime":"2026-12-07T08:30:00.000Z","status":{"value":"Availa
+200 /api/appointment/handle-book-appointment {"patientId":"p1","doctorId":"d1","scheduleId":"s1","slotStartTime":"2026-12-07T08:00:00.000Z"}
+    -> {"success":true,"appointmentId":"nz7jjuj","status":"Booked"}
+200 /api/appointment/handle-confirm-arrival {"appointmentId":"nz7jjuj"}
+    -> {"success":true,"appointmentId":"nz7jjuj","status":"Arrived"}

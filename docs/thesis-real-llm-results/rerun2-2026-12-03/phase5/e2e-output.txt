@@ -1,0 +1,30 @@
+PASS  health is public
+PASS  projects need a token
+PASS  admin has every permission  — 13 permissions
+PASS  admin makes Bob a viewer
+PASS  role change applies to the existing token
+PASS  viewer cannot create a project
+PASS  viewer can list projects
+PASS  viewer cannot read the audit log
+PASS  board member cannot manage users
+PASS  last admin cannot be demoted
+PASS  webhook secret returned once
+PASS  test delivery succeeds
+PASS  API key issued (token shown once)
+PASS  viewer cannot grant beyond role
+PASS  key with a scope beyond the role is refused
+PASS  API key rejected outside /api/v1
+PASS  API key limited to its scopes
+PASS  wrong API key rejected
+PASS  project created through /api/v1 with the key  — /api/v1/projects/bb51b7c2-4b6d-4568-b312-3085b9a713b4/status
+FAIL  status endpoint follows the run  — failed at build, 3 steps, coverage 20
+file:///D:/AI_CORP/AI-CORP/docs/thesis-real-llm-results/rerun2-2026-12-03/phase5/e2e.realllm.mjs:120
+check('another board member cannot answer Alice\'s approval', (await call('POST', `/approvals/${approval.id}/approve`, { token: carol })).status === 403);
+                                                                                                         ^
+
+TypeError: Cannot read properties of undefined (reading 'id')
+    at file:///D:/AI_CORP/AI-CORP/docs/thesis-real-llm-results/rerun2-2026-12-03/phase5/e2e.realllm.mjs:120:106
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+
+Node.js v24.22.1
+exit 1

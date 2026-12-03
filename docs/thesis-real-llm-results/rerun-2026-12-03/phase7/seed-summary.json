@@ -1,0 +1,51 @@
+{
+  "accounts": [
+    {
+      "email": "board@aicorp.demo",
+      "password": "demo-2026",
+      "role": "board_member"
+    },
+    {
+      "email": "viewer@aicorp.demo",
+      "password": "demo-2026",
+      "role": "viewer"
+    }
+  ],
+  "projects": [
+    {
+      "project": "Online Bookstore",
+      "id": "0f7dc58e-5c0f-45b1-98d9-99b8df16c775",
+      "state": "completed",
+      "expected": "completed",
+      "shows": "Full OOAD workflow: use cases, domain model, UML, layered code, acceptance tests, traceability, marketing"
+    },
+    {
+      "project": "Legacy Billing",
+      "id": "51efd449-3646-4b0c-bc45-948f517bacec",
+      "state": "failed",
+      "expected": "completed",
+      "shows": "Code quality: the first code breaks the layering and uses eval, DEV refines it once before QA"
+    },
+    {
+      "project": "Unsafe Portal",
+      "id": "4f54f0f3-7304-4e59-8dad-6235f181ee10",
+      "state": "completed",
+      "expected": "completed",
+      "shows": "QA rejects the code (eval in the domain), the workflow loops back to DEV, the second attempt passes"
+    },
+    {
+      "project": "Library Loans (design)",
+      "id": "7b6f5c11-e26c-497a-979f-3d45b7ea2151",
+      "state": "completed",
+      "expected": "completed",
+      "shows": "Analysis and design only: use cases, domain model and diagrams passed through the OOAD gate"
+    },
+    {
+      "project": "Clinic Booking",
+      "id": "cbecf08f-9b2a-4598-be1a-3054311ad2f7",
+      "state": "failed",
+      "expected": "awaiting approval",
+      "shows": "Waits for the board member's approval: approve it live, then the CEO closes the project"
+    }
+  ]
+}
