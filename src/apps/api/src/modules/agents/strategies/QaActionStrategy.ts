@@ -89,7 +89,10 @@ VERDICT: FAIL`;
     );
 
     const output = result.content || '';
-    const approved = QaActionStrategy.verdict(output, hasCode);
+    // QC's verdict is binding: QA cannot approve code whose acceptance tests or smoke test failed
+    const qcPassed = typeof (context as any).qc_passed === 'boolean' ? (context as any).qc_passed as boolean : undefined;
+    const approved = QaActionStrategy.verdict(output, hasCode) && qcPassed !== false;
+    if (qcPassed === false) this.logger.log('QC did not pass: QA cannot approve this iteration');
     this.logger.log(`QA review result: ${approved ? 'APPROVED' : 'REJECTED'}`);
 
     // Emit action event

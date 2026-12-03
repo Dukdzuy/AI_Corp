@@ -12,9 +12,12 @@ import { OOADArtifactService } from '../services/ooad-artifact.service';
 import { parseQuestions, stripMarkers } from '../services/collaboration-replies';
 import { CodeQualityService, SourceFile } from '../../code-quality/code-quality.service';
 import { CodeQualityPolicy } from '../../../domain/quality';
+import { PROTECTED_SKELETON_PATHS } from '../services/ooad-view-model';
 
 /** At most this many low-scoring files are sent back for one refinement round */
 const MAX_REFINED_FILES = 6;
+/** At most this many follow-up calls when the answer stops inside a <CODE> block */
+const MAX_CONTINUATIONS = 2;
 
 @Injectable()
 export class DevActionStrategy implements IActionStrategy<DevAgentOutput> {
@@ -67,11 +70,11 @@ ${collaborationContext}
 
 INSTRUCTIONS:
 1. Analyze the PROJECT GOAL and DESCRIPTION carefully
-2. Choose the appropriate technology stack based on the description:
+2. ${ooadContext ? 'Use TypeScript on Node.js and the layered skeleton of the design; the HTTP server (src/server.ts) is already generated' : `Choose the appropriate technology stack based on the description:
    - If it mentions "Express", "Node.js", "server" → write Express.js server code
    - If it mentions "React", "frontend", "web app" → write React component code
    - If it mentions "TypeScript", "Ant Design" → use TypeScript + Ant Design
-   - If it mentions "HTML", "CSS" → write HTML/CSS/JS
+   - If it mentions "HTML", "CSS" → write HTML/CSS/JS`}
 3. Write COMPLETE, RUNNABLE code - not pseudocode or placeholders
 4. Include all necessary imports, exports, and configuration
 5. Output code in this EXACT format for each file:
@@ -85,16 +88,7 @@ Write ALL files needed for the project to work. Make it production-quality.`;
 
     const { provider, model, systemPrompt } = await this.agentLLM.providerFor(DEV_PROFILE, context.projectId);
 
-    const result = await provider.chat({
-      messages: [
-        { role: 'system', content: systemPrompt },
-        { role: 'user', content: prompt }
-      ],
-      model,
-      maxTokens: 3000
-    });
-
-    const llmOutput = result.content || '';
+    const llmOutput = await this.completeAnswer(provider, model, systemPrompt, prompt);
 
     // Parse <CODE filepath="..."> blocks
     const codeBlocks = this.parseCodeBlocks(llmOutput);
@@ -108,6 +102,10 @@ Write ALL files needed for the project to work. Make it production-quality.`;
         const relativePath = this.workspace.normalize(projectId, block.filepath);
         if (!relativePath) {
           this.logger.warn(`Skipping unsafe file path from LLM: ${block.filepath}`);
+          continue;
+        }
+        if (ooadContext && DevActionStrategy.isProtected(relativePath)) {
+          this.logger.warn(`Skipping protected skeleton file from LLM: ${relativePath}`);
           continue;
         }
         try {
@@ -227,7 +225,7 @@ Answer with the complete corrected files in the same <CODE filepath="..."> forma
             { role: 'user', content: prompt },
           ],
           model: llm.model,
-          maxTokens: 3000,
+          maxTokens: DevActionStrategy.maxTokens(),
         });
         const replacements = new Map<string, string>();
         for (const block of this.parseCodeBlocks(result.content || '')) {
@@ -339,6 +337,52 @@ If nothing is ambiguous, write: QUESTION: none`;
       this.logger.warn(`Failed to load OOAD design: ${err.message}`);
     }
     return '';
+  }
+
+  /** Output budget of one DEV call (DEV_MAX_TOKENS); 3000 cut 10 of 12 answers short in the thesis rerun */
+  static maxTokens(): number {
+    return Number(process.env.DEV_MAX_TOKENS) || 8000;
+  }
+
+  /** True when the answer stops inside a <CODE> block, i.e. the model hit its output limit */
+  static isTruncated(output: string): boolean {
+    const opened = (output.match(/<CODE\s+filepath=/gi) || []).length;
+    const closed = (output.match(/<\/CODE>/gi) || []).length;
+    return opened > closed;
+  }
+
+  /**
+   * Ask for the code; when the answer is cut off inside a file, drop that unfinished file and
+   * ask for the remaining files, at most MAX_CONTINUATIONS times.
+   */
+  private async completeAnswer(provider: any, model: string, systemPrompt: string, prompt: string): Promise<string> {
+    const ask = async (content: string) =>
+      (await provider.chat({
+        messages: [
+          { role: 'system', content: systemPrompt },
+          { role: 'user', content },
+        ],
+        model,
+        maxTokens: DevActionStrategy.maxTokens(),
+      })).content || '';
+
+    let output = await ask(prompt);
+    for (let round = 0; round < MAX_CONTINUATIONS && DevActionStrategy.isTruncated(output); round++) {
+      output = output.slice(0, output.lastIndexOf('<CODE'));
+      const done = this.parseCodeBlocks(output).map(b => b.filepath);
+      this.logger.warn(`DEV answer was cut off; asking for the remaining files (${done.length} complete so far)`);
+      output += '\n' + (await ask(`${prompt}
+
+These files are already written, do NOT repeat them: ${done.join(', ') || '(none)'}.
+Write the remaining files only, in the same <CODE filepath="..."> format.`));
+    }
+    return output;
+  }
+
+  /** Skeleton files DEV may not overwrite (build, test and server set-up), see PROTECTED_SKELETON_PATHS */
+  static isProtected(relativePath: string): boolean {
+    const normalized = relativePath.replace(/\\/g, '/').replace(/^\.\//, '');
+    return PROTECTED_SKELETON_PATHS.includes(normalized);
   }
 
   /** What collaborators said so far: accepted plan, Architect feedback, BA clarifications */

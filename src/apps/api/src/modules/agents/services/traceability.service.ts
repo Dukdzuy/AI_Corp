@@ -99,7 +99,9 @@ export class TraceabilityService {
     useCases: TraceUseCase[],
     entities: string[],
     files: SourceFile[],
-    execution?: TestExecutionSummary
+    execution?: TestExecutionSummary,
+    /** Problems found in the code of a use case (empty tests, unimplemented method): mark it Failing */
+    codeFindings: Record<string, string[]> = {}
   ): TraceabilityReport {
     const executed = execution?.executed === true;
     const tests = files.filter(f => this.isTestFile(f.path));
@@ -136,6 +138,11 @@ export class TraceabilityService {
         else if (row.passedTests > 0) row.coverage = 'Passing';
         // Tests exist in the files but none of them ran (e.g. skipped or not matched by Jest)
         else if (row.testCases.length > 0) row.coverage = 'Failing';
+      }
+      const findings = codeFindings[uc.id] || [];
+      if (findings.length > 0 && row.coverage !== 'Missing') {
+        row.coverage = 'Failing';
+        row.failingTests = [...(row.failingTests || []), ...findings];
       }
       return row;
     });

@@ -16,8 +16,17 @@ import {
 // Naming helpers
 // ---------------------------------------------------------------------------
 
-function words(value: string): string[] {
+/** Removes diacritics so Vietnamese names keep their letters: "Quản lý sách" -> "Quan ly sach" */
+export function stripDiacritics(value: string): string {
   return value
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .replace(/đ/g, 'd')
+    .replace(/Đ/g, 'D');
+}
+
+function words(value: string): string[] {
+  return stripDiacritics(value)
     .replace(/([a-z0-9])([A-Z])/g, '$1 $2')
     .split(/[^A-Za-z0-9]+/)
     .filter(Boolean);
@@ -390,6 +399,25 @@ export function defaultSequenceDiagram(useCase: UseCaseItem, domainModel: Domain
   };
 }
 
+/**
+ * Files of the skeleton that make the generated project build, start and run its tests.
+ * DEV may not overwrite them (an overwritten jest.config.js made the tests of 4 of 5 projects
+ * invisible to Jest in the thesis experiment), so the HTTP server and the smoke test always exist.
+ */
+export const PROTECTED_SKELETON_PATHS: readonly string[] = [
+  'package.json',
+  'tsconfig.json',
+  'jest.config.js',
+  'src/index.ts',
+  'src/server.ts',
+  'tests/smoke.spec.ts',
+];
+
+/** Project name safe to embed in generated HTML and template literals */
+export function displayName(projectName: string): string {
+  return projectName.replace(/[`$<>"'\\]/g, '').trim() || 'Generated Project';
+}
+
 /** Every file of the layered code skeleton, paired with the template that renders it */
 export function buildSkeletonFiles(
   domainModel: DomainModel,
@@ -432,6 +460,14 @@ export function buildSkeletonFiles(
     },
     { path: 'tsconfig.json', template: 'skeleton/tsconfig.json.hbs', data: {} },
     { path: 'jest.config.js', template: 'skeleton/jest.config.js.hbs', data: {} },
+    // Runnable HTTP server over the controllers, and the smoke test QC requires to pass
+    {
+      path: 'src/server.ts',
+      template: 'skeleton/server.ts.hbs',
+      data: { projectNameText: displayName(projectName), projectNameJson: JSON.stringify(displayName(projectName)) },
+    },
+    { path: 'src/index.ts', template: 'skeleton/index.ts.hbs', data: { projectNameText: displayName(projectName) } },
+    { path: 'tests/smoke.spec.ts', template: 'skeleton/smoke.spec.ts.hbs', data: {} },
   );
   return files;
 }
