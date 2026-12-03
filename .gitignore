@@ -55,4 +55,5 @@ coverage/
 # Files of the projects the agents generate (ProjectWorkspace)
 /workspace/
 apps/api/workspace/
+src/apps/api/workspace/
 /src/workspace/
