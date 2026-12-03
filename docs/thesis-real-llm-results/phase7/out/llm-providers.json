@@ -1,0 +1,214 @@
+[
+  {
+    "id": "b4221fdd-409a-4e37-8b5a-e1c3c73271bd",
+    "name": "9Router",
+    "kind": "openai-compatible",
+    "baseUrl": "http://127.0.0.1:20128/v1",
+    "isEnabled": true,
+    "createdAt": "2026-11-30T14:41:10.747Z",
+    "updatedAt": "2026-11-30T14:41:10.747Z",
+    "hasApiKey": true,
+    "apiKeyHint": "••••218a",
+    "models": [
+      {
+        "id": "19254ac7-d90e-4868-9477-aac433852a16",
+        "modelId": "openrouter/openrouter/free",
+        "displayName": "OpenRouter Free",
+        "category": "general",
+        "isEnabled": true,
+        "source": "manual",
+        "createdAt": "2026-11-30T14:41:10.748Z"
+      },
+      {
+        "id": "3ad92a64-9e4d-4c4f-b179-f3f4c7674d70",
+        "modelId": "openrouter/openrouter/owl-alpha",
+        "displayName": "OWL Alpha",
+        "category": "general",
+        "isEnabled": true,
+        "source": "manual",
+        "createdAt": "2026-11-30T14:41:10.748Z"
+      },
+      {
+        "id": "eb6648c9-bc8c-4432-8585-689c41e0e972",
+        "modelId": "openrouter/nvidia/nemotron-3-super-120b-a12b:free",
+        "displayName": "Nemotron 3 Super 120B",
+        "category": "general",
+        "isEnabled": true,
+        "source": "manual",
+        "createdAt": "2026-11-30T14:41:10.748Z"
+      },
+      {
+        "id": "8181809c-bb20-4de6-936c-c2048c69ed1d",
+        "modelId": "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free",
+        "displayName": "Nemotron 3 Ultra 550B",
+        "category": "general",
+        "isEnabled": true,
+        "source": "manual",
+        "createdAt": "2026-11-30T14:41:10.748Z"
+      },
+      {
+        "id": "c4a8cf0a-d3c4-4310-9d81-d1824cd12235",
+        "modelId": "openrouter/poolside/laguna-xs.2:free",
+        "displayName": "Laguna XS",
+        "category": "code",
+        "isEnabled": true,
+        "source": "manual",
+        "createdAt": "2026-11-30T14:41:10.748Z"
+      },
+      {
+        "id": "5cf775a3-6327-4b47-b277-d55fce2e9e52",
+        "modelId": "openrouter/poolside/laguna-m.1:free",
+        "displayName": "Laguna M",
+        "category": "code",
+        "isEnabled": true,
+        "source": "manual",
+        "createdAt": "2026-11-30T14:41:10.748Z"
+      },
+      {
+        "id": "b70b5ed8-1edf-4315-a24e-5f34c58fa813",
+        "modelId": "openrouter/cohere/north-mini-code:free",
+        "displayName": "North Mini Code",
+        "category": "code",
+        "isEnabled": true,
+        "source": "manual",
+        "createdAt": "2026-11-30T14:41:10.748Z"
+      },
+      {
+        "id": "6afc804d-da70-48ca-8483-ad262e7a7902",
+        "modelId": "openrouter/google/gemma-4-31b-it:free",
+        "displayName": "Gemma 4 31B",
+        "category": "general",
+        "isEnabled": true,
+        "source": "manual",
+        "createdAt": "2026-11-30T14:41:10.748Z"
+      },
+      {
+        "id": "16976c00-e28a-4c0a-986d-2174fdbdc84d",
+        "modelId": "openrouter/google/gemma-4-26b-a4b-it:free",
+        "displayName": "Gemma 4 26B",
+        "category": "general",
+        "isEnabled": true,
+        "source": "manual",
+        "createdAt": "2026-11-30T14:41:10.748Z"
+      },
+      {
+        "id": "0fb333ac-590c-476f-9a49-aec11b5cec85",
+        "modelId": "openrouter/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+        "displayName": "Nemotron 3 Nano Omni",
+        "category": "reasoning",
+        "isEnabled": true,
+        "source": "manual",
+        "createdAt": "2026-11-30T14:41:10.748Z"
+      },
+      {
+        "id": "71e443b4-0946-4402-8a55-ecff1cb23c97",
+        "modelId": "openrouter/nvidia/nemotron-3-nano-30b-a3b:free",
+        "displayName": "Nemotron 3 Nano",
+        "category": "general",
+        "isEnabled": true,
+        "source": "manual",
+        "createdAt": "2026-11-30T14:41:10.748Z"
+      },
+      {
+        "id": "843722cb-8f53-496f-a78b-39dec877cd7e",
+        "modelId": "openrouter/nex-agi/nex-n2-pro:free",
+        "displayName": "NEX N2 Pro",
+        "category": "general",
+        "isEnabled": true,
+        "source": "manual",
+        "createdAt": "2026-11-30T14:41:10.748Z"
+      },
+      {
+        "id": "0d9debb9-ce7d-4735-ad2d-147627e33005",
+        "modelId": "cx/gpt-5.5",
+        "displayName": "GPT-5.5",
+        "category": "premium",
+        "isEnabled": true,
+        "source": "manual",
+        "createdAt": "2026-11-30T14:41:10.748Z"
+      },
+      {
+        "id": "8cbc0ff1-5ca5-419f-a710-d9e4fbc7dbd0",
+        "modelId": "cx/gpt-5.4",
+        "displayName": "GPT-5.4",
+        "category": "premium",
+        "isEnabled": true,
+        "source": "manual",
+        "createdAt": "2026-11-30T14:41:10.748Z"
+      },
+      {
+        "id": "7f9d0137-92af-41c8-9414-4bdcab27ef0c",
+        "modelId": "cx/gpt-5.4-mini",
+        "displayName": "GPT-5.4 Mini",
+        "category": "general",
+        "isEnabled": true,
+        "source": "manual",
+        "createdAt": "2026-11-30T14:41:10.748Z"
+      },
+      {
+        "id": "56293a31-05df-48df-b2aa-14d24ea6918c",
+        "modelId": "ds/deepseek-v4-pro",
+        "displayName": "DeepSeek V4 Pro",
+        "category": "general",
+        "isEnabled": true,
+        "source": "manual",
+        "createdAt": "2026-11-30T14:41:10.748Z"
+      },
+      {
+        "id": "987fd94e-24f0-42f6-9aed-3694ffbb9955",
+        "modelId": "ds/deepseek-v4-flash",
+        "displayName": "DeepSeek V4 Flash",
+        "category": "general",
+        "isEnabled": true,
+        "source": "manual",
+        "createdAt": "2026-11-30T14:41:10.748Z"
+      },
+      {
+        "id": "6bad725a-b714-4e39-a970-9d55119fc835",
+        "modelId": "groq/llama-3.3-70b-versatile",
+        "displayName": "Llama 3.3 70B",
+        "category": "general",
+        "isEnabled": true,
+        "source": "manual",
+        "createdAt": "2026-11-30T14:41:10.748Z"
+      },
+      {
+        "id": "d1ea3631-a1e4-49f3-ac21-831b6e6c33cc",
+        "modelId": "groq/qwen/qwen3-32b",
+        "displayName": "Qwen 3 32B",
+        "category": "general",
+        "isEnabled": true,
+        "source": "manual",
+        "createdAt": "2026-11-30T14:41:10.748Z"
+      },
+      {
+        "id": "de0038c5-38b1-4670-823f-94b716511ac3",
+        "modelId": "gemini/gemini-3.1-flash-lite-preview",
+        "displayName": "gemini/gemini-3.1-flash-lite-preview",
+        "category": "general",
+        "isEnabled": true,
+        "source": "manual",
+        "createdAt": "2026-11-30T14:41:10.754Z"
+      },
+      {
+        "id": "a0f4b635-7c5a-4dc6-b9fb-4a56cf2da58e",
+        "modelId": "gemini/gemini-3.5-flash-lite",
+        "displayName": "gemini/gemini-3.5-flash-lite",
+        "category": "general",
+        "isEnabled": true,
+        "source": "manual",
+        "createdAt": "2026-11-30T14:41:10.754Z"
+      }
+    ],
+    "usedBy": [
+      "CEO",
+      "BA",
+      "ARCHITECT",
+      "PM",
+      "DEV",
+      "QC",
+      "QA",
+      "MARKETING"
+    ]
+  }
+]

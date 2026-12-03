@@ -1,0 +1,23 @@
+PASS  readiness through nginx: database, Redis and LLM gateway healthy  — database healthy, redis healthy, ninerouter healthy
+PASS  liveness endpoint
+PASS  Swagger disabled in production (ENABLE_SWAGGER=false)
+FAIL  CORS only for CORS_ORIGIN  — http://localhost:8080 → http://localhost:8080, evil.example → *
+PASS  single-page app routes served by nginx
+PASS  realtime: Socket.IO through nginx accepts the login token
+PASS  realtime: a forged token is disconnected
+PASS  demo projects present
+FAIL  4 demo projects completed  — Online Bookstore: failed; Legacy Billing: failed; Unsafe Portal: completed; Library Loans (design): completed; Clinic Booking: failed
+PASS  Online Bookstore has its OOAD artifacts, code and tests  — 48 files
+FAIL  Online Bookstore: OOAD gate passed and acceptance tests executed  — gate 100%, coverage 0%, tests 0 passed
+FAIL  Legacy Billing: DEV refined the code before QA
+FAIL  Unsafe Portal: QA sent the code back to DEV once  — 3 DEV steps, 3 QA reviews
+PASS  RBAC: the viewer cannot create a project
+FAIL  Clinic Booking waits for the board member's approval
+PASS  PDF export of a demo project  — 37750 bytes
+PASS  agent analytics cover the 8 roles  — ARCHITECT, BA, CEO, MARKETING, PM, QA, DEV, QC
+PASS  self-registration gives the viewer role (SIGNUP_ROLE default)  — 201 viewer
+PASS  LLM providers: the 9Router gateway is imported, keys are never returned  — 9Router (openai-compatible, key …••••218a, 21 models)
+FAIL  audit log records the demo (logins, project creation, approval)  — access.denied, auth.register, auth.login, project.export, workflow.failed, agent.task_completed, quality.gate.evaluated, project.create, workflow.started, workflow.completed, agent.anomaly, user.role_change
+
+13/20 checks passed
+exit 1

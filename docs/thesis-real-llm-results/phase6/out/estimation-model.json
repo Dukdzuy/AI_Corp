@@ -1,0 +1,153 @@
+{
+  "trainingProjects": 6,
+  "minRegressionSamples": 6,
+  "roles": [
+    {
+      "role": "ARCHITECT",
+      "samples": 6,
+      "method": "regression",
+      "evaluation": {
+        "maeDurationMs": 1155,
+        "mapeDuration": 0.0879,
+        "maeCost": 0,
+        "mapeCost": null
+      }
+    },
+    {
+      "role": "BA",
+      "samples": 6,
+      "method": "regression",
+      "evaluation": {
+        "maeDurationMs": 7864,
+        "mapeDuration": 0.2821,
+        "maeCost": 0,
+        "mapeCost": null
+      }
+    },
+    {
+      "role": "CEO",
+      "samples": 6,
+      "method": "regression",
+      "evaluation": {
+        "maeDurationMs": 3422,
+        "mapeDuration": 0.46,
+        "maeCost": 0,
+        "mapeCost": null
+      }
+    },
+    {
+      "role": "DEV",
+      "samples": 6,
+      "method": "regression",
+      "evaluation": {
+        "maeDurationMs": 1101,
+        "mapeDuration": 0.1201,
+        "maeCost": 0,
+        "mapeCost": null
+      }
+    },
+    {
+      "role": "MARKETING",
+      "samples": 6,
+      "method": "regression",
+      "evaluation": {
+        "maeDurationMs": 435,
+        "mapeDuration": 0.1197,
+        "maeCost": 0,
+        "mapeCost": null
+      }
+    },
+    {
+      "role": "PM",
+      "samples": 6,
+      "method": "regression",
+      "evaluation": {
+        "maeDurationMs": 1428,
+        "mapeDuration": 0.3204,
+        "maeCost": 0,
+        "mapeCost": null
+      }
+    },
+    {
+      "role": "QA",
+      "samples": 6,
+      "method": "regression",
+      "evaluation": {
+        "maeDurationMs": 313,
+        "mapeDuration": 0.0813,
+        "maeCost": 0,
+        "mapeCost": null
+      }
+    },
+    {
+      "role": "QC",
+      "samples": 6,
+      "method": "regression",
+      "evaluation": {
+        "maeDurationMs": 3610,
+        "mapeDuration": 0.5828,
+        "maeCost": 0,
+        "mapeCost": null
+      }
+    }
+  ],
+  "accuracy": [
+    {
+      "projectId": "bd8405be-b689-4668-93d4-5c20b86de6ef",
+      "projectName": "Shop 2",
+      "stage": "start",
+      "predictedDurationMs": 67983,
+      "actualDurationMs": 65218,
+      "predictedCost": 0,
+      "actualCost": 0,
+      "durationError": -0.0407,
+      "costError": null
+    },
+    {
+      "projectId": "7b087658-1d65-45d2-8aae-ed33cb537dab",
+      "projectName": "Shop 3",
+      "stage": "start",
+      "predictedDurationMs": 66604,
+      "actualDurationMs": 88934,
+      "predictedCost": 0,
+      "actualCost": 0,
+      "durationError": 0.3353,
+      "costError": null
+    },
+    {
+      "projectId": "3402bb16-2818-4e75-a0d0-39b3d79d8d22",
+      "projectName": "Legacy Billing",
+      "stage": "start",
+      "predictedDurationMs": 72735,
+      "actualDurationMs": 65742,
+      "predictedCost": 0,
+      "actualCost": 0,
+      "durationError": -0.0961,
+      "costError": null
+    },
+    {
+      "projectId": "03e83dff-25e0-49e9-baaa-ade2d49227d0",
+      "projectName": "Shop 5",
+      "stage": "start",
+      "predictedDurationMs": 69878,
+      "actualDurationMs": 70622,
+      "predictedCost": 0,
+      "actualCost": 0,
+      "durationError": 0.0106,
+      "costError": null
+    },
+    {
+      "projectId": "6768d366-6363-49a0-98f3-cdf3ae4dddf9",
+      "projectName": "Unsafe Portal",
+      "stage": "start",
+      "predictedDurationMs": 69944,
+      "actualDurationMs": 85201,
+      "predictedCost": 0,
+      "actualCost": 0,
+      "durationError": 0.2181,
+      "costError": null
+    }
+  ],
+  "meanAbsoluteDurationError": 0.1402,
+  "meanAbsoluteCostError": null
+}

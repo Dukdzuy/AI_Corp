@@ -1,0 +1,21 @@
+PASS  health is public
+PASS  projects need a token
+PASS  admin has every permission  — 13 permissions
+PASS  admin makes Bob a viewer
+PASS  role change applies to the existing token
+PASS  viewer cannot create a project
+PASS  viewer can list projects
+PASS  viewer cannot read the audit log
+PASS  board member cannot manage users
+PASS  last admin cannot be demoted
+file:///D:/AI_CORP/AI-CORP/docs/thesis-real-llm-results/phase5/e2e.realllm.mjs:35
+const ok = (r, label) => { if (r.status >= 300) throw new Error(`${label} -> ${r.status} ${JSON.stringify(r.data)}`); return r.data; };
+                                                      ^
+
+Error: webhook -> 403 {"message":"Missing permission: integration:manage","error":"Forbidden","statusCode":403}
+    at ok (file:///D:/AI_CORP/AI-CORP/docs/thesis-real-llm-results/phase5/e2e.realllm.mjs:35:55)
+    at file:///D:/AI_CORP/AI-CORP/docs/thesis-real-llm-results/phase5/e2e.realllm.mjs:84:14
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+
+Node.js v24.22.1
+exit 1

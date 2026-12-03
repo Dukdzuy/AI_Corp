@@ -1,0 +1,123 @@
+[
+  {
+    "event": "workflow.failed",
+    "body": {
+      "id": "1b10239d-2fea-45ba-ad6c-e79c50e85973",
+      "event": "workflow.failed",
+      "occurredAt": "2026-11-30T10:23:12.087Z",
+      "projectId": "f23ed26e-9b58-46a5-b9e1-3e1389cd7cf1",
+      "data": {
+        "runId": "7ba3bad2-f175-4cae-9d4b-c32a9ed2d045",
+        "nodeId": "market",
+        "reason": "Node 'market' failed and has no onFail edge"
+      }
+    }
+  },
+  {
+    "event": "agent.anomaly",
+    "body": {
+      "id": "e806ba2e-3fa7-49a2-9990-2be58b6f0cea",
+      "event": "agent.anomaly",
+      "occurredAt": "2026-11-30T10:23:12.114Z",
+      "projectId": "f23ed26e-9b58-46a5-b9e1-3e1389cd7cf1",
+      "data": {
+        "agentRole": "MARKETING",
+        "type": "repeated_failures",
+        "severity": "high",
+        "message": "MARKETING failed its last 4 steps in a row",
+        "value": 4,
+        "threshold": 3
+      }
+    }
+  },
+  {
+    "event": "workflow.failed",
+    "body": {
+      "id": "8e91d6ed-c18c-4b80-97df-bf0ba07a4a56",
+      "event": "workflow.failed",
+      "occurredAt": "2026-11-30T10:24:47.645Z",
+      "projectId": "9e91de85-1185-48d4-a57b-5cfdb977b923",
+      "data": {
+        "runId": "43129c20-bd55-4e52-9def-3e8eb19745b2",
+        "nodeId": "analysis_design",
+        "reason": "Node 'analysis_design' failed and has no onFail edge"
+      }
+    }
+  },
+  {
+    "event": "agent.anomaly",
+    "body": {
+      "id": "666bd646-3476-472d-acf8-c7acd9084f27",
+      "event": "agent.anomaly",
+      "occurredAt": "2026-11-30T10:24:47.659Z",
+      "projectId": "9e91de85-1185-48d4-a57b-5cfdb977b923",
+      "data": {
+        "agentRole": "BA",
+        "type": "repeated_failures",
+        "severity": "high",
+        "message": "BA failed its last 4 steps in a row",
+        "value": 4,
+        "threshold": 3
+      }
+    }
+  },
+  {
+    "event": "agent.anomaly",
+    "body": {
+      "id": "6c870afc-2d4b-421e-9835-531f4b2fff4c",
+      "event": "agent.anomaly",
+      "occurredAt": "2026-11-30T10:24:47.664Z",
+      "projectId": "9e91de85-1185-48d4-a57b-5cfdb977b923",
+      "data": {
+        "agentRole": "BA",
+        "type": "low_quality",
+        "severity": "medium",
+        "message": "BA quality is low: 39% succeeded without retry (18 samples)",
+        "value": 0.3889,
+        "threshold": 0.5
+      }
+    }
+  },
+  {
+    "event": "workflow.failed",
+    "body": {
+      "id": "6e4200bf-39cd-46e9-ad71-cef39f3555dc",
+      "event": "workflow.failed",
+      "occurredAt": "2026-11-30T10:26:06.559Z",
+      "projectId": "0195671b-e79e-478e-afc4-782370e7a857",
+      "data": {
+        "runId": "da64f7bf-99cc-457f-a697-444127828ccd",
+        "nodeId": "analysis_design",
+        "reason": "Node 'analysis_design' failed and has no onFail edge"
+      }
+    }
+  },
+  {
+    "event": "workflow.failed",
+    "body": {
+      "id": "1e1b1617-7138-493c-a0f4-4c83d2b4c428",
+      "event": "workflow.failed",
+      "occurredAt": "2026-11-30T10:27:31.303Z",
+      "projectId": "abd3b0f0-a66c-48bd-a937-12c2ee9f7341",
+      "data": {
+        "runId": "9183bd8b-a949-4b28-beb6-d1999b68415c",
+        "nodeId": "analysis_design",
+        "reason": "Node 'analysis_design' failed and has no onFail edge"
+      }
+    }
+  },
+  {
+    "event": "workflow.failed",
+    "body": {
+      "id": "a6942747-7772-427b-8b0a-81c0d761b680",
+      "event": "workflow.failed",
+      "occurredAt": "2026-11-30T10:28:47.598Z",
+      "projectId": "6c00d6a5-ae52-4515-97ea-31835be2b6aa",
+      "data": {
+        "runId": "4349552c-282e-4224-9330-4dac6ca33910",
+        "nodeId": "analysis_design",
+        "reason": "Node 'analysis_design' failed and has no onFail edge"
+      }
+    }
+  }
+]

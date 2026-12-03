@@ -1,0 +1,363 @@
+{
+  "db": "ai_corp_realllm",
+  "collectedAt": "2026-11-30T10:12:04.165Z",
+  "agents": [
+    {
+      "role": "ARCHITECT",
+      "modelRouteConfig": {
+        "model": "oc/deepseek-v4.1-flash-free",
+        "provider": "opencode",
+        "providerId": "a233a787-02cc-4c42-954f-fa4efc1ca6a8",
+        "fallbackProvider": "opencode"
+      }
+    },
+    {
+      "role": "BA",
+      "modelRouteConfig": {
+        "model": "oc/flint-40b-free",
+        "provider": "opencode",
+        "providerId": "a233a787-02cc-4c42-954f-fa4efc1ca6a8",
+        "fallbackProvider": "opencode"
+      }
+    },
+    {
+      "role": "CEO",
+      "modelRouteConfig": {
+        "model": "oc/nemotron-3.5-lightning-free",
+        "provider": "opencode",
+        "providerId": "a233a787-02cc-4c42-954f-fa4efc1ca6a8",
+        "fallbackProvider": "opencode"
+      }
+    },
+    {
+      "role": "DEV",
+      "modelRouteConfig": {
+        "model": "oc/mimo-v2.6-flash-free",
+        "provider": "opencode",
+        "providerId": "a233a787-02cc-4c42-954f-fa4efc1ca6a8",
+        "fallbackProvider": "opencode"
+      }
+    },
+    {
+      "role": "MARKETING",
+      "modelRouteConfig": {
+        "model": "oc/nemotron-3.5-lightning-free",
+        "provider": "opencode",
+        "providerId": "a233a787-02cc-4c42-954f-fa4efc1ca6a8",
+        "fallbackProvider": "opencode"
+      }
+    },
+    {
+      "role": "PM",
+      "modelRouteConfig": {
+        "model": "oc/nemotron-3.5-super-vl-free",
+        "provider": "opencode",
+        "providerId": "a233a787-02cc-4c42-954f-fa4efc1ca6a8",
+        "fallbackProvider": "opencode"
+      }
+    },
+    {
+      "role": "QA",
+      "modelRouteConfig": {
+        "model": "oc/nemotron-3.5-super-vl-free",
+        "provider": "opencode",
+        "providerId": "a233a787-02cc-4c42-954f-fa4efc1ca6a8",
+        "fallbackProvider": "opencode"
+      }
+    },
+    {
+      "role": "QC",
+      "modelRouteConfig": {
+        "model": "oc/deepseek-v4.1-flash-free",
+        "provider": "opencode",
+        "providerId": "a233a787-02cc-4c42-954f-fa4efc1ca6a8",
+        "fallbackProvider": "opencode"
+      }
+    }
+  ],
+  "projects": [
+    {
+      "name": "Shop 1",
+      "id": "d8fafc6f-fea2-4b11-b084-54037cece5b0",
+      "projectStatus": "active",
+      "runStatus": "failed",
+      "durationS": 103,
+      "steps": 7,
+      "failedSteps": [
+        "null/analysis_design: Sub-workflow ooad-analysis-design failed: 429 [429]: {\"type\":\"error\",\"error\":{\"type\":\"FreeUsageLimitError\",\"message\":\"Free usage limit reached. Free models work in OpenCode (https://opencode.ai); subscribe to OpenCode Go to keep going: https://opencode.ai/go\"}}",
+        "BA/analyze: OOAD schema validation failed for UseCaseData: [{\"validation\":\"regex\",\"code\":\"invalid_string\",\"message\":\"Use case ID must follow format UC-XXX\",\"path\":[\"useCases\",2,\"id\"]},{\"received\":\" \",\"code\":\"invalid_enum_value\",\"options\":[\"High\",\"Medium\",\"Low\"],\"path\":[\"useCases\",4,\"priority\"],\"message\":\"Invali",
+        "ARCHITECT/design: 429 [429]: {\"type\":\"error\",\"error\":{\"type\":\"FreeUsageLimitError\",\"message\":\"Free usage limit reached. Free models work in OpenCode (https://opencode.ai); subscribe to OpenCode Go to keep going: https://opencode.ai/go\"}}",
+        "ARCHITECT/design: 429 [429]: {\"type\":\"error\",\"error\":{\"type\":\"FreeUsageLimitError\",\"message\":\"Free usage limit reached. Free models work in OpenCode (https://opencode.ai); subscribe to OpenCode Go to keep going: https://opencode.ai/go\"}}",
+        "ARCHITECT/design: 429 [429]: {\"type\":\"error\",\"error\":{\"type\":\"FreeUsageLimitError\",\"message\":\"Free usage limit reached. Free models work in OpenCode (https://opencode.ai); subscribe to OpenCode Go to keep going: https://opencode.ai/go\"}}",
+        "ARCHITECT/design: 429 [429]: {\"type\":\"error\",\"error\":{\"type\":\"FreeUsageLimitError\",\"message\":\"Free usage limit reached. Free models work in OpenCode (https://opencode.ai); subscribe to OpenCode Go to keep going: https://opencode.ai/go\"}}"
+      ],
+      "stepRetries": 0,
+      "devRuns": 0,
+      "qaReviews": 0,
+      "qaVerdicts": [],
+      "gatePassRate": 0,
+      "lastGateScore": null,
+      "useCases": 5,
+      "entities": 0,
+      "patterns": 0,
+      "ucTestCoverage": null,
+      "traceability": null,
+      "codeQualityScore": null,
+      "llmCalls": 3,
+      "tokens": 5082,
+      "promptTokens": 3437,
+      "completionTokens": 1645,
+      "cost": 0,
+      "llmMs": 24533,
+      "fallbacks": 3,
+      "models": [
+        "CEO:nemotron-3.5-lightning-free",
+        "BA:flint-40b-free"
+      ]
+    },
+    {
+      "name": "Shop 2",
+      "id": "5020353d-7204-422e-a01d-14d836d7cbd7",
+      "projectStatus": "active",
+      "runStatus": "running",
+      "durationS": null,
+      "steps": 4,
+      "failedSteps": [
+        "BA/analyze: OOAD schema validation failed for UseCaseData: [{\"code\":\"too_small\",\"minimum\":5,\"type\":\"array\",\"inclusive\":true,\"exact\":false,\"message\":\"At least 5 use cases required\",\"path\":[\"useCases\"]}]",
+        "BA/analyze: OOAD schema validation failed for UseCaseData: [{\"code\":\"too_small\",\"minimum\":5,\"type\":\"array\",\"inclusive\":true,\"exact\":false,\"message\":\"At least 5 use cases required\",\"path\":[\"useCases\"]},{\"validation\":\"regex\",\"code\":\"invalid_string\",\"message\":\"Use case ID must follow format UC-XXX\",\"path\":[\"useCas"
+      ],
+      "stepRetries": 0,
+      "devRuns": 0,
+      "qaReviews": 0,
+      "qaVerdicts": [],
+      "gatePassRate": 0,
+      "lastGateScore": null,
+      "useCases": 0,
+      "entities": 0,
+      "patterns": 0,
+      "ucTestCoverage": null,
+      "traceability": null,
+      "codeQualityScore": null,
+      "llmCalls": 3,
+      "tokens": 5302,
+      "promptTokens": 3437,
+      "completionTokens": 1865,
+      "cost": 0,
+      "llmMs": 26270,
+      "fallbacks": 3,
+      "models": [
+        "CEO:nemotron-3.5-lightning-free",
+        "BA:flint-40b-free"
+      ]
+    }
+  ],
+  "roleStats": [
+    {
+      "role": "CEO",
+      "steps": 2,
+      "p50": 3044,
+      "p95": 3199,
+      "max": 3199,
+      "llmP50": 2264,
+      "platformP50": 780,
+      "platformP95": 786,
+      "platformMax": 786,
+      "llmCalls": 2
+    },
+    {
+      "role": "BA",
+      "steps": 1,
+      "p50": 15133,
+      "p95": 15133,
+      "max": 15133,
+      "llmP50": 14532,
+      "platformP50": 601,
+      "platformP95": 601,
+      "platformMax": 601,
+      "llmCalls": 1
+    }
+  ],
+  "overall": {
+    "steps": 3,
+    "p50": 3199,
+    "p95": 15133,
+    "p99": 15133,
+    "max": 15133,
+    "platformP50": 780,
+    "platformP95": 786,
+    "platformMax": 786,
+    "over2sPlatform": []
+  },
+  "steps": [
+    {
+      "id": "11a53ef8-8c51-4e18-aa3d-0f56fb3c6a8b",
+      "projectId": "d8fafc6f-fea2-4b11-b084-54037cece5b0",
+      "workflowRunId": "9352e8d6-98a0-4fb8-a1d2-a17541b4ee1e",
+      "nodeId": "start",
+      "agentRole": "CEO",
+      "status": "completed",
+      "retryCount": 0,
+      "startedAt": "2026-11-30T10:09:46.964",
+      "completedAt": "2026-11-30T10:09:50.008",
+      "durationMs": 3044,
+      "error": null,
+      "qa_approved": null,
+      "llmCalls": 1,
+      "llmMs": 2264,
+      "platformMs": 780
+    },
+    {
+      "id": "c67bc7e0-baa1-4e3f-9c69-6e5e04408d1d",
+      "projectId": "d8fafc6f-fea2-4b11-b084-54037cece5b0",
+      "workflowRunId": "a65d2344-3e25-4ebe-8b49-096e634645be",
+      "nodeId": "analyze",
+      "agentRole": "BA",
+      "status": "failed",
+      "retryCount": 0,
+      "startedAt": "2026-11-30T10:09:50.057",
+      "completedAt": "2026-11-30T10:09:58.022",
+      "durationMs": 7960,
+      "error": "OOAD schema validation failed for UseCaseData: [{\"validation\":\"regex\",\"code\":\"invalid_string\",\"message\":\"Use case ID must follow format UC-XXX\",\"path\":[\"useCases\",2,\"id\"]},{\"received\":\" \",\"code\":\"invalid_enum_value\",\"options\":[\"High\",\"Medium\",\"Low\"],\"path\":[\"useCases\",4,\"priority\"],\"message\":\"Invali",
+      "qa_approved": null,
+      "llmCalls": 1,
+      "llmMs": 7737,
+      "platformMs": 223
+    },
+    {
+      "id": "b772e6e8-daf7-4e5f-8341-a7c2530c9c1c",
+      "projectId": "d8fafc6f-fea2-4b11-b084-54037cece5b0",
+      "workflowRunId": "a65d2344-3e25-4ebe-8b49-096e634645be",
+      "nodeId": "analyze",
+      "agentRole": "BA",
+      "status": "completed",
+      "retryCount": 0,
+      "startedAt": "2026-11-30T10:09:59.041",
+      "completedAt": "2026-11-30T10:10:14.174",
+      "durationMs": 15133,
+      "error": null,
+      "qa_approved": null,
+      "llmCalls": 1,
+      "llmMs": 14532,
+      "platformMs": 601
+    },
+    {
+      "id": "c66690cc-b53a-41b1-a7cc-2ab609623e58",
+      "projectId": "d8fafc6f-fea2-4b11-b084-54037cece5b0",
+      "workflowRunId": "a65d2344-3e25-4ebe-8b49-096e634645be",
+      "nodeId": "design",
+      "agentRole": "ARCHITECT",
+      "status": "failed",
+      "retryCount": 0,
+      "startedAt": "2026-11-30T10:10:14.185",
+      "completedAt": "2026-11-30T10:10:31.02",
+      "durationMs": 16830,
+      "error": "429 [429]: {\"type\":\"error\",\"error\":{\"type\":\"FreeUsageLimitError\",\"message\":\"Free usage limit reached. Free models work in OpenCode (https://opencode.ai); subscribe to OpenCode Go to keep going: https://opencode.ai/go\"}}",
+      "qa_approved": null,
+      "llmCalls": 0,
+      "llmMs": 0,
+      "platformMs": 16830
+    },
+    {
+      "id": "2a4ea9d4-9d4a-4da5-9d49-24792eb1bb5e",
+      "projectId": "d8fafc6f-fea2-4b11-b084-54037cece5b0",
+      "workflowRunId": "a65d2344-3e25-4ebe-8b49-096e634645be",
+      "nodeId": "design",
+      "agentRole": "ARCHITECT",
+      "status": "failed",
+      "retryCount": 0,
+      "startedAt": "2026-11-30T10:10:32.035",
+      "completedAt": "2026-11-30T10:10:49.875",
+      "durationMs": 17835,
+      "error": "429 [429]: {\"type\":\"error\",\"error\":{\"type\":\"FreeUsageLimitError\",\"message\":\"Free usage limit reached. Free models work in OpenCode (https://opencode.ai); subscribe to OpenCode Go to keep going: https://opencode.ai/go\"}}",
+      "qa_approved": null,
+      "llmCalls": 0,
+      "llmMs": 0,
+      "platformMs": 17835
+    },
+    {
+      "id": "d8f204ca-1373-4738-8307-6ac626de962b",
+      "projectId": "d8fafc6f-fea2-4b11-b084-54037cece5b0",
+      "workflowRunId": "a65d2344-3e25-4ebe-8b49-096e634645be",
+      "nodeId": "design",
+      "agentRole": "ARCHITECT",
+      "status": "failed",
+      "retryCount": 0,
+      "startedAt": "2026-11-30T10:10:51.892",
+      "completedAt": "2026-11-30T10:11:08.886",
+      "durationMs": 16989,
+      "error": "429 [429]: {\"type\":\"error\",\"error\":{\"type\":\"FreeUsageLimitError\",\"message\":\"Free usage limit reached. Free models work in OpenCode (https://opencode.ai); subscribe to OpenCode Go to keep going: https://opencode.ai/go\"}}",
+      "qa_approved": null,
+      "llmCalls": 0,
+      "llmMs": 0,
+      "platformMs": 16989
+    },
+    {
+      "id": "b4c10731-3295-48fe-ad21-ad44696f18f1",
+      "projectId": "d8fafc6f-fea2-4b11-b084-54037cece5b0",
+      "workflowRunId": "a65d2344-3e25-4ebe-8b49-096e634645be",
+      "nodeId": "design",
+      "agentRole": "ARCHITECT",
+      "status": "failed",
+      "retryCount": 0,
+      "startedAt": "2026-11-30T10:11:12.902",
+      "completedAt": "2026-11-30T10:11:29.802",
+      "durationMs": 16896,
+      "error": "429 [429]: {\"type\":\"error\",\"error\":{\"type\":\"FreeUsageLimitError\",\"message\":\"Free usage limit reached. Free models work in OpenCode (https://opencode.ai); subscribe to OpenCode Go to keep going: https://opencode.ai/go\"}}",
+      "qa_approved": null,
+      "llmCalls": 0,
+      "llmMs": 0,
+      "platformMs": 16896
+    },
+    {
+      "id": "79a1ebc2-28f8-46b3-bec4-552da071df13",
+      "projectId": "5020353d-7204-422e-a01d-14d836d7cbd7",
+      "workflowRunId": "3e32de1e-8e05-4a3d-9091-28b51a93589d",
+      "nodeId": "start",
+      "agentRole": "CEO",
+      "status": "completed",
+      "retryCount": 0,
+      "startedAt": "2026-11-30T10:11:30.335",
+      "completedAt": "2026-11-30T10:11:33.534",
+      "durationMs": 3199,
+      "error": null,
+      "qa_approved": null,
+      "llmCalls": 1,
+      "llmMs": 2413,
+      "platformMs": 786
+    },
+    {
+      "id": "a2e744ce-ed68-4888-956c-bff37fd80563",
+      "projectId": "5020353d-7204-422e-a01d-14d836d7cbd7",
+      "workflowRunId": "d319abfe-a2c2-446d-93b2-20195efb3471",
+      "nodeId": "analyze",
+      "agentRole": "BA",
+      "status": "failed",
+      "retryCount": 0,
+      "startedAt": "2026-11-30T10:11:33.572",
+      "completedAt": "2026-11-30T10:11:53.69",
+      "durationMs": 20108,
+      "error": "OOAD schema validation failed for UseCaseData: [{\"code\":\"too_small\",\"minimum\":5,\"type\":\"array\",\"inclusive\":true,\"exact\":false,\"message\":\"At least 5 use cases required\",\"path\":[\"useCases\"]}]",
+      "qa_approved": null,
+      "llmCalls": 1,
+      "llmMs": 19955,
+      "platformMs": 153
+    },
+    {
+      "id": "c5a21ac8-792e-4f3e-8ad2-4d8e73cad21f",
+      "projectId": "5020353d-7204-422e-a01d-14d836d7cbd7",
+      "workflowRunId": "d319abfe-a2c2-446d-93b2-20195efb3471",
+      "nodeId": "analyze",
+      "agentRole": "BA",
+      "status": "failed",
+      "retryCount": 0,
+      "startedAt": "2026-11-30T10:11:54.707",
+      "completedAt": "2026-11-30T10:11:58.906",
+      "durationMs": 4194,
+      "error": "OOAD schema validation failed for UseCaseData: [{\"code\":\"too_small\",\"minimum\":5,\"type\":\"array\",\"inclusive\":true,\"exact\":false,\"message\":\"At least 5 use cases required\",\"path\":[\"useCases\"]},{\"validation\":\"regex\",\"code\":\"invalid_string\",\"message\":\"Use case ID must follow format UC-XXX\",\"path\":[\"useCas",
+      "qa_approved": null,
+      "llmCalls": 1,
+      "llmMs": 3902,
+      "platformMs": 292
+    }
+  ]
+}

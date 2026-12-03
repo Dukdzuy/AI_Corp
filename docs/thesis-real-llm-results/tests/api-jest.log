@@ -1,0 +1,1150 @@
+npm notice run @ai-corp/api@0.1.0 npx
+npm notice run jest --coverage --coverageReporters=text-summary --coverageReporters=json-summary
+jest-haste-map: Haste module naming collision: legacy-billing
+  The following files share their name; please adjust your hasteImpl:
+    * <rootDir>\workspace\projects\3174aa51-9cd4-450e-ba34-42db77785e59\package.json
+    * <rootDir>\workspace\projects\3402bb16-2818-4e75-a0d0-39b3d79d8d22\package.json
+
+jest-haste-map: Haste module naming collision: unsafe-portal
+  The following files share their name; please adjust your hasteImpl:
+    * <rootDir>\workspace\projects\6768d366-6363-49a0-98f3-cdf3ae4dddf9\package.json
+    * <rootDir>\workspace\projects\9413b6c3-029f-4a06-9614-784b2324d116\package.json
+
+jest-haste-map: Haste module naming collision: online-bookstore
+  The following files share their name; please adjust your hasteImpl:
+    * <rootDir>\workspace\projects\57c07fca-9e46-4e78-96c1-7ca039921325\package.json
+    * <rootDir>\workspace\projects\d51f47f8-c6e0-4c31-a4e8-e73c7089ee24\package.json
+
+jest-haste-map: Haste module naming collision: generated-project
+  The following files share their name; please adjust your hasteImpl:
+    * <rootDir>\workspace\projects\2e3dc231-409a-46a3-866e-4cd2e53d1cde\package.json
+    * <rootDir>\workspace\projects\db60b1e9-0bb9-413b-968a-9bdc720f0ceb\package.json
+
+jest-haste-map: Haste module naming collision: shop-1
+  The following files share their name; please adjust your hasteImpl:
+    * <rootDir>\workspace\projects\057a49ea-5a19-43de-85c1-7426e80a75be\package.json
+    * <rootDir>\workspace\projects\7b488bdf-d958-43e9-ab11-0393498944be\package.json
+
+ts-jest[ts-jest-transformer] (WARN) Got a `.js` file to compile while `allowJs` option is not set to `true` (file: D:\AI_CORP\AI-CORP\packages\shared-types\dist\index.js). To fix this:
+  - if you want TypeScript to process JS files, set `allowJs` to `true` in your TypeScript config (usually tsconfig.json)
+  - if you do not want TypeScript to process your `.js` files, in your Jest config change the `transform` key which value is `ts-jest` so that it does not match `.js` files anymore
+ts-jest[ts-jest-transformer] (WARN) Got a `.js` file to compile while `allowJs` option is not set to `true` (file: D:\AI_CORP\AI-CORP\packages\shared-types\dist\agent.types.js). To fix this:
+  - if you want TypeScript to process JS files, set `allowJs` to `true` in your TypeScript config (usually tsconfig.json)
+  - if you do not want TypeScript to process your `.js` files, in your Jest config change the `transform` key which value is `ts-jest` so that it does not match `.js` files anymore
+ts-jest[ts-jest-transformer] (WARN) Got a `.js` file to compile while `allowJs` option is not set to `true` (file: D:\AI_CORP\AI-CORP\packages\shared-types\dist\task.types.js). To fix this:
+  - if you want TypeScript to process JS files, set `allowJs` to `true` in your TypeScript config (usually tsconfig.json)
+  - if you do not want TypeScript to process your `.js` files, in your Jest config change the `transform` key which value is `ts-jest` so that it does not match `.js` files anymore
+ts-jest[ts-jest-transformer] (WARN) Got a `.js` file to compile while `allowJs` option is not set to `true` (file: D:\AI_CORP\AI-CORP\packages\shared-types\dist\workflow.types.js). To fix this:
+  - if you want TypeScript to process JS files, set `allowJs` to `true` in your TypeScript config (usually tsconfig.json)
+  - if you do not want TypeScript to process your `.js` files, in your Jest config change the `transform` key which value is `ts-jest` so that it does not match `.js` files anymore
+ts-jest[ts-jest-transformer] (WARN) Got a `.js` file to compile while `allowJs` option is not set to `true` (file: D:\AI_CORP\AI-CORP\packages\shared-types\dist\websocket.types.js). To fix this:
+  - if you want TypeScript to process JS files, set `allowJs` to `true` in your TypeScript config (usually tsconfig.json)
+  - if you do not want TypeScript to process your `.js` files, in your Jest config change the `transform` key which value is `ts-jest` so that it does not match `.js` files anymore
+ts-jest[ts-jest-transformer] (WARN) Got a `.js` file to compile while `allowJs` option is not set to `true` (file: D:\AI_CORP\AI-CORP\packages\shared-types\dist\security.types.js). To fix this:
+  - if you want TypeScript to process JS files, set `allowJs` to `true` in your TypeScript config (usually tsconfig.json)
+  - if you do not want TypeScript to process your `.js` files, in your Jest config change the `transform` key which value is `ts-jest` so that it does not match `.js` files anymore
+[95m[Nest] 4400  - [39m11/30/2026, 9:56:07 PM [95m  DEBUG[39m [38;5;3m[SandboxExecutor] [39m[95mExecuting tool 'test_tool' with command: echo "test"[39m
+[95m[Nest] 4400  - [39m11/30/2026, 9:56:07 PM [95m  DEBUG[39m [38;5;3m[SandboxExecutor] [39m[95mexecuteInSandbox[39m
+[32m[Nest] 4400  - [39m11/30/2026, 9:56:07 PM [32m    LOG[39m [38;5;3m[SandboxExecutor] [39m[32m{"event":"tool_execution","toolName":"test_tool","command":"echo \"test\"","success":true,"executionTimeMs":92,"mode":"local_fallback"}[39m
+PASS src/modules/tools/sandbox.executor.spec.ts (16.091 s)
+[32m[Nest] 4400  - [39m11/30/2026, 9:56:07 PM [32m    LOG[39m [38;5;3m[SandboxExecutor] [39m[32mDocker daemon available for sandbox execution[39m
+[32m[Nest] 4400  - [39m11/30/2026, 9:56:07 PM [32m    LOG[39m [38;5;3m[SandboxExecutor] [39m[32mDocker daemon available for sandbox execution[39m
+[32m[Nest] 4400  - [39m11/30/2026, 9:56:07 PM [32m    LOG[39m [38;5;3m[SandboxExecutor] [39m[32mDocker daemon available for sandbox execution[39m
+[32m[Nest] 4400  - [39m11/30/2026, 9:56:07 PM [32m    LOG[39m [38;5;3m[SandboxExecutor] [39m[32mDocker daemon available for sandbox execution[39m
+[32m[Nest] 4400  - [39m11/30/2026, 9:56:07 PM [32m    LOG[39m [38;5;3m[SandboxExecutor] [39m[32mDocker daemon available for sandbox execution[39m
+[32m[Nest] 4400  - [39m11/30/2026, 9:56:07 PM [32m    LOG[39m [38;5;3m[SandboxExecutor] [39m[32mDocker daemon available for sandbox execution[39m
+[32m[Nest] 4400  - [39m11/30/2026, 9:56:07 PM [32m    LOG[39m [38;5;3m[SandboxExecutor] [39m[32mDocker daemon available for sandbox execution[39m
+[32m[Nest] 4400  - [39m11/30/2026, 9:56:07 PM [32m    LOG[39m [38;5;3m[SandboxExecutor] [39m[32mDocker daemon available for sandbox execution[39m
+[32m[Nest] 4400  - [39m11/30/2026, 9:56:07 PM [32m    LOG[39m [38;5;3m[SandboxExecutor] [39m[32mDocker daemon available for sandbox execution[39m
+[32m[Nest] 4400  - [39m11/30/2026, 9:56:07 PM [32m    LOG[39m [38;5;3m[SandboxExecutor] [39m[32mDocker daemon available for sandbox execution[39m
+[32m[Nest] 4400  - [39m11/30/2026, 9:56:07 PM [32m    LOG[39m [38;5;3m[SandboxExecutor] [39m[32mDocker daemon available for sandbox execution[39m
+[32m[Nest] 4400  - [39m11/30/2026, 9:56:07 PM [32m    LOG[39m [38;5;3m[SandboxExecutor] [39m[32mDocker daemon available for sandbox execution[39m
+[32m[Nest] 4400  - [39m11/30/2026, 9:56:07 PM [32m    LOG[39m [38;5;3m[SandboxExecutor] [39m[32mDocker daemon available for sandbox execution[39m
+[32m[Nest] 4400  - [39m11/30/2026, 9:56:07 PM [32m    LOG[39m [38;5;3m[SandboxExecutor] [39m[32mDocker daemon available for sandbox execution[39m
+[32m[Nest] 4400  - [39m11/30/2026, 9:56:07 PM [32m    LOG[39m [38;5;3m[SandboxExecutor] [39m[32mDocker daemon available for sandbox execution[39m
+[32m[Nest] 4400  - [39m11/30/2026, 9:56:07 PM [32m    LOG[39m [38;5;3m[SandboxExecutor] [39m[32mDocker daemon available for sandbox execution[39m
+[32m[Nest] 4400  - [39m11/30/2026, 9:56:07 PM [32m    LOG[39m [38;5;3m[SandboxExecutor] [39m[32mDocker daemon available for sandbox execution[39m
+[32m[Nest] 4400  - [39m11/30/2026, 9:56:07 PM [32m    LOG[39m [38;5;3m[SandboxExecutor] [39m[32mDocker daemon available for sandbox execution[39m
+[31m[Nest] 22480  - [39m11/30/2026, 9:56:10 PM [31m  ERROR[39m [38;5;3m[MemoryService] [39m[31mFailed to delete memory: Database error[39m
+PASS src/modules/memory/memory.service.spec.ts (19.264 s)
+PASS tests/unit/domain/entities-and-value-objects.spec.ts (5.558 s)
+[32m[Nest] 4400  - [39m11/30/2026, 9:56:12 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mSubscribed handler to event type: workflow.paused[39m
+[32m[Nest] 4400  - [39m11/30/2026, 9:56:12 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mPublishing event: workflow.paused (eventId: dba97713-f72f-4bdd-912a-c14062db4ae4)[39m
+[32m[Nest] 22480  - [39m11/30/2026, 9:56:14 PM [32m    LOG[39m [38;5;3m[SandboxExecutor] [39m[32mDocker daemon available for sandbox execution[39m
+[33m[Nest] 22480  - [39m11/30/2026, 9:56:14 PM [33m   WARN[39m [38;5;3m[ProjectTestRunner] [39m[33mProject shop: tests not executed - Docker is not available and the local fallback is disabled (set SANDBOX_ALLOW_LOCAL_RUN=true to allow it)[39m
+[32m[Nest] 22480  - [39m11/30/2026, 9:56:14 PM [32m    LOG[39m [38;5;3m[SandboxExecutor] [39m[32mDocker daemon available for sandbox execution[39m
+[32m[Nest] 22480  - [39m11/30/2026, 9:56:14 PM [32m    LOG[39m [38;5;3m[SandboxExecutor] [39m[32mDocker daemon available for sandbox execution[39m
+[32m[Nest] 22480  - [39m11/30/2026, 9:56:14 PM [32m    LOG[39m [38;5;3m[SandboxExecutor] [39m[32mDocker daemon available for sandbox execution[39m
+[32m[Nest] 22480  - [39m11/30/2026, 9:56:15 PM [32m    LOG[39m [38;5;3m[SandboxExecutor] [39m[32mDocker daemon available for sandbox execution[39m
+[32m[Nest] 24904  - [39m11/30/2026, 9:56:17 PM [32m    LOG[39m [38;5;3m[TemplateService] [39m[32mUsing custom template path: D:\AI_CORP\AI-CORP\apps\api\src\modules\agents\templates\ooad[39m
+[32m[Nest] 24904  - [39m11/30/2026, 9:56:17 PM [32m    LOG[39m [38;5;3m[TemplateService] [39m[32mUsing custom template path: D:\AI_CORP\AI-CORP\apps\api\src\modules\agents\templates\ooad[39m
+[32m[Nest] 24904  - [39m11/30/2026, 9:56:17 PM [32m    LOG[39m [38;5;3m[TemplateService] [39m[32mUsing custom template path: D:\AI_CORP\AI-CORP\apps\api\src\modules\agents\templates\ooad[39m
+[95m[Nest] 24904  - [39m11/30/2026, 9:56:17 PM [95m  DEBUG[39m [38;5;3m[TemplateService] [39m[95mLoading template from D:\AI_CORP\AI-CORP\apps\api\src\modules\agents\templates\ooad\use-case-template.md[39m
+[95m[Nest] 24904  - [39m11/30/2026, 9:56:17 PM [95m  DEBUG[39m [38;5;3m[TemplateService] [39m[95mLoading template from D:\AI_CORP\AI-CORP\apps\api\src\modules\agents\templates\ooad\use-case-diagram.puml[39m
+[32m[Nest] 24904  - [39m11/30/2026, 9:56:17 PM [32m    LOG[39m [38;5;3m[OOADArtifactService] [39m[32mWrote 2 OOAD file(s) under projects/project-456[39m
+[32m[Nest] 24904  - [39m11/30/2026, 9:56:17 PM [32m    LOG[39m [38;5;3m[BAActionStrategy] [39m[32mBA wrote OOAD artifacts for project project-456[39m
+[32m[Nest] 24904  - [39m11/30/2026, 9:56:17 PM [32m    LOG[39m [38;5;3m[BAActionStrategy] [39m[32mSaved OOAD metadata to project project-456[39m
+[31m[Nest] 24904  - [39m11/30/2026, 9:56:17 PM [31m  ERROR[39m [38;5;3m[BAActionStrategy] [39m[31mOOAD Schema validation failed: [
+  {
+    "code": "too_small",
+    "minimum": 5,
+    "type": "array",
+    "inclusive": true,
+    "exact": false,
+    "message": "At least 5 use cases required",
+    "path": [
+      "useCases"
+    ]
+  }
+][39m
+[32m[Nest] 24904  - [39m11/30/2026, 9:56:17 PM [32m    LOG[39m [38;5;3m[TemplateService] [39m[32mUsing custom template path: D:\AI_CORP\AI-CORP\apps\api\src\modules\agents\templates\ooad[39m
+[32m[Nest] 24904  - [39m11/30/2026, 9:56:17 PM [32m    LOG[39m [38;5;3m[TemplateService] [39m[32mUsing custom template path: D:\AI_CORP\AI-CORP\apps\api\src\modules\agents\templates\ooad[39m
+[95m[Nest] 24904  - [39m11/30/2026, 9:56:17 PM [95m  DEBUG[39m [38;5;3m[TemplateService] [39m[95mLoading template from D:\AI_CORP\AI-CORP\apps\api\src\modules\agents\templates\ooad\domain-model-template.puml[39m
+[95m[Nest] 24904  - [39m11/30/2026, 9:56:17 PM [95m  DEBUG[39m [38;5;3m[TemplateService] [39m[95mLoading template from D:\AI_CORP\AI-CORP\apps\api\src\modules\agents\templates\ooad\class-diagram.puml[39m
+[95m[Nest] 24904  - [39m11/30/2026, 9:56:17 PM [95m  DEBUG[39m [38;5;3m[TemplateService] [39m[95mLoading template from D:\AI_CORP\AI-CORP\apps\api\src\modules\agents\templates\ooad\architecture-patterns-template.md[39m
+[95m[Nest] 24904  - [39m11/30/2026, 9:56:17 PM [95m  DEBUG[39m [38;5;3m[TemplateService] [39m[95mLoading template from D:\AI_CORP\AI-CORP\apps\api\src\modules\agents\templates\ooad\sequence-diagram.puml[39m
+[95m[Nest] 24904  - [39m11/30/2026, 9:56:17 PM [95m  DEBUG[39m [38;5;3m[TemplateService] [39m[95mLoading template from D:\AI_CORP\AI-CORP\apps\api\src\modules\agents\templates\ooad\skeleton\value-object.ts.hbs[39m
+[95m[Nest] 24904  - [39m11/30/2026, 9:56:17 PM [95m  DEBUG[39m [38;5;3m[TemplateService] [39m[95mLoading template from D:\AI_CORP\AI-CORP\apps\api\src\modules\agents\templates\ooad\skeleton\entity.ts.hbs[39m
+[95m[Nest] 24904  - [39m11/30/2026, 9:56:17 PM [95m  DEBUG[39m [38;5;3m[TemplateService] [39m[95mLoading template from D:\AI_CORP\AI-CORP\apps\api\src\modules\agents\templates\ooad\skeleton\repository.interface.ts.hbs[39m
+[95m[Nest] 24904  - [39m11/30/2026, 9:56:17 PM [95m  DEBUG[39m [38;5;3m[TemplateService] [39m[95mLoading template from D:\AI_CORP\AI-CORP\apps\api\src\modules\agents\templates\ooad\skeleton\service.ts.hbs[39m
+[95m[Nest] 24904  - [39m11/30/2026, 9:56:17 PM [95m  DEBUG[39m [38;5;3m[TemplateService] [39m[95mLoading template from D:\AI_CORP\AI-CORP\apps\api\src\modules\agents\templates\ooad\skeleton\in-memory-repository.ts.hbs[39m
+[95m[Nest] 24904  - [39m11/30/2026, 9:56:17 PM [95m  DEBUG[39m [38;5;3m[TemplateService] [39m[95mLoading template from D:\AI_CORP\AI-CORP\apps\api\src\modules\agents\templates\ooad\skeleton\controller.ts.hbs[39m
+[95m[Nest] 24904  - [39m11/30/2026, 9:56:17 PM [95m  DEBUG[39m [38;5;3m[TemplateService] [39m[95mLoading template from D:\AI_CORP\AI-CORP\apps\api\src\modules\agents\templates\ooad\skeleton\composition-root.ts.hbs[39m
+[95m[Nest] 24904  - [39m11/30/2026, 9:56:17 PM [95m  DEBUG[39m [38;5;3m[TemplateService] [39m[95mLoading template from D:\AI_CORP\AI-CORP\apps\api\src\modules\agents\templates\ooad\skeleton\ARCHITECTURE.md.hbs[39m
+[95m[Nest] 24904  - [39m11/30/2026, 9:56:17 PM [95m  DEBUG[39m [38;5;3m[TemplateService] [39m[95mLoading template from D:\AI_CORP\AI-CORP\apps\api\src\modules\agents\templates\ooad\skeleton\package.json.hbs[39m
+[95m[Nest] 24904  - [39m11/30/2026, 9:56:17 PM [95m  DEBUG[39m [38;5;3m[TemplateService] [39m[95mLoading template from D:\AI_CORP\AI-CORP\apps\api\src\modules\agents\templates\ooad\skeleton\tsconfig.json.hbs[39m
+[95m[Nest] 24904  - [39m11/30/2026, 9:56:17 PM [95m  DEBUG[39m [38;5;3m[TemplateService] [39m[95mLoading template from D:\AI_CORP\AI-CORP\apps\api\src\modules\agents\templates\ooad\skeleton\jest.config.js.hbs[39m
+[31m[Nest] 24904  - [39m11/30/2026, 9:56:18 PM [31m  ERROR[39m [38;5;3m[ArchitectActionStrategy] [39m[31mBA Agent has not completed use case analysis. Cannot proceed with architecture design. This is a workflow dependency - ensure BA agent runs before Architect.[39m
+[32m[Nest] 24904  - [39m11/30/2026, 9:56:18 PM [32m    LOG[39m [38;5;3m[OOADArtifactService] [39m[32mWrote 27 OOAD file(s) under projects/project-456[39m
+[32m[Nest] 24904  - [39m11/30/2026, 9:56:18 PM [32m    LOG[39m [38;5;3m[ArchitectActionStrategy] [39m[32mArchitect wrote OOAD artifacts and code skeleton for project project-456[39m
+[32m[Nest] 24904  - [39m11/30/2026, 9:56:18 PM [32m    LOG[39m [38;5;3m[ArchitectActionStrategy] [39m[32mSaved architecture OOAD metadata to project project-456[39m
+[32m[Nest] 24904  - [39m11/30/2026, 9:56:18 PM [32m    LOG[39m [38;5;3m[TemplateService] [39m[32mUsing custom template path: D:\AI_CORP\AI-CORP\apps\api\src\modules\agents\templates\ooad[39m
+[32m[Nest] 24904  - [39m11/30/2026, 9:56:18 PM [32m    LOG[39m [38;5;3m[TemplateService] [39m[32mUsing custom template path: D:\AI_CORP\AI-CORP\apps\api\src\modules\agents\templates\ooad[39m
+[32m[Nest] 24904  - [39m11/30/2026, 9:56:18 PM [32m    LOG[39m [38;5;3m[TemplateService] [39m[32mUsing custom template path: D:\AI_CORP\AI-CORP\apps\api\src\modules\agents\templates\ooad[39m
+[32m[Nest] 24904  - [39m11/30/2026, 9:56:18 PM [32m    LOG[39m [38;5;3m[TemplateService] [39m[32mUsing custom template path: D:\AI_CORP\AI-CORP\apps\api\src\modules\agents\templates\ooad[39m
+[95m[Nest] 24904  - [39m11/30/2026, 9:56:18 PM [95m  DEBUG[39m [38;5;3m[TemplateService] [39m[95mLoading template from D:\AI_CORP\AI-CORP\apps\api\src\modules\agents\templates\ooad\use-case-template.md[39m
+[95m[Nest] 24904  - [39m11/30/2026, 9:56:18 PM [95m  DEBUG[39m [38;5;3m[TemplateService] [39m[95mLoading template from D:\AI_CORP\AI-CORP\apps\api\src\modules\agents\templates\ooad\use-case-diagram.puml[39m
+[95m[Nest] 24904  - [39m11/30/2026, 9:56:18 PM [95m  DEBUG[39m [38;5;3m[TemplateService] [39m[95mLoading template from D:\AI_CORP\AI-CORP\apps\api\src\modules\agents\templates\ooad\domain-model-template.puml[39m
+[95m[Nest] 24904  - [39m11/30/2026, 9:56:18 PM [95m  DEBUG[39m [38;5;3m[TemplateService] [39m[95mLoading template from D:\AI_CORP\AI-CORP\apps\api\src\modules\agents\templates\ooad\class-diagram.puml[39m
+[95m[Nest] 24904  - [39m11/30/2026, 9:56:18 PM [95m  DEBUG[39m [38;5;3m[TemplateService] [39m[95mLoading template from D:\AI_CORP\AI-CORP\apps\api\src\modules\agents\templates\ooad\architecture-patterns-template.md[39m
+[95m[Nest] 24904  - [39m11/30/2026, 9:56:18 PM [95m  DEBUG[39m [38;5;3m[TemplateService] [39m[95mLoading template from D:\AI_CORP\AI-CORP\apps\api\src\modules\agents\templates\ooad\skeleton\value-object.ts.hbs[39m
+[95m[Nest] 24904  - [39m11/30/2026, 9:56:18 PM [95m  DEBUG[39m [38;5;3m[TemplateService] [39m[95mLoading template from D:\AI_CORP\AI-CORP\apps\api\src\modules\agents\templates\ooad\skeleton\entity.ts.hbs[39m
+[95m[Nest] 24904  - [39m11/30/2026, 9:56:18 PM [95m  DEBUG[39m [38;5;3m[TemplateService] [39m[95mLoading template from D:\AI_CORP\AI-CORP\apps\api\src\modules\agents\templates\ooad\skeleton\repository.interface.ts.hbs[39m
+[95m[Nest] 24904  - [39m11/30/2026, 9:56:18 PM [95m  DEBUG[39m [38;5;3m[TemplateService] [39m[95mLoading template from D:\AI_CORP\AI-CORP\apps\api\src\modules\agents\templates\ooad\skeleton\service.ts.hbs[39m
+[95m[Nest] 24904  - [39m11/30/2026, 9:56:18 PM [95m  DEBUG[39m [38;5;3m[TemplateService] [39m[95mLoading template from D:\AI_CORP\AI-CORP\apps\api\src\modules\agents\templates\ooad\skeleton\in-memory-repository.ts.hbs[39m
+[95m[Nest] 24904  - [39m11/30/2026, 9:56:18 PM [95m  DEBUG[39m [38;5;3m[TemplateService] [39m[95mLoading template from D:\AI_CORP\AI-CORP\apps\api\src\modules\agents\templates\ooad\skeleton\controller.ts.hbs[39m
+[95m[Nest] 24904  - [39m11/30/2026, 9:56:18 PM [95m  DEBUG[39m [38;5;3m[TemplateService] [39m[95mLoading template from D:\AI_CORP\AI-CORP\apps\api\src\modules\agents\templates\ooad\skeleton\composition-root.ts.hbs[39m
+[95m[Nest] 24904  - [39m11/30/2026, 9:56:18 PM [95m  DEBUG[39m [38;5;3m[TemplateService] [39m[95mLoading template from D:\AI_CORP\AI-CORP\apps\api\src\modules\agents\templates\ooad\skeleton\ARCHITECTURE.md.hbs[39m
+[95m[Nest] 24904  - [39m11/30/2026, 9:56:18 PM [95m  DEBUG[39m [38;5;3m[TemplateService] [39m[95mLoading template from D:\AI_CORP\AI-CORP\apps\api\src\modules\agents\templates\ooad\skeleton\package.json.hbs[39m
+[95m[Nest] 24904  - [39m11/30/2026, 9:56:18 PM [95m  DEBUG[39m [38;5;3m[TemplateService] [39m[95mLoading template from D:\AI_CORP\AI-CORP\apps\api\src\modules\agents\templates\ooad\skeleton\tsconfig.json.hbs[39m
+[95m[Nest] 24904  - [39m11/30/2026, 9:56:18 PM [95m  DEBUG[39m [38;5;3m[TemplateService] [39m[95mLoading template from D:\AI_CORP\AI-CORP\apps\api\src\modules\agents\templates\ooad\skeleton\jest.config.js.hbs[39m
+[32m[Nest] 24904  - [39m11/30/2026, 9:56:18 PM [32m    LOG[39m [38;5;3m[DevActionStrategy] [39m[32mDEV wrote file: projects/project-456/src/application/services/OrderService.ts[39m
+[33m[Nest] 24904  - [39m11/30/2026, 9:56:18 PM [33m   WARN[39m [38;5;3m[DevActionStrategy] [39m[33mSkipping unsafe file path from LLM: ../../etc/evil.ts[39m
+[32m[Nest] 24904  - [39m11/30/2026, 9:56:18 PM [32m    LOG[39m [38;5;3m[DevActionStrategy] [39m[32mFound 1 UC-ID references in generated code[39m
+[32m[Nest] 24904  - [39m11/30/2026, 9:56:18 PM [32m    LOG[39m [38;5;3m[TemplateService] [39m[32mUsing custom template path: D:\AI_CORP\AI-CORP\apps\api\src\modules\agents\templates\ooad[39m
+[32m[Nest] 24904  - [39m11/30/2026, 9:56:18 PM [32m    LOG[39m [38;5;3m[QcActionStrategy] [39m[32mQC wrote 4 acceptance test file(s) for project project-456[39m
+[33m[Nest] 24904  - [39m11/30/2026, 9:56:18 PM [33m   WARN[39m [38;5;3m[QcActionStrategy] [39m[33mQC could not execute the tests of project-456: Docker is not available; coverage counts existing tests[39m
+[32m[Nest] 24904  - [39m11/30/2026, 9:56:18 PM [32m    LOG[39m [38;5;3m[TemplateService] [39m[32mUsing custom template path: D:\AI_CORP\AI-CORP\apps\api\src\modules\agents\templates\ooad[39m
+[32m[Nest] 28612  - [39m11/30/2026, 9:56:18 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mSubscribed handler to event type: agent.anomaly[39m
+[32m[Nest] 28612  - [39m11/30/2026, 9:56:18 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mPublishing event: agent.anomaly (eventId: 010b2e18-d8e5-4644-86fb-59bb962e3e00)[39m
+[33m[Nest] 28612  - [39m11/30/2026, 9:56:18 PM [33m   WARN[39m [38;5;3m[AgentAnomalyMonitor] [39m[33mAgent anomaly: DEV success rate fell from 100% to 25%[39m
+[32m[Nest] 28612  - [39m11/30/2026, 9:56:18 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mPublishing event: agent.anomaly (eventId: 3a7a0aac-8025-4edb-9e07-d93e21c81bf9)[39m
+[33m[Nest] 28612  - [39m11/30/2026, 9:56:18 PM [33m   WARN[39m [38;5;3m[AgentAnomalyMonitor] [39m[33mAgent anomaly: DEV failed its last 3 steps in a row[39m
+[32m[Nest] 28612  - [39m11/30/2026, 9:56:18 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mPublishing event: agent.anomaly (eventId: bd25f14d-512f-40ff-97cc-7db0873dfffd)[39m
+[33m[Nest] 28612  - [39m11/30/2026, 9:56:18 PM [33m   WARN[39m [38;5;3m[AgentAnomalyMonitor] [39m[33mAgent anomaly: DEV success rate fell from 100% to 25%[39m
+[32m[Nest] 28612  - [39m11/30/2026, 9:56:18 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mPublishing event: agent.anomaly (eventId: 00051149-accc-4d77-9555-5ef8b5a48df1)[39m
+[33m[Nest] 28612  - [39m11/30/2026, 9:56:18 PM [33m   WARN[39m [38;5;3m[AgentAnomalyMonitor] [39m[33mAgent anomaly: DEV failed its last 3 steps in a row[39m
+[32m[Nest] 24904  - [39m11/30/2026, 9:56:18 PM [32m    LOG[39m [38;5;3m[TemplateService] [39m[32mUsing custom template path: D:\AI_CORP\AI-CORP\apps\api\src\modules\agents\templates\ooad[39m
+[32m[Nest] 24904  - [39m11/30/2026, 9:56:18 PM [32m    LOG[39m [38;5;3m[TemplateService] [39m[32mUsing custom template path: D:\AI_CORP\AI-CORP\apps\api\src\modules\agents\templates\ooad[39m
+[32m[Nest] 24904  - [39m11/30/2026, 9:56:18 PM [32m    LOG[39m [38;5;3m[QaActionStrategy] [39m[32mQA review result: REJECTED[39m
+[32m[Nest] 24904  - [39m11/30/2026, 9:56:18 PM [32m    LOG[39m [38;5;3m[TemplateService] [39m[32mUsing custom template path: D:\AI_CORP\AI-CORP\apps\api\src\modules\agents\templates\ooad[39m
+[32m[Nest] 24904  - [39m11/30/2026, 9:56:18 PM [32m    LOG[39m [38;5;3m[TemplateService] [39m[32mUsing custom template path: D:\AI_CORP\AI-CORP\apps\api\src\modules\agents\templates\ooad[39m
+[95m[Nest] 24904  - [39m11/30/2026, 9:56:18 PM [95m  DEBUG[39m [38;5;3m[TemplateService] [39m[95mLoading template from D:\AI_CORP\AI-CORP\apps\api\src\modules\agents\templates\ooad\use-case-template.md[39m
+[95m[Nest] 24904  - [39m11/30/2026, 9:56:18 PM [95m  DEBUG[39m [38;5;3m[TemplateService] [39m[95mLoading template from D:\AI_CORP\AI-CORP\apps\api\src\modules\agents\templates\ooad\use-case-diagram.puml[39m
+[95m[Nest] 24904  - [39m11/30/2026, 9:56:18 PM [95m  DEBUG[39m [38;5;3m[TemplateService] [39m[95mLoading template from D:\AI_CORP\AI-CORP\apps\api\src\modules\agents\templates\ooad\domain-model-template.puml[39m
+[32m[Nest] 28612  - [39m11/30/2026, 9:56:18 PM [32m    LOG[39m [38;5;3m[DevActionStrategy] [39m[32mDEV wrote file: projects/proj-cq/src/domain/run.ts[39m
+[95m[Nest] 24904  - [39m11/30/2026, 9:56:18 PM [95m  DEBUG[39m [38;5;3m[TemplateService] [39m[95mLoading template from D:\AI_CORP\AI-CORP\apps\api\src\modules\agents\templates\ooad\class-diagram.puml[39m
+[95m[Nest] 24904  - [39m11/30/2026, 9:56:18 PM [95m  DEBUG[39m [38;5;3m[TemplateService] [39m[95mLoading template from D:\AI_CORP\AI-CORP\apps\api\src\modules\agents\templates\ooad\architecture-patterns-template.md[39m
+[95m[Nest] 24904  - [39m11/30/2026, 9:56:18 PM [95m  DEBUG[39m [38;5;3m[TemplateService] [39m[95mLoading template from D:\AI_CORP\AI-CORP\apps\api\src\modules\agents\templates\ooad\skeleton\value-object.ts.hbs[39m
+[95m[Nest] 24904  - [39m11/30/2026, 9:56:18 PM [95m  DEBUG[39m [38;5;3m[TemplateService] [39m[95mLoading template from D:\AI_CORP\AI-CORP\apps\api\src\modules\agents\templates\ooad\skeleton\entity.ts.hbs[39m
+[95m[Nest] 24904  - [39m11/30/2026, 9:56:18 PM [95m  DEBUG[39m [38;5;3m[TemplateService] [39m[95mLoading template from D:\AI_CORP\AI-CORP\apps\api\src\modules\agents\templates\ooad\skeleton\repository.interface.ts.hbs[39m
+[95m[Nest] 24904  - [39m11/30/2026, 9:56:19 PM [95m  DEBUG[39m [38;5;3m[TemplateService] [39m[95mLoading template from D:\AI_CORP\AI-CORP\apps\api\src\modules\agents\templates\ooad\skeleton\service.ts.hbs[39m
+[95m[Nest] 24904  - [39m11/30/2026, 9:56:19 PM [95m  DEBUG[39m [38;5;3m[TemplateService] [39m[95mLoading template from D:\AI_CORP\AI-CORP\apps\api\src\modules\agents\templates\ooad\skeleton\in-memory-repository.ts.hbs[39m
+[95m[Nest] 24904  - [39m11/30/2026, 9:56:19 PM [95m  DEBUG[39m [38;5;3m[TemplateService] [39m[95mLoading template from D:\AI_CORP\AI-CORP\apps\api\src\modules\agents\templates\ooad\skeleton\controller.ts.hbs[39m
+[31m[Nest] 28384  - [39m11/30/2026, 9:56:19 PM [31m  ERROR[39m [38;5;3m[WorkflowEngine] [39m[31mAgent task execution failed for node agent-node-1: Agent execution failed[39m
+[95m[Nest] 24904  - [39m11/30/2026, 9:56:19 PM [95m  DEBUG[39m [38;5;3m[TemplateService] [39m[95mLoading template from D:\AI_CORP\AI-CORP\apps\api\src\modules\agents\templates\ooad\skeleton\composition-root.ts.hbs[39m
+[95m[Nest] 24904  - [39m11/30/2026, 9:56:19 PM [95m  DEBUG[39m [38;5;3m[TemplateService] [39m[95mLoading template from D:\AI_CORP\AI-CORP\apps\api\src\modules\agents\templates\ooad\skeleton\ARCHITECTURE.md.hbs[39m
+[32m[Nest] 28612  - [39m11/30/2026, 9:56:19 PM [32m    LOG[39m [38;5;3m[DevActionStrategy] [39m[32mCode quality 60 → 100 after refining 1 file(s)[39m
+[95m[Nest] 24904  - [39m11/30/2026, 9:56:19 PM [95m  DEBUG[39m [38;5;3m[TemplateService] [39m[95mLoading template from D:\AI_CORP\AI-CORP\apps\api\src\modules\agents\templates\ooad\skeleton\package.json.hbs[39m
+[95m[Nest] 24904  - [39m11/30/2026, 9:56:19 PM [95m  DEBUG[39m [38;5;3m[TemplateService] [39m[95mLoading template from D:\AI_CORP\AI-CORP\apps\api\src\modules\agents\templates\ooad\skeleton\tsconfig.json.hbs[39m
+[95m[Nest] 24904  - [39m11/30/2026, 9:56:19 PM [95m  DEBUG[39m [38;5;3m[TemplateService] [39m[95mLoading template from D:\AI_CORP\AI-CORP\apps\api\src\modules\agents\templates\ooad\skeleton\jest.config.js.hbs[39m
+[32m[Nest] 24904  - [39m11/30/2026, 9:56:19 PM [32m    LOG[39m [38;5;3m[TemplateService] [39m[32mUsing custom template path: D:\AI_CORP\AI-CORP\apps\api\src\modules\agents\templates\ooad[39m
+[95m[Nest] 24904  - [39m11/30/2026, 9:56:19 PM [95m  DEBUG[39m [38;5;3m[TemplateService] [39m[95mLoading template from D:\AI_CORP\AI-CORP\apps\api\src\modules\agents\templates\ooad\use-case-template.md[39m
+[95m[Nest] 24904  - [39m11/30/2026, 9:56:19 PM [95m  DEBUG[39m [38;5;3m[TemplateService] [39m[95mLoading template from D:\AI_CORP\AI-CORP\apps\api\src\modules\agents\templates\ooad\use-case-diagram.puml[39m
+[95m[Nest] 24904  - [39m11/30/2026, 9:56:19 PM [95m  DEBUG[39m [38;5;3m[TemplateService] [39m[95mLoading template from D:\AI_CORP\AI-CORP\apps\api\src\modules\agents\templates\ooad\domain-model-template.puml[39m
+[32m[Nest] 28612  - [39m11/30/2026, 9:56:19 PM [32m    LOG[39m [38;5;3m[DevActionStrategy] [39m[32mDEV wrote file: projects/proj-cq/src/domain/run.ts[39m
+[31m[Nest] 28384  - [39m11/30/2026, 9:56:19 PM [31m  ERROR[39m [38;5;3m[WorkflowEngine] [39m[31mAgent task execution failed for node agent-node-1: QC needs a project[39m
+[95m[Nest] 24904  - [39m11/30/2026, 9:56:19 PM [95m  DEBUG[39m [38;5;3m[TemplateService] [39m[95mLoading template from D:\AI_CORP\AI-CORP\apps\api\src\modules\agents\templates\ooad\class-diagram.puml[39m
+[32m[Nest] 28612  - [39m11/30/2026, 9:56:19 PM [32m    LOG[39m [38;5;3m[DevActionStrategy] [39m[32mCode quality 60 → 60 (refinement not kept)[39m
+[95m[Nest] 24904  - [39m11/30/2026, 9:56:19 PM [95m  DEBUG[39m [38;5;3m[TemplateService] [39m[95mLoading template from D:\AI_CORP\AI-CORP\apps\api\src\modules\agents\templates\ooad\architecture-patterns-template.md[39m
+[95m[Nest] 24904  - [39m11/30/2026, 9:56:19 PM [95m  DEBUG[39m [38;5;3m[TemplateService] [39m[95mLoading template from D:\AI_CORP\AI-CORP\apps\api\src\modules\agents\templates\ooad\skeleton\value-object.ts.hbs[39m
+[31m[Nest] 28384  - [39m11/30/2026, 9:56:19 PM [31m  ERROR[39m [38;5;3m[WorkflowEngine] [39m[31mAgent task execution failed for node task-2: Task failed[39m
+[95m[Nest] 24904  - [39m11/30/2026, 9:56:19 PM [95m  DEBUG[39m [38;5;3m[TemplateService] [39m[95mLoading template from D:\AI_CORP\AI-CORP\apps\api\src\modules\agents\templates\ooad\skeleton\entity.ts.hbs[39m
+[32m[Nest] 28612  - [39m11/30/2026, 9:56:19 PM [32m    LOG[39m [38;5;3m[DevActionStrategy] [39m[32mDEV wrote file: projects/proj-cq/src/domain/run.ts[39m
+[95m[Nest] 24904  - [39m11/30/2026, 9:56:19 PM [95m  DEBUG[39m [38;5;3m[TemplateService] [39m[95mLoading template from D:\AI_CORP\AI-CORP\apps\api\src\modules\agents\templates\ooad\skeleton\repository.interface.ts.hbs[39m
+[95m[Nest] 24904  - [39m11/30/2026, 9:56:19 PM [95m  DEBUG[39m [38;5;3m[TemplateService] [39m[95mLoading template from D:\AI_CORP\AI-CORP\apps\api\src\modules\agents\templates\ooad\skeleton\service.ts.hbs[39m
+[95m[Nest] 24904  - [39m11/30/2026, 9:56:19 PM [95m  DEBUG[39m [38;5;3m[TemplateService] [39m[95mLoading template from D:\AI_CORP\AI-CORP\apps\api\src\modules\agents\templates\ooad\skeleton\in-memory-repository.ts.hbs[39m
+[95m[Nest] 24904  - [39m11/30/2026, 9:56:19 PM [95m  DEBUG[39m [38;5;3m[TemplateService] [39m[95mLoading template from D:\AI_CORP\AI-CORP\apps\api\src\modules\agents\templates\ooad\skeleton\controller.ts.hbs[39m
+[32m[Nest] 28612  - [39m11/30/2026, 9:56:19 PM [32m    LOG[39m [38;5;3m[DevActionStrategy] [39m[32mDEV wrote file: projects/proj-cq/src/domain/run.ts[39m
+[32m[Nest] 28612  - [39m11/30/2026, 9:56:19 PM [32m    LOG[39m [38;5;3m[QaActionStrategy] [39m[32mQA review result: APPROVED[39m
+[95m[Nest] 24904  - [39m11/30/2026, 9:56:19 PM [95m  DEBUG[39m [38;5;3m[TemplateService] [39m[95mLoading template from D:\AI_CORP\AI-CORP\apps\api\src\modules\agents\templates\ooad\skeleton\composition-root.ts.hbs[39m
+[95m[Nest] 24904  - [39m11/30/2026, 9:56:19 PM [95m  DEBUG[39m [38;5;3m[TemplateService] [39m[95mLoading template from D:\AI_CORP\AI-CORP\apps\api\src\modules\agents\templates\ooad\skeleton\ARCHITECTURE.md.hbs[39m
+[95m[Nest] 24904  - [39m11/30/2026, 9:56:19 PM [95m  DEBUG[39m [38;5;3m[TemplateService] [39m[95mLoading template from D:\AI_CORP\AI-CORP\apps\api\src\modules\agents\templates\ooad\skeleton\package.json.hbs[39m
+[95m[Nest] 24904  - [39m11/30/2026, 9:56:19 PM [95m  DEBUG[39m [38;5;3m[TemplateService] [39m[95mLoading template from D:\AI_CORP\AI-CORP\apps\api\src\modules\agents\templates\ooad\skeleton\tsconfig.json.hbs[39m
+[95m[Nest] 24904  - [39m11/30/2026, 9:56:19 PM [95m  DEBUG[39m [38;5;3m[TemplateService] [39m[95mLoading template from D:\AI_CORP\AI-CORP\apps\api\src\modules\agents\templates\ooad\skeleton\jest.config.js.hbs[39m
+[32m[Nest] 24904  - [39m11/30/2026, 9:56:19 PM [32m    LOG[39m [38;5;3m[DevActionStrategy] [39m[32mDEV wrote file: projects/project-456/src/a.ts[39m
+[32m[Nest] 24904  - [39m11/30/2026, 9:56:19 PM [32m    LOG[39m [38;5;3m[DevActionStrategy] [39m[32mFound 1 UC-ID references in generated code[39m
+[32m[Nest] 24904  - [39m11/30/2026, 9:56:19 PM [32m    LOG[39m [38;5;3m[TemplateService] [39m[32mUsing custom template path: D:\AI_CORP\AI-CORP\apps\api\src\modules\agents\templates\ooad[39m
+[32m[Nest] 24904  - [39m11/30/2026, 9:56:19 PM [32m    LOG[39m [38;5;3m[TemplateService] [39m[32mUsing custom template path: D:\AI_CORP\AI-CORP\apps\api\src\modules\agents\templates\ooad[39m
+[32m[Nest] 24904  - [39m11/30/2026, 9:56:19 PM [32m    LOG[39m [38;5;3m[TemplateService] [39m[32mUsing custom template path: D:\AI_CORP\AI-CORP\apps\api\src\modules\agents\templates\ooad[39m
+[95m[Nest] 24904  - [39m11/30/2026, 9:56:19 PM [95m  DEBUG[39m [38;5;3m[TemplateService] [39m[95mLoading template from D:\AI_CORP\AI-CORP\apps\api\src\modules\agents\templates\ooad\use-case-template.md[39m
+[95m[Nest] 24904  - [39m11/30/2026, 9:56:19 PM [95m  DEBUG[39m [38;5;3m[TemplateService] [39m[95mLoading template from D:\AI_CORP\AI-CORP\apps\api\src\modules\agents\templates\ooad\use-case-diagram.puml[39m
+[32m[Nest] 24904  - [39m11/30/2026, 9:56:19 PM [32m    LOG[39m [38;5;3m[OOADArtifactService] [39m[32mWrote 2 OOAD file(s) under projects/project-456[39m
+[32m[Nest] 24904  - [39m11/30/2026, 9:56:19 PM [32m    LOG[39m [38;5;3m[BAActionStrategy] [39m[32mBA updated UC-002 after a clarification request[39m
+[32m[Nest] 24904  - [39m11/30/2026, 9:56:19 PM [32m    LOG[39m [38;5;3m[TemplateService] [39m[32mUsing custom template path: D:\AI_CORP\AI-CORP\apps\api\src\modules\agents\templates\ooad[39m
+[33m[Nest] 24904  - [39m11/30/2026, 9:56:19 PM [33m   WARN[39m [38;5;3m[BAActionStrategy] [39m[33mIgnoring invalid use case update for UC-001: [
+  {
+    "code": "too_small",
+    "minimum": 3,
+    "type": "string",
+    "inclusive": true,
+    "exact": false,
+    "message": "Use case name must be at least 3 characters",
+    "path": [
+      "name"
+    ]
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "actor"
+    ],
+    "message": "Required"
+  },
+  {
+    "expected": "'High' | 'Medium' | 'Low'",
+    "received": "undefined",
+    "code": "invalid_type",
+    "path": [
+      "priority"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "array",
+    "received": "undefined",
+    "path": [
+      "preConditions"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "array",
+    "received": "undefined",
+    "path": [
+      "postConditions"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "array",
+    "received": "undefined",
+    "path": [
+      "mainFlow"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "array",
+    "received": "undefined",
+    "path": [
+      "alternativeFlows"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "array",
+    "received": "undefined",
+    "path": [
+      "exceptionFlows"
+    ],
+    "message": "Required"
+  }
+][39m
+PASS tests/unit/agents/agent-strategies.spec.ts (28.411 s)
+PASS tests/unit/analytics/phase6-services.spec.ts (28.377 s)
+[31m[Nest] 28384  - [39m11/30/2026, 9:56:20 PM [31m  ERROR[39m [38;5;3m[WorkflowEngine] [39m[31mNode agent-node-1 execution failed (attempt 1/1): Node agent-node-1 execution timeout after 1000ms[39m
+[31m[Nest] 28384  - [39m11/30/2026, 9:56:20 PM [31m  ERROR[39m [38;5;3m[WorkflowEngine] [39m[31mNode agent-node-1 failed after 1 attempts[39m
+[31m[Nest] 28384  - [39m11/30/2026, 9:56:20 PM [31m  ERROR[39m [38;5;3m[WorkflowEngine] [39m[31mAgent task execution failed for node agent-node-1: Temporary failure[39m
+[31m[Nest] 28384  - [39m11/30/2026, 9:56:20 PM [31m  ERROR[39m [38;5;3m[WorkflowEngine] [39m[31mNode agent-node-1 execution failed (attempt 1/3): Temporary failure[39m
+PASS tests/unit/collaboration/collaboration.spec.ts (29.767 s)
+[31m[Nest] 28384  - [39m11/30/2026, 9:56:21 PM [31m  ERROR[39m [38;5;3m[WorkflowEngine] [39m[31mAgent task execution failed for node agent-node-1: Temporary failure[39m
+[31m[Nest] 28384  - [39m11/30/2026, 9:56:21 PM [31m  ERROR[39m [38;5;3m[WorkflowEngine] [39m[31mNode agent-node-1 execution failed (attempt 2/3): Temporary failure[39m
+[32m[Nest] 4400  - [39m11/30/2026, 9:56:21 PM [32m    LOG[39m [38;5;3m[MemoryService] [39m[32m{"event":"memory_save","agentRole":"BA","namespace":"execution_outcomes","importance":7,"contentLength":87,"embeddingTimeMs":0,"memoryId":"m1"}[39m
+[32m[Nest] 4400  - [39m11/30/2026, 9:56:21 PM [32m    LOG[39m [38;5;3m[MemoryService] [39m[32m{"event":"memory_save","agentRole":"ARCHITECT","namespace":"execution_outcomes","importance":7,"contentLength":87,"embeddingTimeMs":0,"memoryId":"m2"}[39m
+[32m[Nest] 4400  - [39m11/30/2026, 9:56:21 PM [32m    LOG[39m [38;5;3m[MemoryService] [39m[32m{"event":"memory_save","agentRole":"BA","namespace":"execution_outcomes","importance":7,"contentLength":87,"embeddingTimeMs":0,"memoryId":"m3"}[39m
+[32m[Nest] 4400  - [39m11/30/2026, 9:56:21 PM [32m    LOG[39m [38;5;3m[MemoryService] [39m[32m{"event":"memory_save","agentRole":"ARCHITECT","namespace":"execution_outcomes","importance":7,"contentLength":87,"embeddingTimeMs":0,"memoryId":"m4"}[39m
+[32m[Nest] 4400  - [39m11/30/2026, 9:56:21 PM [32m    LOG[39m [38;5;3m[MemoryService] [39m[32m{"event":"memory_save","agentRole":"BA","namespace":"execution_outcomes","importance":4,"contentLength":59,"embeddingTimeMs":0,"memoryId":"m5"}[39m
+[32m[Nest] 4400  - [39m11/30/2026, 9:56:21 PM [32m    LOG[39m [38;5;3m[AgentLearningHandler] [39m[32mRefined lessons for BA (memory lesson-id)[39m
+[32m[Nest] 4400  - [39m11/30/2026, 9:56:21 PM [32m    LOG[39m [38;5;3m[MemoryService] [39m[32m{"event":"memory_save","agentRole":"ARCHITECT","namespace":"execution_outcomes","importance":4,"contentLength":59,"embeddingTimeMs":0,"memoryId":"m6"}[39m
+[32m[Nest] 4400  - [39m11/30/2026, 9:56:21 PM [32m    LOG[39m [38;5;3m[AgentLearningHandler] [39m[32mRefined lessons for ARCHITECT (memory lesson-id)[39m
+[32m[Nest] 4400  - [39m11/30/2026, 9:56:21 PM [32m    LOG[39m [38;5;3m[MemoryService] [39m[32m{"event":"memory_save","agentRole":"BA","namespace":"execution_outcomes","importance":4,"contentLength":59,"embeddingTimeMs":0,"memoryId":"m7"}[39m
+[32m[Nest] 4400  - [39m11/30/2026, 9:56:21 PM [32m    LOG[39m [38;5;3m[MemoryService] [39m[32m{"event":"memory_save","agentRole":"ARCHITECT","namespace":"execution_outcomes","importance":4,"contentLength":59,"embeddingTimeMs":0,"memoryId":"m8"}[39m
+[32m[Nest] 4400  - [39m11/30/2026, 9:56:21 PM [32m    LOG[39m [38;5;3m[MemoryService] [39m[32m{"event":"memory_save","agentRole":"DEV","namespace":"execution_outcomes","importance":4,"contentLength":59,"embeddingTimeMs":0,"memoryId":"m1"}[39m
+[32m[Nest] 4400  - [39m11/30/2026, 9:56:21 PM [32m    LOG[39m [38;5;3m[MemoryService] [39m[32m{"event":"memory_save","agentRole":"DEV","namespace":"execution_outcomes","importance":7,"contentLength":58,"embeddingTimeMs":0,"memoryId":"m2"}[39m
+[32m[Nest] 4400  - [39m11/30/2026, 9:56:21 PM [32m    LOG[39m [38;5;3m[MemoryService] [39m[32m{"event":"memory_save","agentRole":"MARKETING","namespace":"execution_outcomes","importance":7,"contentLength":87,"embeddingTimeMs":0,"memoryId":"m1"}[39m
+[32m[Nest] 4400  - [39m11/30/2026, 9:56:21 PM [32m    LOG[39m [38;5;3m[MemoryService] [39m[32m{"event":"memory_save","agentRole":"MARKETING","namespace":"execution_outcomes","importance":4,"contentLength":59,"embeddingTimeMs":0,"memoryId":"m2"}[39m
+[32m[Nest] 4400  - [39m11/30/2026, 9:56:21 PM [32m    LOG[39m [38;5;3m[MemoryService] [39m[32m{"event":"memory_save","agentRole":"MARKETING","namespace":"lessons_learned","importance":9,"contentLength":75,"embeddingTimeMs":0,"memoryId":"m3"}[39m
+[32m[Nest] 4400  - [39m11/30/2026, 9:56:21 PM [32m    LOG[39m [38;5;3m[MemoryService] [39m[32m{"event":"memory_refined","agentRole":"MARKETING","namespace":"execution_outcomes","sourceCount":2,"lessonId":"m3"}[39m
+[32m[Nest] 4400  - [39m11/30/2026, 9:56:21 PM [32m    LOG[39m [38;5;3m[MemoryService] [39m[32m{"event":"memory_search","mode":"keyword","agentRole":"MARKETING","namespace":"brand_voice","resultCount":0,"matched":0}[39m
+[32m[Nest] 4400  - [39m11/30/2026, 9:56:21 PM [32m    LOG[39m [38;5;3m[MemoryService] [39m[32m{"event":"memory_save","agentRole":"MARKETING","namespace":"brand_voice","importance":5,"contentLength":35,"embeddingTimeMs":0,"memoryId":"m4"}[39m
+[32m[Nest] 4400  - [39m10/21/2026, 7:00:00 PM [32m    LOG[39m [38;5;3m[MemoryService] [39m[32m{"event":"memory_save","agentRole":"ARCHITECT","namespace":"execution_outcomes","importance":7,"contentLength":58,"embeddingTimeMs":0,"memoryId":"m1"}[39m
+[32m[Nest] 4400  - [39m10/21/2026, 7:00:00 PM [32m    LOG[39m [38;5;3m[MemoryService] [39m[32m{"event":"memory_save","agentRole":"ARCHITECT","namespace":"execution_outcomes","importance":7,"contentLength":58,"embeddingTimeMs":0,"memoryId":"m2"}[39m
+[32m[Nest] 4400  - [39m10/21/2026, 7:00:00 PM [32m    LOG[39m [38;5;3m[MemoryService] [39m[32m{"event":"memory_save","agentRole":"ARCHITECT","namespace":"execution_outcomes","importance":4,"contentLength":59,"embeddingTimeMs":0,"memoryId":"m3"}[39m
+[32m[Nest] 4400  - [39m10/21/2026, 7:00:00 PM [32m    LOG[39m [38;5;3m[MemoryService] [39m[32m{"event":"memory_save","agentRole":"ARCHITECT","namespace":"execution_outcomes","importance":4,"contentLength":59,"embeddingTimeMs":0,"memoryId":"m4"}[39m
+[32m[Nest] 4400  - [39m10/21/2026, 7:00:00 PM [32m    LOG[39m [38;5;3m[MemoryService] [39m[32m{"event":"memory_save","agentRole":"ARCHITECT","namespace":"architecture_patterns","importance":5,"contentLength":6,"embeddingTimeMs":0,"memoryId":"m5"}[39m
+[32m[Nest] 4400  - [39m10/21/2026, 7:00:00 PM [32m    LOG[39m [38;5;3m[MemoryService] [39m[32m{"event":"memory_save","agentRole":"ARCHITECT","namespace":"architecture_patterns","importance":5,"contentLength":6,"embeddingTimeMs":0,"memoryId":"m6"}[39m
+[32m[Nest] 4400  - [39m10/21/2026, 7:00:00 PM [32m    LOG[39m [38;5;3m[MemoryService] [39m[32m{"event":"memory_save","agentRole":"ARCHITECT","namespace":"architecture_patterns","importance":5,"contentLength":6,"embeddingTimeMs":0,"memoryId":"m7"}[39m
+[32m[Nest] 4400  - [39m10/21/2026, 7:00:00 PM [32m    LOG[39m [38;5;3m[MemoryService] [39m[32m{"event":"memory_save","agentRole":"ARCHITECT","namespace":"architecture_patterns","importance":5,"contentLength":6,"embeddingTimeMs":0,"memoryId":"m8"}[39m
+[32m[Nest] 4400  - [39m10/21/2026, 7:00:00 PM [32m    LOG[39m [38;5;3m[MemoryService] [39m[32m{"event":"memory_save","agentRole":"ARCHITECT","namespace":"architecture_patterns","importance":5,"contentLength":6,"embeddingTimeMs":0,"memoryId":"m9"}[39m
+[32m[Nest] 4400  - [39m10/21/2026, 7:00:00 PM [32m    LOG[39m [38;5;3m[MemoryService] [39m[32m{"event":"memory_save","agentRole":"ARCHITECT","namespace":"architecture_patterns","importance":5,"contentLength":6,"embeddingTimeMs":0,"memoryId":"m10"}[39m
+[32m[Nest] 4400  - [39m10/21/2026, 7:00:00 PM [32m    LOG[39m [38;5;3m[MemoryService] [39m[32m{"event":"memory_save","agentRole":"ARCHITECT","namespace":"architecture_patterns","importance":5,"contentLength":6,"embeddingTimeMs":0,"memoryId":"m11"}[39m
+[32m[Nest] 4400  - [39m10/21/2026, 7:00:00 PM [32m    LOG[39m [38;5;3m[MemoryService] [39m[32m{"event":"memory_save","agentRole":"ARCHITECT","namespace":"architecture_patterns","importance":5,"contentLength":6,"embeddingTimeMs":0,"memoryId":"m12"}[39m
+[32m[Nest] 4400  - [39m10/21/2026, 7:00:00 PM [32m    LOG[39m [38;5;3m[MemoryService] [39m[32m{"event":"memory_save","agentRole":"ARCHITECT","namespace":"architecture_patterns","importance":5,"contentLength":6,"embeddingTimeMs":0,"memoryId":"m13"}[39m
+[32m[Nest] 4400  - [39m10/21/2026, 7:00:00 PM [32m    LOG[39m [38;5;3m[MemoryService] [39m[32m{"event":"memory_save","agentRole":"ARCHITECT","namespace":"architecture_patterns","importance":5,"contentLength":6,"embeddingTimeMs":0,"memoryId":"m14"}[39m
+[32m[Nest] 4400  - [39m10/21/2026, 7:00:00 PM [32m    LOG[39m [38;5;3m[MemoryService] [39m[32m{"event":"memory_save","agentRole":"ARCHITECT","namespace":"architecture_patterns","importance":5,"contentLength":7,"embeddingTimeMs":0,"memoryId":"m15"}[39m
+[32m[Nest] 4400  - [39m10/21/2026, 7:00:00 PM [32m    LOG[39m [38;5;3m[MemoryService] [39m[32m{"event":"memory_save","agentRole":"ARCHITECT","namespace":"architecture_patterns","importance":5,"contentLength":7,"embeddingTimeMs":0,"memoryId":"m16"}[39m
+[32m[Nest] 4400  - [39m10/21/2026, 7:00:00 PM [32m    LOG[39m [38;5;3m[MemoryService] [39m[32m{"event":"memory_save","agentRole":"ARCHITECT","namespace":"architecture_patterns","importance":5,"contentLength":7,"embeddingTimeMs":0,"memoryId":"m17"}[39m
+[32m[Nest] 4400  - [39m10/21/2026, 7:00:00 PM [32m    LOG[39m [38;5;3m[MemoryService] [39m[32m{"event":"memory_save","agentRole":"ARCHITECT","namespace":"architecture_patterns","importance":5,"contentLength":7,"embeddingTimeMs":0,"memoryId":"m18"}[39m
+[32m[Nest] 4400  - [39m10/21/2026, 7:00:00 PM [32m    LOG[39m [38;5;3m[MemoryService] [39m[32m{"event":"memory_save","agentRole":"ARCHITECT","namespace":"architecture_patterns","importance":5,"contentLength":7,"embeddingTimeMs":0,"memoryId":"m19"}[39m
+[32m[Nest] 4400  - [39m10/21/2026, 7:00:00 PM [32m    LOG[39m [38;5;3m[MemoryService] [39m[32m{"event":"memory_save","agentRole":"ARCHITECT","namespace":"architecture_patterns","importance":5,"contentLength":7,"embeddingTimeMs":0,"memoryId":"m20"}[39m
+[32m[Nest] 4400  - [39m10/21/2026, 7:00:00 PM [32m    LOG[39m [38;5;3m[MemoryService] [39m[32m{"event":"memory_save","agentRole":"ARCHITECT","namespace":"architecture_patterns","importance":5,"contentLength":7,"embeddingTimeMs":0,"memoryId":"m21"}[39m
+[32m[Nest] 4400  - [39m10/21/2026, 7:00:00 PM [32m    LOG[39m [38;5;3m[MemoryService] [39m[32m{"event":"memory_save","agentRole":"ARCHITECT","namespace":"architecture_patterns","importance":5,"contentLength":7,"embeddingTimeMs":0,"memoryId":"m22"}[39m
+[32m[Nest] 4400  - [39m10/21/2026, 7:00:00 PM [32m    LOG[39m [38;5;3m[MemoryService] [39m[32m{"event":"memory_save","agentRole":"ARCHITECT","namespace":"architecture_patterns","importance":5,"contentLength":7,"embeddingTimeMs":0,"memoryId":"m23"}[39m
+[32m[Nest] 4400  - [39m10/21/2026, 7:00:00 PM [32m    LOG[39m [38;5;3m[MemoryService] [39m[32m{"event":"memory_save","agentRole":"ARCHITECT","namespace":"architecture_patterns","importance":5,"contentLength":7,"embeddingTimeMs":0,"memoryId":"m24"}[39m
+[32m[Nest] 4400  - [39m10/21/2026, 7:00:00 PM [32m    LOG[39m [38;5;3m[MemoryService] [39m[32m{"event":"memory_save","agentRole":"ARCHITECT","namespace":"execution_outcomes","importance":4,"contentLength":59,"embeddingTimeMs":0,"memoryId":"m25"}[39m
+[32m[Nest] 4400  - [39m10/21/2026, 7:00:00 PM [32m    LOG[39m [38;5;3m[MemoryService] [39m[32m{"event":"memory_save","agentRole":"ARCHITECT","namespace":"lessons_learned","importance":9,"contentLength":30,"embeddingTimeMs":0,"memoryId":"m26"}[39m
+[32m[Nest] 4400  - [39m11/30/2026, 9:56:21 PM [32m    LOG[39m [38;5;3m[MemoryService] [39m[32m{"event":"memory_save","agentRole":"DEV","namespace":"coding_conventions","importance":5,"contentLength":46,"embeddingTimeMs":0,"memoryId":"m1"}[39m
+[32m[Nest] 4400  - [39m11/30/2026, 9:56:21 PM [32m    LOG[39m [38;5;3m[MemoryService] [39m[32m{"event":"memory_save","agentRole":"DEV","namespace":"coding_conventions","importance":8,"contentLength":40,"embeddingTimeMs":0,"memoryId":"m2"}[39m
+[32m[Nest] 4400  - [39m11/30/2026, 9:56:21 PM [32m    LOG[39m [38;5;3m[MemoryService] [39m[32m{"event":"memory_save","agentRole":"DEV","namespace":"coding_conventions","importance":2,"contentLength":28,"embeddingTimeMs":0,"memoryId":"m3"}[39m
+[32m[Nest] 4400  - [39m11/30/2026, 9:56:21 PM [32m    LOG[39m [38;5;3m[MemoryService] [39m[32m{"event":"memory_search","mode":"keyword","agentRole":"DEV","namespace":"coding_conventions","resultCount":2,"matched":2}[39m
+[32m[Nest] 4400  - [39m11/30/2026, 9:56:21 PM [32m    LOG[39m [38;5;3m[MemoryService] [39m[32m{"event":"memory_save","agentRole":"QA","namespace":"review_checklist","importance":3,"contentLength":14,"embeddingTimeMs":0,"memoryId":"m1"}[39m
+[32m[Nest] 4400  - [39m11/30/2026, 9:56:21 PM [32m    LOG[39m [38;5;3m[MemoryService] [39m[32m{"event":"memory_save","agentRole":"QA","namespace":"review_checklist","importance":9,"contentLength":17,"embeddingTimeMs":0,"memoryId":"m2"}[39m
+[32m[Nest] 4400  - [39m11/30/2026, 9:56:21 PM [32m    LOG[39m [38;5;3m[MemoryService] [39m[32m{"event":"memory_search","mode":"keyword","agentRole":"QA","namespace":"review_checklist","resultCount":1,"matched":0}[39m
+[32m[Nest] 4400  - [39m11/30/2026, 9:56:21 PM [32m    LOG[39m [38;5;3m[MemoryService] [39m[32m{"event":"memory_save","agentRole":"BA","namespace":"requirements_analysis","importance":5,"contentLength":17,"embeddingTimeMs":0,"memoryId":"m1"}[39m
+[32m[Nest] 4400  - [39m11/30/2026, 9:56:21 PM [32m    LOG[39m [38;5;3m[MemoryService] [39m[32m{"event":"memory_save","agentRole":"BA","namespace":"lessons_learned","importance":9,"contentLength":26,"embeddingTimeMs":0,"memoryId":"m2"}[39m
+[32m[Nest] 4400  - [39m11/30/2026, 9:56:21 PM [32m    LOG[39m [38;5;3m[MemoryService] [39m[32m{"event":"memory_save","agentRole":"DEV","namespace":"lessons_learned","importance":9,"contentLength":10,"embeddingTimeMs":0,"memoryId":"m3"}[39m
+[32m[Nest] 4400  - [39m11/30/2026, 9:56:21 PM [32m    LOG[39m [38;5;3m[MemoryService] [39m[32m{"event":"memory_search","mode":"keyword","agentRole":"BA","namespace":"requirements_analysis","resultCount":1,"matched":0}[39m
+PASS tests/unit/learning/learning.spec.ts (8.526 s)
+PASS src/modules/tools/tool.registry.spec.ts
+PASS tests/unit/domain/agent/AgentStateMachine.spec.ts
+[31m[Nest] 28384  - [39m11/30/2026, 9:56:23 PM [31m  ERROR[39m [38;5;3m[WorkflowEngine] [39m[31mAgent task execution failed for node agent-node-1: Permanent failure[39m
+[31m[Nest] 28384  - [39m11/30/2026, 9:56:23 PM [31m  ERROR[39m [38;5;3m[WorkflowEngine] [39m[31mNode agent-node-1 execution failed (attempt 1/2): Permanent failure[39m
+[31m[Nest] 26856  - [39m11/30/2026, 9:56:23 PM [31m  ERROR[39m [38;5;3m[EmbeddingService] [39m[31mFailed to generate embedding: OpenAI client not initialized[39m
+[31m[Nest] 26856  - [39m11/30/2026, 9:56:23 PM [31m  ERROR[39m [38;5;3m[EmbeddingService] [39m[31mFailed to generate embedding: API Error[39m
+[31m[Nest] 26856  - [39m11/30/2026, 9:56:23 PM [31m  ERROR[39m [38;5;3m[EmbeddingService] [39m[31mFailed to generate embedding: No embedding data returned from OpenAI API[39m
+[31m[Nest] 26856  - [39m11/30/2026, 9:56:23 PM [31m  ERROR[39m [38;5;3m[EmbeddingService] [39m[31mFailed to generate embedding: Empty embedding returned from OpenAI API[39m
+[31m[Nest] 26856  - [39m11/30/2026, 9:56:23 PM [31m  ERROR[39m [38;5;3m[EmbeddingService] [39m[31mFailed to generate batch embeddings (batch 2): Batch 2 failed[39m
+FAIL tests/unit/agents/qc-verification.spec.ts (13.18 s)
+  ● SandboxExecutor.runInWorkspace › runs locally in a copy and leaves the project folder unchanged
+
+    (HTTP code 404) no such container - No such image: node:18-alpine
+
+      at ../../node_modules/.pnpm/docker-modem@5.0.7/node_modules/docker-modem/lib/modem.js:389:17
+      at getCause (../../node_modules/.pnpm/docker-modem@5.0.7/node_modules/docker-modem/lib/modem.js:424:7)
+      at Modem.Object.<anonymous>.Modem.buildPayload (../../node_modules/.pnpm/docker-modem@5.0.7/node_modules/docker-modem/lib/modem.js:385:5)
+      at IncomingMessage.<anonymous> (../../node_modules/.pnpm/docker-modem@5.0.7/node_modules/docker-modem/lib/modem.js:353:16)
+
+[32m[Nest] 22480  - [39m11/30/2026, 9:56:23 PM [32m    LOG[39m [38;5;3m[SandboxExecutor] [39m[32m{"event":"workspace_run","mode":"local","exitCode":1,"command":"if [ ! -d node_modules ]; then npm install --no-audit --no-fund --loglevel=error >/dev/null 2>&1; fi"}[39m
+[32m[Nest] 22480  - [39m11/30/2026, 9:56:23 PM [32m    LOG[39m [38;5;3m[ProjectTestRunner] [39m[32mProject shop: 2 passed, 1 failed (local, 8679 ms)[39m
+[31m[Nest] 26856  - [39m11/30/2026, 9:56:23 PM [31m  ERROR[39m [38;5;3m[EmbeddingService] [39m[31mFailed to generate embedding: Rate limited[39m
+PASS src/modules/memory/embedding.service.spec.ts
+[31m[Nest] 4400  - [39m11/30/2026, 9:56:23 PM [31m  ERROR[39m [38;5;3m[NineRouterProvider] [39m[31mFailed to call 9Router after 1 attempts: Connection refused[39m
+Error: Connection refused
+    at Object.<anonymous> (D:\AI_CORP\AI-CORP\apps\api\src\modules\llm\nine-router-provider.spec.ts:243:36)
+    at Promise.then.completed (D:\AI_CORP\AI-CORP\node_modules\.pnpm\jest-circus@29.7.0\node_modules\jest-circus\build\utils.js:298:28)
+    at new Promise (<anonymous>)
+    at callAsyncCircusFn (D:\AI_CORP\AI-CORP\node_modules\.pnpm\jest-circus@29.7.0\node_modules\jest-circus\build\utils.js:231:10)
+    at _callCircusTest (D:\AI_CORP\AI-CORP\node_modules\.pnpm\jest-circus@29.7.0\node_modules\jest-circus\build\run.js:316:40)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at _runTest (D:\AI_CORP\AI-CORP\node_modules\.pnpm\jest-circus@29.7.0\node_modules\jest-circus\build\run.js:252:3)
+    at _runTestsForDescribeBlock (D:\AI_CORP\AI-CORP\node_modules\.pnpm\jest-circus@29.7.0\node_modules\jest-circus\build\run.js:126:9)
+    at _runTestsForDescribeBlock (D:\AI_CORP\AI-CORP\node_modules\.pnpm\jest-circus@29.7.0\node_modules\jest-circus\build\run.js:121:9)
+    at _runTestsForDescribeBlock (D:\AI_CORP\AI-CORP\node_modules\.pnpm\jest-circus@29.7.0\node_modules\jest-circus\build\run.js:121:9)
+    at run (D:\AI_CORP\AI-CORP\node_modules\.pnpm\jest-circus@29.7.0\node_modules\jest-circus\build\run.js:71:3)
+    at runAndTransformResultsToJestFormat (D:\AI_CORP\AI-CORP\node_modules\.pnpm\jest-circus@29.7.0\node_modules\jest-circus\build\legacy-code-todo-rewrite\jestAdapterInit.js:122:21)
+    at jestAdapter (D:\AI_CORP\AI-CORP\node_modules\.pnpm\jest-circus@29.7.0\node_modules\jest-circus\build\legacy-code-todo-rewrite\jestAdapter.js:79:19)
+    at runTestInternal (D:\AI_CORP\AI-CORP\node_modules\.pnpm\jest-runner@29.7.0\node_modules\jest-runner\build\runTest.js:367:16)
+    at runTest (D:\AI_CORP\AI-CORP\node_modules\.pnpm\jest-runner@29.7.0\node_modules\jest-runner\build\runTest.js:444:34)
+    at Object.worker (D:\AI_CORP\AI-CORP\node_modules\.pnpm\jest-runner@29.7.0\node_modules\jest-runner\build\testWorker.js:106:12)
+[31m[Nest] 4400  - [39m11/30/2026, 9:56:23 PM [31m  ERROR[39m [38;5;3m[NineRouterProvider] [39m[31mFailed to call 9Router after 1 attempts: 401 Unauthorized[39m
+Error: 401 Unauthorized
+    at Object.<anonymous> (D:\AI_CORP\AI-CORP\apps\api\src\modules\llm\nine-router-provider.spec.ts:256:36)
+    at Promise.then.completed (D:\AI_CORP\AI-CORP\node_modules\.pnpm\jest-circus@29.7.0\node_modules\jest-circus\build\utils.js:298:28)
+    at new Promise (<anonymous>)
+    at callAsyncCircusFn (D:\AI_CORP\AI-CORP\node_modules\.pnpm\jest-circus@29.7.0\node_modules\jest-circus\build\utils.js:231:10)
+    at _callCircusTest (D:\AI_CORP\AI-CORP\node_modules\.pnpm\jest-circus@29.7.0\node_modules\jest-circus\build\run.js:316:40)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at _runTest (D:\AI_CORP\AI-CORP\node_modules\.pnpm\jest-circus@29.7.0\node_modules\jest-circus\build\run.js:252:3)
+    at _runTestsForDescribeBlock (D:\AI_CORP\AI-CORP\node_modules\.pnpm\jest-circus@29.7.0\node_modules\jest-circus\build\run.js:126:9)
+    at _runTestsForDescribeBlock (D:\AI_CORP\AI-CORP\node_modules\.pnpm\jest-circus@29.7.0\node_modules\jest-circus\build\run.js:121:9)
+    at _runTestsForDescribeBlock (D:\AI_CORP\AI-CORP\node_modules\.pnpm\jest-circus@29.7.0\node_modules\jest-circus\build\run.js:121:9)
+    at run (D:\AI_CORP\AI-CORP\node_modules\.pnpm\jest-circus@29.7.0\node_modules\jest-circus\build\run.js:71:3)
+    at runAndTransformResultsToJestFormat (D:\AI_CORP\AI-CORP\node_modules\.pnpm\jest-circus@29.7.0\node_modules\jest-circus\build\legacy-code-todo-rewrite\jestAdapterInit.js:122:21)
+    at jestAdapter (D:\AI_CORP\AI-CORP\node_modules\.pnpm\jest-circus@29.7.0\node_modules\jest-circus\build\legacy-code-todo-rewrite\jestAdapter.js:79:19)
+    at runTestInternal (D:\AI_CORP\AI-CORP\node_modules\.pnpm\jest-runner@29.7.0\node_modules\jest-runner\build\runTest.js:367:16)
+    at runTest (D:\AI_CORP\AI-CORP\node_modules\.pnpm\jest-runner@29.7.0\node_modules\jest-runner\build\runTest.js:444:34)
+    at Object.worker (D:\AI_CORP\AI-CORP\node_modules\.pnpm\jest-runner@29.7.0\node_modules\jest-runner\build\testWorker.js:106:12)
+[31m[Nest] 4400  - [39m11/30/2026, 9:56:23 PM [31m  ERROR[39m [38;5;3m[NineRouterProvider] [39m[31mAuthentication failed - check NINE_ROUTER_API_KEY configuration[39m
+[31m[Nest] 4400  - [39m11/30/2026, 9:56:23 PM [31m  ERROR[39m [38;5;3m[NineRouterProvider] [39m[31mNineRouterProvider configuration validation failed: Connection failed[39m
+[31m[Nest] 4400  - [39m11/30/2026, 9:56:23 PM [31m  ERROR[39m [38;5;3m[NineRouterProvider] [39m[31mNineRouterProvider configuration validation failed: 401 Unauthorized[39m
+PASS src/modules/llm/nine-router-provider.spec.ts
+[95m[Nest] 4400  - [39m11/30/2026, 9:56:23 PM [95m  DEBUG[39m [38;5;3m[NineRouterProvider] [39m[95mInitializing NineRouterProvider with baseURL: http://localhost:20128/v1[39m
+[95m[Nest] 4400  - [39m11/30/2026, 9:56:23 PM [95m  DEBUG[39m [38;5;3m[NineRouterProvider] [39m[95mInitializing NineRouterProvider with baseURL: http://localhost:20128/v1[39m
+[95m[Nest] 4400  - [39m11/30/2026, 9:56:23 PM [95m  DEBUG[39m [38;5;3m[NineRouterProvider] [39m[95mInitializing NineRouterProvider with baseURL: http://localhost:20128/v1[39m
+[95m[Nest] 4400  - [39m11/30/2026, 9:56:23 PM [95m  DEBUG[39m [38;5;3m[NineRouterProvider] [39m[95mInitializing NineRouterProvider with baseURL: http://localhost:20128/v1[39m
+[95m[Nest] 4400  - [39m11/30/2026, 9:56:23 PM [95m  DEBUG[39m [38;5;3m[NineRouterProvider] [39m[95mInitializing NineRouterProvider with baseURL: http://localhost:20128/v1[39m
+[95m[Nest] 4400  - [39m11/30/2026, 9:56:23 PM [95m  DEBUG[39m [38;5;3m[NineRouterProvider] [39m[95mInitializing NineRouterProvider with baseURL: http://localhost:20128/v1[39m
+[95m[Nest] 4400  - [39m11/30/2026, 9:56:23 PM [95m  DEBUG[39m [38;5;3m[NineRouterProvider] [39m[95mInitializing NineRouterProvider with baseURL: http://localhost:20128/v1[39m
+[95m[Nest] 4400  - [39m11/30/2026, 9:56:23 PM [95m  DEBUG[39m [38;5;3m[NineRouterProvider] [39m[95mSending chat request to 9Router: model=claude-sonnet-4, messageCount=1[39m
+[95m[Nest] 4400  - [39m11/30/2026, 9:56:23 PM [95m  DEBUG[39m [38;5;3m[NineRouterProvider] [39m[95mReceived response from 9Router: actual_model=claude-sonnet-4, usage={"prompt_tokens":10,"completion_tokens":20,"total_tokens":30}[39m
+[32m[Nest] 4400  - [39m11/30/2026, 9:56:23 PM [32m    LOG[39m [38;5;3m[NineRouterProvider] [39m[32mChat completed: model=claude-sonnet-4, provider=ninerouter, tokens=30, rtkSaved=undefined[39m
+[95m[Nest] 4400  - [39m11/30/2026, 9:56:23 PM [95m  DEBUG[39m [38;5;3m[NineRouterProvider] [39m[95mInitializing NineRouterProvider with baseURL: http://localhost:20128/v1[39m
+[95m[Nest] 4400  - [39m11/30/2026, 9:56:23 PM [95m  DEBUG[39m [38;5;3m[NineRouterProvider] [39m[95mInitializing NineRouterProvider with baseURL: http://localhost:20128/v1[39m
+[95m[Nest] 4400  - [39m11/30/2026, 9:56:23 PM [95m  DEBUG[39m [38;5;3m[NineRouterProvider] [39m[95mSending chat request to 9Router: model=claude-sonnet-4, messageCount=1[39m
+[95m[Nest] 4400  - [39m11/30/2026, 9:56:23 PM [95m  DEBUG[39m [38;5;3m[NineRouterProvider] [39m[95mReceived response from 9Router: actual_model=gpt-4, usage={"prompt_tokens":10,"completion_tokens":20,"total_tokens":30}[39m
+[32m[Nest] 4400  - [39m11/30/2026, 9:56:23 PM [32m    LOG[39m [38;5;3m[NineRouterProvider] [39m[32mChat completed: model=gpt-4, provider=ninerouter, tokens=30, rtkSaved=undefined[39m
+[95m[Nest] 4400  - [39m11/30/2026, 9:56:23 PM [95m  DEBUG[39m [38;5;3m[NineRouterProvider] [39m[95mInitializing NineRouterProvider with baseURL: http://localhost:20128/v1[39m
+[95m[Nest] 4400  - [39m11/30/2026, 9:56:23 PM [95m  DEBUG[39m [38;5;3m[NineRouterProvider] [39m[95mInitializing NineRouterProvider with baseURL: http://localhost:20128/v1[39m
+[95m[Nest] 4400  - [39m11/30/2026, 9:56:23 PM [95m  DEBUG[39m [38;5;3m[NineRouterProvider] [39m[95mSending chat request to 9Router: model=claude-sonnet-4, messageCount=1[39m
+[95m[Nest] 4400  - [39m11/30/2026, 9:56:23 PM [95m  DEBUG[39m [38;5;3m[NineRouterProvider] [39m[95mReceived response from 9Router: actual_model=claude-sonnet-4, usage={"prompt_tokens":100,"completion_tokens":50,"total_tokens":150}[39m
+[32m[Nest] 4400  - [39m11/30/2026, 9:56:23 PM [32m    LOG[39m [38;5;3m[NineRouterProvider] [39m[32mChat completed: model=claude-sonnet-4, provider=ninerouter, tokens=150, rtkSaved=15[39m
+[95m[Nest] 4400  - [39m11/30/2026, 9:56:23 PM [95m  DEBUG[39m [38;5;3m[NineRouterProvider] [39m[95mInitializing NineRouterProvider with baseURL: http://localhost:20128/v1[39m
+[95m[Nest] 4400  - [39m11/30/2026, 9:56:23 PM [95m  DEBUG[39m [38;5;3m[NineRouterProvider] [39m[95mInitializing NineRouterProvider with baseURL: http://localhost:20128/v1[39m
+[95m[Nest] 4400  - [39m11/30/2026, 9:56:23 PM [95m  DEBUG[39m [38;5;3m[NineRouterProvider] [39m[95mSending chat request to 9Router: model=claude-sonnet-4, messageCount=1[39m
+[95m[Nest] 4400  - [39m11/30/2026, 9:56:23 PM [95m  DEBUG[39m [38;5;3m[NineRouterProvider] [39m[95mReceived response from 9Router: actual_model=claude-sonnet-4, usage={"prompt_tokens":10,"completion_tokens":20,"total_tokens":30}[39m
+[32m[Nest] 4400  - [39m11/30/2026, 9:56:23 PM [32m    LOG[39m [38;5;3m[NineRouterProvider] [39m[32mChat completed: model=claude-sonnet-4, provider=anthropic, tokens=30, rtkSaved=25[39m
+[95m[Nest] 4400  - [39m11/30/2026, 9:56:23 PM [95m  DEBUG[39m [38;5;3m[NineRouterProvider] [39m[95mInitializing NineRouterProvider with baseURL: http://localhost:20128/v1[39m
+[95m[Nest] 4400  - [39m11/30/2026, 9:56:23 PM [95m  DEBUG[39m [38;5;3m[NineRouterProvider] [39m[95mInitializing NineRouterProvider with baseURL: http://localhost:20128/v1[39m
+[95m[Nest] 4400  - [39m11/30/2026, 9:56:23 PM [95m  DEBUG[39m [38;5;3m[NineRouterProvider] [39m[95mSending chat request to 9Router: model=claude-sonnet-4, messageCount=1[39m
+[95m[Nest] 4400  - [39m11/30/2026, 9:56:23 PM [95m  DEBUG[39m [38;5;3m[NineRouterProvider] [39m[95mReceived response from 9Router: actual_model=claude-sonnet-4, usage={"prompt_tokens":10,"completion_tokens":20,"total_tokens":30}[39m
+[32m[Nest] 4400  - [39m11/30/2026, 9:56:23 PM [32m    LOG[39m [38;5;3m[NineRouterProvider] [39m[32mChat completed: model=claude-sonnet-4, provider=ninerouter, tokens=30, rtkSaved=undefined[39m
+[95m[Nest] 4400  - [39m11/30/2026, 9:56:23 PM [95m  DEBUG[39m [38;5;3m[NineRouterProvider] [39m[95mInitializing NineRouterProvider with baseURL: http://localhost:20128/v1[39m
+[95m[Nest] 4400  - [39m11/30/2026, 9:56:23 PM [95m  DEBUG[39m [38;5;3m[NineRouterProvider] [39m[95mInitializing NineRouterProvider with baseURL: http://localhost:20128/v1[39m
+[95m[Nest] 4400  - [39m11/30/2026, 9:56:23 PM [95m  DEBUG[39m [38;5;3m[NineRouterProvider] [39m[95mSending chat request to 9Router: model=claude-sonnet-4, messageCount=1[39m
+[95m[Nest] 4400  - [39m11/30/2026, 9:56:23 PM [95m  DEBUG[39m [38;5;3m[NineRouterProvider] [39m[95mInitializing NineRouterProvider with baseURL: http://localhost:20128/v1[39m
+[95m[Nest] 4400  - [39m11/30/2026, 9:56:23 PM [95m  DEBUG[39m [38;5;3m[NineRouterProvider] [39m[95mInitializing NineRouterProvider with baseURL: http://localhost:20128/v1[39m
+[95m[Nest] 4400  - [39m11/30/2026, 9:56:23 PM [95m  DEBUG[39m [38;5;3m[NineRouterProvider] [39m[95mSending chat request to 9Router: model=claude-sonnet-4, messageCount=1[39m
+[95m[Nest] 4400  - [39m11/30/2026, 9:56:23 PM [95m  DEBUG[39m [38;5;3m[NineRouterProvider] [39m[95mInitializing NineRouterProvider with baseURL: http://localhost:20128/v1[39m
+[95m[Nest] 4400  - [39m11/30/2026, 9:56:23 PM [95m  DEBUG[39m [38;5;3m[NineRouterProvider] [39m[95mInitializing NineRouterProvider with baseURL: http://localhost:20128/v1[39m
+[95m[Nest] 4400  - [39m11/30/2026, 9:56:23 PM [95m  DEBUG[39m [38;5;3m[NineRouterProvider] [39m[95mValidating NineRouterProvider configuration...[39m
+[32m[Nest] 4400  - [39m11/30/2026, 9:56:23 PM [32m    LOG[39m [38;5;3m[NineRouterProvider] [39m[32mNineRouterProvider configuration validated successfully[39m
+[95m[Nest] 4400  - [39m11/30/2026, 9:56:23 PM [95m  DEBUG[39m [38;5;3m[NineRouterProvider] [39m[95mInitializing NineRouterProvider with baseURL: http://localhost:20128/v1[39m
+[95m[Nest] 4400  - [39m11/30/2026, 9:56:23 PM [95m  DEBUG[39m [38;5;3m[NineRouterProvider] [39m[95mInitializing NineRouterProvider with baseURL: http://localhost:20128/v1[39m
+[95m[Nest] 4400  - [39m11/30/2026, 9:56:23 PM [95m  DEBUG[39m [38;5;3m[NineRouterProvider] [39m[95mValidating NineRouterProvider configuration...[39m
+[95m[Nest] 4400  - [39m11/30/2026, 9:56:23 PM [95m  DEBUG[39m [38;5;3m[NineRouterProvider] [39m[95mInitializing NineRouterProvider with baseURL: http://localhost:20128/v1[39m
+[95m[Nest] 4400  - [39m11/30/2026, 9:56:23 PM [95m  DEBUG[39m [38;5;3m[NineRouterProvider] [39m[95mInitializing NineRouterProvider with baseURL: http://localhost:20128/v1[39m
+[95m[Nest] 4400  - [39m11/30/2026, 9:56:23 PM [95m  DEBUG[39m [38;5;3m[NineRouterProvider] [39m[95mValidating NineRouterProvider configuration...[39m
+[95m[Nest] 4400  - [39m11/30/2026, 9:56:23 PM [95m  DEBUG[39m [38;5;3m[NineRouterProvider] [39m[95mInitializing NineRouterProvider with baseURL: http://localhost:20128/v1[39m
+[95m[Nest] 4400  - [39m11/30/2026, 9:56:23 PM [95m  DEBUG[39m [38;5;3m[NineRouterProvider] [39m[95mInitializing NineRouterProvider with baseURL: http://localhost:20128/v1[39m
+[95m[Nest] 4400  - [39m11/30/2026, 9:56:23 PM [95m  DEBUG[39m [38;5;3m[NineRouterProvider] [39m[95mSending chat request to 9Router: model=claude-sonnet-4, messageCount=1[39m
+[95m[Nest] 4400  - [39m11/30/2026, 9:56:23 PM [95m  DEBUG[39m [38;5;3m[NineRouterProvider] [39m[95mReceived response from 9Router: actual_model=claude-sonnet-4, usage={"prompt_tokens":50,"completion_tokens":75,"total_tokens":125}[39m
+[32m[Nest] 4400  - [39m11/30/2026, 9:56:23 PM [32m    LOG[39m [38;5;3m[NineRouterProvider] [39m[32mChat completed: model=claude-sonnet-4, provider=ninerouter, tokens=125, rtkSaved=undefined[39m
+[95m[Nest] 4400  - [39m11/30/2026, 9:56:23 PM [95m  DEBUG[39m [38;5;3m[NineRouterProvider] [39m[95mInitializing NineRouterProvider with baseURL: http://localhost:20128/v1[39m
+[95m[Nest] 4400  - [39m11/30/2026, 9:56:23 PM [95m  DEBUG[39m [38;5;3m[NineRouterProvider] [39m[95mInitializing NineRouterProvider with baseURL: http://localhost:20128/v1[39m
+[95m[Nest] 4400  - [39m11/30/2026, 9:56:23 PM [95m  DEBUG[39m [38;5;3m[NineRouterProvider] [39m[95mSending chat request to 9Router: model=claude-sonnet-4, messageCount=1[39m
+[95m[Nest] 4400  - [39m11/30/2026, 9:56:23 PM [95m  DEBUG[39m [38;5;3m[NineRouterProvider] [39m[95mReceived response from 9Router: actual_model=claude-sonnet-4, usage=undefined[39m
+[32m[Nest] 4400  - [39m11/30/2026, 9:56:23 PM [32m    LOG[39m [38;5;3m[NineRouterProvider] [39m[32mChat completed: model=claude-sonnet-4, provider=ninerouter, tokens=0, rtkSaved=undefined[39m
+[95m[Nest] 4400  - [39m11/30/2026, 9:56:23 PM [95m  DEBUG[39m [38;5;3m[NineRouterProvider] [39m[95mInitializing NineRouterProvider with baseURL: http://localhost:20128/v1[39m
+[95m[Nest] 4400  - [39m11/30/2026, 9:56:23 PM [95m  DEBUG[39m [38;5;3m[NineRouterProvider] [39m[95mInitializing NineRouterProvider with baseURL: http://localhost:20128/v1[39m
+[95m[Nest] 4400  - [39m11/30/2026, 9:56:23 PM [95m  DEBUG[39m [38;5;3m[NineRouterProvider] [39m[95mSending chat request to 9Router: model=claude-sonnet-4, messageCount=1[39m
+[95m[Nest] 4400  - [39m11/30/2026, 9:56:23 PM [95m  DEBUG[39m [38;5;3m[NineRouterProvider] [39m[95mReceived response from 9Router: actual_model=claude-sonnet-4, usage={"prompt_tokens":10,"completion_tokens":20,"total_tokens":30}[39m
+[32m[Nest] 4400  - [39m11/30/2026, 9:56:23 PM [32m    LOG[39m [38;5;3m[NineRouterProvider] [39m[32mChat completed: model=claude-sonnet-4, provider=ninerouter, tokens=30, rtkSaved=undefined[39m
+[31m[Nest] 28384  - [39m11/30/2026, 9:56:24 PM [31m  ERROR[39m [38;5;3m[WorkflowEngine] [39m[31mAgent task execution failed for node agent-node-1: Permanent failure[39m
+[31m[Nest] 28384  - [39m11/30/2026, 9:56:24 PM [31m  ERROR[39m [38;5;3m[WorkflowEngine] [39m[31mNode agent-node-1 execution failed (attempt 2/2): Permanent failure[39m
+[31m[Nest] 28384  - [39m11/30/2026, 9:56:24 PM [31m  ERROR[39m [38;5;3m[WorkflowEngine] [39m[31mNode agent-node-1 failed after 2 attempts[39m
+[31m[Nest] 28384  - [39m11/30/2026, 9:56:24 PM [31m  ERROR[39m [38;5;3m[WorkflowEngine] [39m[31mFailed to recover workflow run-1: Recovery failed for run-1[39m
+FAIL tests/unit/enterprise/access-http.spec.ts (32.981 s)
+  ● Phase 5: access control, audit and integration API over HTTP › Task 20: authentication and permissions › a viewer can read but not create; the denial is audited
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: 200
+    Received: 401
+
+    [0m [90m 150 |[39m     it([32m'a viewer can read but not create; the denial is audited'[39m[33m,[39m [36masync[39m () [33m=>[39m {
+     [90m 151 |[39m       [36mconst[39m bob [33m=[39m tokenFor([32m'bob'[39m)[33m;[39m
+    [31m[1m>[22m[39m[90m 152 |[39m       expect(([36mawait[39m req([32m'GET'[39m[33m,[39m [32m'/projects'[39m[33m,[39m { token[33m:[39m bob }))[33m.[39mstatus)[33m.[39mtoBe([35m200[39m)[33m;[39m
+     [90m     |[39m                                                                      [31m[1m^[22m[39m
+     [90m 153 |[39m       [36mconst[39m res [33m=[39m [36mawait[39m req([32m'POST'[39m[33m,[39m [32m'/projects'[39m[33m,[39m { token[33m:[39m bob[33m,[39m body[33m:[39m { name[33m:[39m [32m'New'[39m[33m,[39m description[33m:[39m [32m'd'[39m[33m,[39m goal[33m:[39m [32m'A goal that is long enough'[39m } })[33m;[39m
+     [90m 154 |[39m       expect(res[33m.[39mstatus)[33m.[39mtoBe([35m403[39m)[33m;[39m
+     [90m 155 |[39m       expect((([36mawait[39m res[33m.[39mjson()) [36mas[39m any)[33m.[39mmessage)[33m.[39mtoBe([32m'Missing permission: project:create'[39m)[33m;[39m[0m
+
+      at Object.<anonymous> (tests/unit/enterprise/access-http.spec.ts:152:70)
+
+  ● Phase 5: access control, audit and integration API over HTTP › Task 20: authentication and permissions › a board member creates a project; the action is audited with the request
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: 201
+    Received: 401
+
+    [0m [90m 163 |[39m     it([32m'a board member creates a project; the action is audited with the request'[39m[33m,[39m [36masync[39m () [33m=>[39m {
+     [90m 164 |[39m       [36mconst[39m res [33m=[39m [36mawait[39m req([32m'POST'[39m[33m,[39m [32m'/projects'[39m[33m,[39m { token[33m:[39m tokenFor([32m'alice'[39m)[33m,[39m body[33m:[39m { name[33m:[39m [32m'New shop'[39m[33m,[39m description[33m:[39m [32m'd'[39m[33m,[39m goal[33m:[39m [32m'A goal that is long enough'[39m } })[33m;[39m
+    [31m[1m>[22m[39m[90m 165 |[39m       expect(res[33m.[39mstatus)[33m.[39mtoBe([35m201[39m)[33m;[39m
+     [90m     |[39m                          [31m[1m^[22m[39m
+     [90m 166 |[39m       [36mconst[39m entry [33m=[39m audit[33m.[39mentries[33m.[39mfind(e [33m=>[39m e[33m.[39maction [33m===[39m [32m'project.create'[39m)[33m![39m[33m;[39m
+     [90m 167 |[39m       expect(entry[33m.[39mactor)[33m.[39mtoMatchObject({ type[33m:[39m [32m'user'[39m[33m,[39m userId[33m:[39m [32m'alice'[39m[33m,[39m label[33m:[39m [32m'alice@x.com'[39m })[33m;[39m
+     [90m 168 |[39m       expect(entry)[33m.[39mtoMatchObject({ resourceId[33m:[39m [32m'p-new'[39m[33m,[39m projectId[33m:[39m [32m'p-new'[39m[33m,[39m success[33m:[39m [36mtrue[39m[33m,[39m ipAddress[33m:[39m expect[33m.[39many([33mString[39m) })[33m;[39m[0m
+
+      at Object.<anonymous> (tests/unit/enterprise/access-http.spec.ts:165:26)
+
+  ● Phase 5: access control, audit and integration API over HTTP › Task 20: authentication and permissions › only the owner (or an admin) changes a project, and the change is audited before/after
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: 403
+    Received: 401
+
+    [0m [90m 171 |[39m
+     [90m 172 |[39m     it([32m'only the owner (or an admin) changes a project, and the change is audited before/after'[39m[33m,[39m [36masync[39m () [33m=>[39m {
+    [31m[1m>[22m[39m[90m 173 |[39m       expect(([36mawait[39m req([32m'PATCH'[39m[33m,[39m [32m'/projects/p-alice'[39m[33m,[39m { token[33m:[39m tokenFor([32m'carol'[39m)[33m,[39m body[33m:[39m { budget[33m:[39m [35m50[39m } }))[33m.[39mstatus)[33m.[39mtoBe([35m403[39m)[33m;[39m
+     [90m     |[39m                                                                                                                    [31m[1m^[22m[39m
+     [90m 174 |[39m       expect(audit[33m.[39mentries[33m.[39msome(e [33m=>[39m e[33m.[39maction [33m===[39m [32m'access.denied'[39m [33m&&[39m e[33m.[39mresourceId [33m===[39m [32m'update Project p-alice'[39m))[33m.[39mtoBe([36mtrue[39m)[33m;[39m
+     [90m 175 |[39m       expect(project[33m.[39mbudget)[33m.[39mtoBe([35m5[39m)[33m;[39m
+     [90m 176 |[39m[0m
+
+      at Object.<anonymous> (tests/unit/enterprise/access-http.spec.ts:173:116)
+
+  ● Phase 5: access control, audit and integration API over HTTP › Task 20: authentication and permissions › /auth/me returns the permissions the web app uses
+
+    expect(received).toMatchObject(expected)
+
+    - Expected  - 6
+    + Received  + 2
+
+      Object {
+    -   "id": "bob",
+    -   "permissions": Array [
+    -     "project:read",
+    -     "report:view",
+    -   ],
+    -   "role": "viewer",
+    +   "message": "Unauthorized",
+    +   "statusCode": 401,
+      }
+
+    [0m [90m 189 |[39m     it([32m'/auth/me returns the permissions the web app uses'[39m[33m,[39m [36masync[39m () [33m=>[39m {
+     [90m 190 |[39m       [36mconst[39m me[33m:[39m any [33m=[39m [36mawait[39m ([36mawait[39m req([32m'GET'[39m[33m,[39m [32m'/auth/me'[39m[33m,[39m { token[33m:[39m tokenFor([32m'bob'[39m) }))[33m.[39mjson()[33m;[39m
+    [31m[1m>[22m[39m[90m 191 |[39m       expect(me)[33m.[39mtoMatchObject({ id[33m:[39m [32m'bob'[39m[33m,[39m role[33m:[39m [32m'viewer'[39m[33m,[39m permissions[33m:[39m [[32m'project:read'[39m[33m,[39m [32m'report:view'[39m] })[33m;[39m
+     [90m     |[39m                  [31m[1m^[22m[39m
+     [90m 192 |[39m     })[33m;[39m
+     [90m 193 |[39m
+     [90m 194 |[39m     it([32m'user management is admin-only and protects the admin from locking themselves out'[39m[33m,[39m [36masync[39m () [33m=>[39m {[0m
+
+      at Object.<anonymous> (tests/unit/enterprise/access-http.spec.ts:191:18)
+
+  ● Phase 5: access control, audit and integration API over HTTP › Task 20: authentication and permissions › user management is admin-only and protects the admin from locking themselves out
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: 403
+    Received: 401
+
+    [0m [90m 193 |[39m
+     [90m 194 |[39m     it([32m'user management is admin-only and protects the admin from locking themselves out'[39m[33m,[39m [36masync[39m () [33m=>[39m {
+    [31m[1m>[22m[39m[90m 195 |[39m       expect(([36mawait[39m req([32m'GET'[39m[33m,[39m [32m'/users'[39m[33m,[39m { token[33m:[39m tokenFor([32m'alice'[39m) }))[33m.[39mstatus)[33m.[39mtoBe([35m403[39m)[33m;[39m
+     [90m     |[39m                                                                                 [31m[1m^[22m[39m
+     [90m 196 |[39m       expect(([36mawait[39m req([32m'GET'[39m[33m,[39m [32m'/users'[39m[33m,[39m { token[33m:[39m tokenFor([32m'admin'[39m) }))[33m.[39mstatus)[33m.[39mtoBe([35m200[39m)[33m;[39m
+     [90m 197 |[39m       expect(([36mawait[39m req([32m'PATCH'[39m[33m,[39m [32m'/users/admin/role'[39m[33m,[39m { token[33m:[39m tokenFor([32m'admin'[39m)[33m,[39m body[33m:[39m { role[33m:[39m [32m'viewer'[39m } }))[33m.[39mstatus)[33m.[39mtoBe([35m409[39m)[33m;[39m
+     [90m 198 |[39m       expect(([36mawait[39m req([32m'PATCH'[39m[33m,[39m [32m'/users/carol/role'[39m[33m,[39m { token[33m:[39m tokenFor([32m'admin'[39m)[33m,[39m body[33m:[39m { role[33m:[39m [32m'superuser'[39m } }))[33m.[39mstatus)[33m.[39mtoBe([35m400[39m)[33m;[39m[0m
+
+      at Object.<anonymous> (tests/unit/enterprise/access-http.spec.ts:195:81)
+
+  ● Phase 5: access control, audit and integration API over HTTP › Task 21: login auditing and the audit API › rate limits logins per IP and e-mail, which shows up as an anomaly
+
+    TypeError: anomalies.find is not a function
+
+    [0m [90m 225 |[39m
+     [90m 226 |[39m       [36mconst[39m anomalies[33m:[39m any [33m=[39m [36mawait[39m ([36mawait[39m req([32m'GET'[39m[33m,[39m [32m'/audit/anomalies'[39m[33m,[39m { token[33m:[39m tokenFor([32m'admin'[39m) }))[33m.[39mjson()[33m;[39m
+    [31m[1m>[22m[39m[90m 227 |[39m       expect(anomalies[33m.[39mfind((a[33m:[39m any) [33m=>[39m a[33m.[39msubject [33m===[39m [32m'account eve@x.com'[39m))[33m.[39mtoMatchObject({ rule[33m:[39m [32m'repeated_failed_login'[39m[33m,[39m count[33m:[39m [35m10[39m[33m,[39m severity[33m:[39m [32m'critical'[39m })[33m;[39m
+     [90m     |[39m                        [31m[1m^[22m[39m
+     [90m 228 |[39m     })[33m;[39m
+     [90m 229 |[39m
+     [90m 230 |[39m     it([32m'filters and exports the audit log to admins only'[39m[33m,[39m [36masync[39m () [33m=>[39m {[0m
+
+      at Object.<anonymous> (tests/unit/enterprise/access-http.spec.ts:227:24)
+
+  ● Phase 5: access control, audit and integration API over HTTP › Task 21: login auditing and the audit API › filters and exports the audit log to admins only
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: 403
+    Received: 401
+
+    [0m [90m 229 |[39m
+     [90m 230 |[39m     it([32m'filters and exports the audit log to admins only'[39m[33m,[39m [36masync[39m () [33m=>[39m {
+    [31m[1m>[22m[39m[90m 231 |[39m       expect(([36mawait[39m req([32m'GET'[39m[33m,[39m [32m'/audit'[39m[33m,[39m { token[33m:[39m tokenFor([32m'alice'[39m) }))[33m.[39mstatus)[33m.[39mtoBe([35m403[39m)[33m;[39m
+     [90m     |[39m                                                                                 [31m[1m^[22m[39m
+     [90m 232 |[39m       [36mconst[39m page[33m:[39m any [33m=[39m [36mawait[39m ([36mawait[39m req([32m'GET'[39m[33m,[39m [32m'/audit?action=project.*&pageSize=10'[39m[33m,[39m { token[33m:[39m tokenFor([32m'admin'[39m) }))[33m.[39mjson()[33m;[39m
+     [90m 233 |[39m       expect(page[33m.[39mitems[33m.[39mlength)[33m.[39mtoBeGreaterThan([35m0[39m)[33m;[39m
+     [90m 234 |[39m       expect(page[33m.[39mitems[33m.[39mevery((e[33m:[39m any) [33m=>[39m e[33m.[39maction[33m.[39mstartsWith([32m'project.'[39m)))[33m.[39mtoBe([36mtrue[39m)[33m;[39m[0m
+
+      at Object.<anonymous> (tests/unit/enterprise/access-http.spec.ts:231:81)
+
+  ● Phase 5: access control, audit and integration API over HTTP › Task 22: API keys › are rate limited per key with X-RateLimit headers and Retry-After
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: 200
+    Received: 401
+
+    [0m [90m 295 |[39m       expect(([36mawait[39m req([32m'GET'[39m[33m,[39m [32m'/v1/projects'[39m[33m,[39m { apiKey[33m:[39m other[33m.[39mtoken }))[33m.[39mstatus)[33m.[39mtoBe([35m200[39m)[33m;[39m
+     [90m 296 |[39m       [90m// users with a JWT are not limited by the API-key default[39m
+    [31m[1m>[22m[39m[90m 297 |[39m       [36mfor[39m ([36mlet[39m i [33m=[39m [35m0[39m[33m;[39m i [33m<[39m [35m6[39m[33m;[39m i[33m++[39m) expect(([36mawait[39m req([32m'GET'[39m[33m,[39m [32m'/v1/projects'[39m[33m,[39m { token[33m:[39m tokenFor([32m'alice'[39m) }))[33m.[39mstatus)[33m.[39mtoBe([35m200[39m)[33m;[39m
+     [90m     |[39m                                                                                                                   [31m[1m^[22m[39m
+     [90m 298 |[39m     })[33m;[39m
+     [90m 299 |[39m   })[33m;[39m
+     [90m 300 |[39m })[33m;[39m[0m
+
+      at Object.<anonymous> (tests/unit/enterprise/access-http.spec.ts:297:115)
+
+PASS tests/unit/domain/agent/AgentEventEmitter.spec.ts
+  ● Console
+
+    console.error
+      Observer error in onStateChanged: Error: Observer error
+          at Object.<anonymous> (D:\AI_CORP\AI-CORP\apps\api\tests\unit\domain\agent\AgentEventEmitter.spec.ts:241:15)
+          at D:\AI_CORP\AI-CORP\node_modules\.pnpm\jest-mock@29.7.0\node_modules\jest-mock\build\index.js:397:39
+          at Object.<anonymous> (D:\AI_CORP\AI-CORP\node_modules\.pnpm\jest-mock@29.7.0\node_modules\jest-mock\build\index.js:404:13)
+          at Object.mockConstructor [as onStateChanged] (D:\AI_CORP\AI-CORP\node_modules\.pnpm\jest-mock@29.7.0\node_modules\jest-mock\build\index.js:148:19)
+          at AgentEventEmitter.emitStateChanged (D:\AI_CORP\AI-CORP\apps\api\src\domain\agent\AgentEventEmitter.ts:151:37)
+          at D:\AI_CORP\AI-CORP\apps\api\tests\unit\domain\agent\AgentEventEmitter.spec.ts:249:17
+          at Object.<anonymous> (D:\AI_CORP\AI-CORP\node_modules\.pnpm\expect@29.7.0\node_modules\expect\build\toThrowMatchers.js:74:11)
+          at Object.throwingMatcher [as toThrow] (D:\AI_CORP\AI-CORP\node_modules\.pnpm\expect@29.7.0\node_modules\expect\build\index.js:320:21)
+          at Object.<anonymous> (D:\AI_CORP\AI-CORP\apps\api\tests\unit\domain\agent\AgentEventEmitter.spec.ts:256:14)
+          at Promise.then.completed (D:\AI_CORP\AI-CORP\node_modules\.pnpm\jest-circus@29.7.0\node_modules\jest-circus\build\utils.js:298:28)
+          at new Promise (<anonymous>)
+          at callAsyncCircusFn (D:\AI_CORP\AI-CORP\node_modules\.pnpm\jest-circus@29.7.0\node_modules\jest-circus\build\utils.js:231:10)
+          at _callCircusTest (D:\AI_CORP\AI-CORP\node_modules\.pnpm\jest-circus@29.7.0\node_modules\jest-circus\build\run.js:316:40)
+          at processTicksAndRejections (node:internal/process/task_queues:104:5)
+          at _runTest (D:\AI_CORP\AI-CORP\node_modules\.pnpm\jest-circus@29.7.0\node_modules\jest-circus\build\run.js:252:3)
+          at _runTestsForDescribeBlock (D:\AI_CORP\AI-CORP\node_modules\.pnpm\jest-circus@29.7.0\node_modules\jest-circus\build\run.js:126:9)
+          at _runTestsForDescribeBlock (D:\AI_CORP\AI-CORP\node_modules\.pnpm\jest-circus@29.7.0\node_modules\jest-circus\build\run.js:121:9)
+          at _runTestsForDescribeBlock (D:\AI_CORP\AI-CORP\node_modules\.pnpm\jest-circus@29.7.0\node_modules\jest-circus\build\run.js:121:9)
+          at run (D:\AI_CORP\AI-CORP\node_modules\.pnpm\jest-circus@29.7.0\node_modules\jest-circus\build\run.js:71:3)
+          at runAndTransformResultsToJestFormat (D:\AI_CORP\AI-CORP\node_modules\.pnpm\jest-circus@29.7.0\node_modules\jest-circus\build\legacy-code-todo-rewrite\jestAdapterInit.js:122:21)
+          at jestAdapter (D:\AI_CORP\AI-CORP\node_modules\.pnpm\jest-circus@29.7.0\node_modules\jest-circus\build\legacy-code-todo-rewrite\jestAdapter.js:79:19)
+          at runTestInternal (D:\AI_CORP\AI-CORP\node_modules\.pnpm\jest-runner@29.7.0\node_modules\jest-runner\build\runTest.js:367:16)
+          at runTest (D:\AI_CORP\AI-CORP\node_modules\.pnpm\jest-runner@29.7.0\node_modules\jest-runner\build\runTest.js:444:34)
+          at Object.worker (D:\AI_CORP\AI-CORP\node_modules\.pnpm\jest-runner@29.7.0\node_modules\jest-runner\build\testWorker.js:106:12)
+
+    [0m [90m 153 |[39m         [90m// Silently catch errors to prevent one observer from breaking others[39m
+     [90m 154 |[39m         [90m// In production, this might log to monitoring system[39m
+    [31m[1m>[22m[39m[90m 155 |[39m         console[33m.[39merror([32m'Observer error in onStateChanged:'[39m[33m,[39m error)[33m;[39m
+     [90m     |[39m                 [31m[1m^[22m[39m
+     [90m 156 |[39m       }
+     [90m 157 |[39m     }
+     [90m 158 |[39m   }[0m
+
+      at AgentEventEmitter.error [as emitStateChanged] (src/domain/agent/AgentEventEmitter.ts:155:17)
+      at tests/unit/domain/agent/AgentEventEmitter.spec.ts:249:17
+      at Object.<anonymous> (../../node_modules/.pnpm/expect@29.7.0/node_modules/expect/build/toThrowMatchers.js:74:11)
+      at Object.throwingMatcher [as toThrow] (../../node_modules/.pnpm/expect@29.7.0/node_modules/expect/build/index.js:320:21)
+      at Object.<anonymous> (tests/unit/domain/agent/AgentEventEmitter.spec.ts:256:14)
+
+PASS src/modules/workflow/workflow.engine.spec.ts (33.322 s)
+PASS tests/unit/llm/llm-providers.spec.ts
+[31m[Nest] 4400  - [39m11/30/2026, 9:56:25 PM [31m  ERROR[39m [38;5;3m[ProjectApplicationService] [39m[31mFailed to start workflow for project f72d30c6-2a08-4838-bf40-1eee398ecbd8: redis down[39m
+[32m[Nest] 4400  - [39m11/30/2026, 9:56:25 PM [32m    LOG[39m [38;5;3m[ProjectApplicationService] [39m[32mCreated project cf9e0001-4080-4e41-a2f8-f9d242a0cf77[39m
+[32m[Nest] 4400  - [39m11/30/2026, 9:56:25 PM [32m    LOG[39m [38;5;3m[ProjectApplicationService] [39m[32mStarted workflow default@undefined for project cf9e0001-4080-4e41-a2f8-f9d242a0cf77[39m
+[32m[Nest] 4400  - [39m11/30/2026, 9:56:25 PM [32m    LOG[39m [38;5;3m[ProjectApplicationService] [39m[32mCreated project bf6b7d2c-4624-44d0-b0f1-049c9ba9a694[39m
+[32m[Nest] 4400  - [39m11/30/2026, 9:56:25 PM [32m    LOG[39m [38;5;3m[ProjectApplicationService] [39m[32mStarted workflow ooad-software-project@1.0.0+abc for project bf6b7d2c-4624-44d0-b0f1-049c9ba9a694[39m
+[32m[Nest] 4400  - [39m11/30/2026, 9:56:25 PM [32m    LOG[39m [38;5;3m[ProjectApplicationService] [39m[32mCreated project f72d30c6-2a08-4838-bf40-1eee398ecbd8[39m
+[32m[Nest] 4400  - [39m11/30/2026, 9:56:25 PM [32m    LOG[39m [38;5;3m[ProjectApplicationService] [39m[32mStarted workflow default@undefined for project project-1[39m
+[32m[Nest] 4400  - [39m11/30/2026, 9:56:25 PM [32m    LOG[39m [38;5;3m[ProjectApplicationService] [39m[32mUpdated project project-1[39m
+[32m[Nest] 4400  - [39m11/30/2026, 9:56:25 PM [32m    LOG[39m [38;5;3m[ProjectApplicationService] [39m[32mUpdated project project-1[39m
+[32m[Nest] 4400  - [39m11/30/2026, 9:56:25 PM [32m    LOG[39m [38;5;3m[ProjectApplicationService] [39m[32mUpdated project project-1[39m
+[32m[Nest] 4400  - [39m11/30/2026, 9:56:25 PM [32m    LOG[39m [38;5;3m[ProjectApplicationService] [39m[32mUpdated project project-1[39m
+PASS src/modules/projects/project-application.service.spec.ts
+[32m[Nest] 4400  - [39m11/30/2026, 9:56:25 PM [32m    LOG[39m [38;5;3m[ProjectApplicationService] [39m[32mDeleted project project-1[39m
+PASS tests/unit/analytics/agent-analytics-domain.spec.ts
+PASS tests/unit/workflow/parallel-and-rollback.spec.ts (6.062 s)
+[31m[Nest] 22480  - [39m11/30/2026, 9:56:26 PM [31m  ERROR[39m [38;5;3m[AnthropicDirectProvider] [39m[31mAnthropic API call failed: API Error: Rate limit exceeded[39m
+[31m[Nest] 22480  - [39m11/30/2026, 9:56:26 PM [31m  ERROR[39m [38;5;3m[AnthropicDirectProvider] [39m[31mAnthropic API call failed: String error message[39m
+[31m[Nest] 22480  - [39m11/30/2026, 9:56:26 PM [31m  ERROR[39m [38;5;3m[AnthropicDirectProvider] [39m[31mAnthropic configuration validation failed: Authentication failed[39m
+PASS src/modules/llm/anthropic-direct.provider.spec.ts
+PASS tests/unit/analytics/code-quality.spec.ts
+PASS tests/unit/workflow/templates.spec.ts
+[33m[Nest] 26856  - [39m11/30/2026, 9:56:27 PM [33m   WARN[39m [38;5;3m[WorkflowEngine] [39m[33mBullMQ unavailable, using degraded mode (direct execution): [39m
+[33m[Nest] 26856  - [39m11/30/2026, 9:56:27 PM [33m   WARN[39m [38;5;3m[WorkflowEngine] [39m[33mBullMQ unavailable, using degraded mode (direct execution): [39m
+[33m[Nest] 26856  - [39m11/30/2026, 9:56:27 PM [33m   WARN[39m [38;5;3m[WorkflowEngine] [39m[33mBullMQ unavailable, using degraded mode (direct execution): [39m
+[33m[Nest] 26856  - [39m11/30/2026, 9:56:27 PM [33m   WARN[39m [38;5;3m[WorkflowEngine] [39m[33mBullMQ unavailable, using degraded mode (direct execution): [39m
+[33m[Nest] 26856  - [39m11/30/2026, 9:56:27 PM [33m   WARN[39m [38;5;3m[WorkflowEngine] [39m[33mBullMQ unavailable, using degraded mode (direct execution): [39m
+[33m[Nest] 26856  - [39m11/30/2026, 9:56:27 PM [33m   WARN[39m [38;5;3m[WorkflowEngine] [39m[33mBullMQ unavailable, using degraded mode (direct execution): [39m
+[33m[Nest] 26856  - [39m11/30/2026, 9:56:27 PM [33m   WARN[39m [38;5;3m[WorkflowEngine] [39m[33mBullMQ unavailable, using degraded mode (direct execution): [39m
+PASS src/modules/llm/llm-provider.factory.spec.ts
+PASS tests/unit/artifacts/project-artifacts.spec.ts
+PASS tests/unit/enterprise/integration-domain.spec.ts
+[31m[Nest] 26856  - [39m11/30/2026, 9:56:29 PM [31m  ERROR[39m [38;5;3m[CeoLikeAgent] [39m[31mAgent CEO execution error: Invalid API key[39m
+Error: Invalid API key
+    at Object.<anonymous> (D:\AI_CORP\AI-CORP\apps\api\tests\unit\agents\base-agent.spec.ts:83:85)
+    at Promise.then.completed (D:\AI_CORP\AI-CORP\node_modules\.pnpm\jest-circus@29.7.0\node_modules\jest-circus\build\utils.js:298:28)
+    at new Promise (<anonymous>)
+    at callAsyncCircusFn (D:\AI_CORP\AI-CORP\node_modules\.pnpm\jest-circus@29.7.0\node_modules\jest-circus\build\utils.js:231:10)
+    at _callCircusTest (D:\AI_CORP\AI-CORP\node_modules\.pnpm\jest-circus@29.7.0\node_modules\jest-circus\build\run.js:316:40)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at _runTest (D:\AI_CORP\AI-CORP\node_modules\.pnpm\jest-circus@29.7.0\node_modules\jest-circus\build\run.js:252:3)
+    at _runTestsForDescribeBlock (D:\AI_CORP\AI-CORP\node_modules\.pnpm\jest-circus@29.7.0\node_modules\jest-circus\build\run.js:126:9)
+    at _runTestsForDescribeBlock (D:\AI_CORP\AI-CORP\node_modules\.pnpm\jest-circus@29.7.0\node_modules\jest-circus\build\run.js:121:9)
+    at run (D:\AI_CORP\AI-CORP\node_modules\.pnpm\jest-circus@29.7.0\node_modules\jest-circus\build\run.js:71:3)
+    at runAndTransformResultsToJestFormat (D:\AI_CORP\AI-CORP\node_modules\.pnpm\jest-circus@29.7.0\node_modules\jest-circus\build\legacy-code-todo-rewrite\jestAdapterInit.js:122:21)
+    at jestAdapter (D:\AI_CORP\AI-CORP\node_modules\.pnpm\jest-circus@29.7.0\node_modules\jest-circus\build\legacy-code-todo-rewrite\jestAdapter.js:79:19)
+    at runTestInternal (D:\AI_CORP\AI-CORP\node_modules\.pnpm\jest-runner@29.7.0\node_modules\jest-runner\build\runTest.js:367:16)
+    at runTest (D:\AI_CORP\AI-CORP\node_modules\.pnpm\jest-runner@29.7.0\node_modules\jest-runner\build\runTest.js:444:34)
+    at Object.worker (D:\AI_CORP\AI-CORP\node_modules\.pnpm\jest-runner@29.7.0\node_modules\jest-runner\build\testWorker.js:106:12)
+[31m[Nest] 26856  - [39m11/30/2026, 9:56:29 PM [31m  ERROR[39m [38;5;3m[CeoLikeAgent] [39m[31mAgent CEO execution error: Invalid API key[39m
+Error: Invalid API key
+    at Object.<anonymous> (D:\AI_CORP\AI-CORP\apps\api\tests\unit\agents\base-agent.spec.ts:109:49)
+    at Promise.then.completed (D:\AI_CORP\AI-CORP\node_modules\.pnpm\jest-circus@29.7.0\node_modules\jest-circus\build\utils.js:298:28)
+    at new Promise (<anonymous>)
+    at callAsyncCircusFn (D:\AI_CORP\AI-CORP\node_modules\.pnpm\jest-circus@29.7.0\node_modules\jest-circus\build\utils.js:231:10)
+    at _callCircusTest (D:\AI_CORP\AI-CORP\node_modules\.pnpm\jest-circus@29.7.0\node_modules\jest-circus\build\run.js:316:40)
+    at _runTest (D:\AI_CORP\AI-CORP\node_modules\.pnpm\jest-circus@29.7.0\node_modules\jest-circus\build\run.js:252:3)
+    at _runTestsForDescribeBlock (D:\AI_CORP\AI-CORP\node_modules\.pnpm\jest-circus@29.7.0\node_modules\jest-circus\build\run.js:126:9)
+    at _runTestsForDescribeBlock (D:\AI_CORP\AI-CORP\node_modules\.pnpm\jest-circus@29.7.0\node_modules\jest-circus\build\run.js:121:9)
+    at run (D:\AI_CORP\AI-CORP\node_modules\.pnpm\jest-circus@29.7.0\node_modules\jest-circus\build\run.js:71:3)
+    at runAndTransformResultsToJestFormat (D:\AI_CORP\AI-CORP\node_modules\.pnpm\jest-circus@29.7.0\node_modules\jest-circus\build\legacy-code-todo-rewrite\jestAdapterInit.js:122:21)
+    at jestAdapter (D:\AI_CORP\AI-CORP\node_modules\.pnpm\jest-circus@29.7.0\node_modules\jest-circus\build\legacy-code-todo-rewrite\jestAdapter.js:79:19)
+    at runTestInternal (D:\AI_CORP\AI-CORP\node_modules\.pnpm\jest-runner@29.7.0\node_modules\jest-runner\build\runTest.js:367:16)
+    at runTest (D:\AI_CORP\AI-CORP\node_modules\.pnpm\jest-runner@29.7.0\node_modules\jest-runner\build\runTest.js:444:34)
+    at Object.worker (D:\AI_CORP\AI-CORP\node_modules\.pnpm\jest-runner@29.7.0\node_modules\jest-runner\build\testWorker.js:106:12)
+[31m[Nest] 26856  - [39m11/30/2026, 9:56:29 PM [31m  ERROR[39m [38;5;3m[CeoLikeAgent] [39m[31mAgent CEO execution error: Request timeout[39m
+Error: Request timeout
+    at Object.<anonymous> (D:\AI_CORP\AI-CORP\apps\api\tests\unit\agents\base-agent.spec.ts:118:49)
+    at Promise.then.completed (D:\AI_CORP\AI-CORP\node_modules\.pnpm\jest-circus@29.7.0\node_modules\jest-circus\build\utils.js:298:28)
+    at new Promise (<anonymous>)
+    at callAsyncCircusFn (D:\AI_CORP\AI-CORP\node_modules\.pnpm\jest-circus@29.7.0\node_modules\jest-circus\build\utils.js:231:10)
+    at _callCircusTest (D:\AI_CORP\AI-CORP\node_modules\.pnpm\jest-circus@29.7.0\node_modules\jest-circus\build\run.js:316:40)
+    at _runTest (D:\AI_CORP\AI-CORP\node_modules\.pnpm\jest-circus@29.7.0\node_modules\jest-circus\build\run.js:252:3)
+    at _runTestsForDescribeBlock (D:\AI_CORP\AI-CORP\node_modules\.pnpm\jest-circus@29.7.0\node_modules\jest-circus\build\run.js:126:9)
+    at _runTestsForDescribeBlock (D:\AI_CORP\AI-CORP\node_modules\.pnpm\jest-circus@29.7.0\node_modules\jest-circus\build\run.js:121:9)
+    at run (D:\AI_CORP\AI-CORP\node_modules\.pnpm\jest-circus@29.7.0\node_modules\jest-circus\build\run.js:71:3)
+    at runAndTransformResultsToJestFormat (D:\AI_CORP\AI-CORP\node_modules\.pnpm\jest-circus@29.7.0\node_modules\jest-circus\build\legacy-code-todo-rewrite\jestAdapterInit.js:122:21)
+    at jestAdapter (D:\AI_CORP\AI-CORP\node_modules\.pnpm\jest-circus@29.7.0\node_modules\jest-circus\build\legacy-code-todo-rewrite\jestAdapter.js:79:19)
+    at runTestInternal (D:\AI_CORP\AI-CORP\node_modules\.pnpm\jest-runner@29.7.0\node_modules\jest-runner\build\runTest.js:367:16)
+    at runTest (D:\AI_CORP\AI-CORP\node_modules\.pnpm\jest-runner@29.7.0\node_modules\jest-runner\build\runTest.js:444:34)
+    at Object.worker (D:\AI_CORP\AI-CORP\node_modules\.pnpm\jest-runner@29.7.0\node_modules\jest-runner\build\testWorker.js:106:12)
+[31m[Nest] 26856  - [39m11/30/2026, 9:56:29 PM [31m  ERROR[39m [38;5;3m[CeoLikeAgent] [39m[31mFailed to publish TaskAssignedEvent: bus down[39m
+[31m[Nest] 26856  - [39m11/30/2026, 9:56:29 PM [31m  ERROR[39m [38;5;3m[CeoLikeAgent] [39m[31mFailed to publish TaskCompletedEvent: bus down[39m
+[31m[Nest] 26856  - [39m11/30/2026, 9:56:29 PM [31m  ERROR[39m [38;5;3m[CeoLikeAgent] [39m[31mFailed to publish AgentCompletedTaskEvent: bus down[39m
+PASS tests/unit/agents/base-agent.spec.ts
+[95m[Nest] 26856  - [39m11/30/2026, 9:56:29 PM [95m  DEBUG[39m [38;5;3m[CeoLikeAgent] [39m[95mAgent CEO state: IDLE → THINKING (Starting thought process)[39m
+[95m[Nest] 26856  - [39m11/30/2026, 9:56:29 PM [95m  DEBUG[39m [38;5;3m[CeoLikeAgent] [39m[95mAgent CEO state: THINKING → ACTING (Executing action based on thought)[39m
+[95m[Nest] 26856  - [39m11/30/2026, 9:56:29 PM [95m  DEBUG[39m [38;5;3m[CeoLikeAgent] [39m[95mAgent CEO state: ACTING → COMPLETED (Task completed successfully)[39m
+[95m[Nest] 26856  - [39m11/30/2026, 9:56:29 PM [95m  DEBUG[39m [38;5;3m[CeoLikeAgent] [39m[95mAgent CEO state: COMPLETED → IDLE (Agent ready for next task)[39m
+[95m[Nest] 26856  - [39m11/30/2026, 9:56:29 PM [95m  DEBUG[39m [38;5;3m[CeoLikeAgent] [39m[95mAgent CEO state: IDLE → THINKING (Starting thought process)[39m
+[95m[Nest] 26856  - [39m11/30/2026, 9:56:29 PM [95m  DEBUG[39m [38;5;3m[CeoLikeAgent] [39m[95mAgent CEO state: THINKING → ACTING (Executing action based on thought)[39m
+[95m[Nest] 26856  - [39m11/30/2026, 9:56:29 PM [95m  DEBUG[39m [38;5;3m[CeoLikeAgent] [39m[95mAgent CEO state: ACTING → COMPLETED (Task completed successfully)[39m
+[95m[Nest] 26856  - [39m11/30/2026, 9:56:29 PM [95m  DEBUG[39m [38;5;3m[CeoLikeAgent] [39m[95mAgent CEO state: COMPLETED → IDLE (Agent ready for next task)[39m
+[95m[Nest] 26856  - [39m11/30/2026, 9:56:29 PM [95m  DEBUG[39m [38;5;3m[CeoLikeAgent] [39m[95mAgent CEO state: IDLE → THINKING (Starting thought process)[39m
+[95m[Nest] 26856  - [39m11/30/2026, 9:56:29 PM [95m  DEBUG[39m [38;5;3m[CeoLikeAgent] [39m[95mAgent CEO state: THINKING → ACTING (Executing action based on thought)[39m
+[95m[Nest] 26856  - [39m11/30/2026, 9:56:29 PM [95m  DEBUG[39m [38;5;3m[CeoLikeAgent] [39m[95mAgent CEO state: ACTING → COMPLETED (Task completed successfully)[39m
+[95m[Nest] 26856  - [39m11/30/2026, 9:56:29 PM [95m  DEBUG[39m [38;5;3m[CeoLikeAgent] [39m[95mAgent CEO state: COMPLETED → IDLE (Agent ready for next task)[39m
+[33m[Nest] 26856  - [39m11/30/2026, 9:56:29 PM [33m   WARN[39m [38;5;3m[CeoLikeAgent] [39m[33mRole CEO does not support task type 'implement_feature' (supported: planMilestones, complete_project); using 'planMilestones'[39m
+[95m[Nest] 26856  - [39m11/30/2026, 9:56:29 PM [95m  DEBUG[39m [38;5;3m[CeoLikeAgent] [39m[95mAgent CEO state: IDLE → THINKING (Starting thought process)[39m
+[95m[Nest] 26856  - [39m11/30/2026, 9:56:29 PM [95m  DEBUG[39m [38;5;3m[CeoLikeAgent] [39m[95mAgent CEO state: THINKING → ACTING (Executing action based on thought)[39m
+[95m[Nest] 26856  - [39m11/30/2026, 9:56:29 PM [95m  DEBUG[39m [38;5;3m[CeoLikeAgent] [39m[95mAgent CEO state: ACTING → COMPLETED (Task completed successfully)[39m
+[95m[Nest] 26856  - [39m11/30/2026, 9:56:29 PM [95m  DEBUG[39m [38;5;3m[CeoLikeAgent] [39m[95mAgent CEO state: COMPLETED → IDLE (Agent ready for next task)[39m
+[95m[Nest] 26856  - [39m11/30/2026, 9:56:29 PM [95m  DEBUG[39m [38;5;3m[CeoLikeAgent] [39m[95mAgent CEO state: IDLE → THINKING (Starting thought process)[39m
+[95m[Nest] 26856  - [39m11/30/2026, 9:56:29 PM [95m  DEBUG[39m [38;5;3m[CeoLikeAgent] [39m[95mAgent CEO state: THINKING → ACTING (Executing action based on thought)[39m
+[95m[Nest] 26856  - [39m11/30/2026, 9:56:29 PM [95m  DEBUG[39m [38;5;3m[CeoLikeAgent] [39m[95mAgent CEO state: ACTING → COMPLETED (Task completed successfully)[39m
+[95m[Nest] 26856  - [39m11/30/2026, 9:56:29 PM [95m  DEBUG[39m [38;5;3m[CeoLikeAgent] [39m[95mAgent CEO state: COMPLETED → IDLE (Agent ready for next task)[39m
+[95m[Nest] 26856  - [39m11/30/2026, 9:56:29 PM [95m  DEBUG[39m [38;5;3m[CeoLikeAgent] [39m[95mAgent CEO state: IDLE → THINKING (Starting thought process)[39m
+[95m[Nest] 26856  - [39m11/30/2026, 9:56:29 PM [95m  DEBUG[39m [38;5;3m[CeoLikeAgent] [39m[95mAgent CEO state: THINKING → ACTING (Executing action based on thought)[39m
+[95m[Nest] 26856  - [39m11/30/2026, 9:56:29 PM [95m  DEBUG[39m [38;5;3m[CeoLikeAgent] [39m[95mAgent CEO state: ACTING → ERROR (Error during execution: Invalid API key)[39m
+[95m[Nest] 26856  - [39m11/30/2026, 9:56:29 PM [95m  DEBUG[39m [38;5;3m[CeoLikeAgent] [39m[95mAgent CEO state: IDLE → THINKING (Starting thought process)[39m
+[95m[Nest] 26856  - [39m11/30/2026, 9:56:29 PM [95m  DEBUG[39m [38;5;3m[CeoLikeAgent] [39m[95mAgent CEO state: THINKING → ACTING (Executing action based on thought)[39m
+[95m[Nest] 26856  - [39m11/30/2026, 9:56:29 PM [95m  DEBUG[39m [38;5;3m[CeoLikeAgent] [39m[95mAgent CEO state: IDLE → THINKING (Starting thought process)[39m
+[95m[Nest] 26856  - [39m11/30/2026, 9:56:29 PM [95m  DEBUG[39m [38;5;3m[CeoLikeAgent] [39m[95mAgent CEO state: THINKING → ACTING (Executing action based on thought)[39m
+[95m[Nest] 26856  - [39m11/30/2026, 9:56:29 PM [95m  DEBUG[39m [38;5;3m[CeoLikeAgent] [39m[95mAgent CEO state: ACTING → COMPLETED (Task completed successfully)[39m
+[95m[Nest] 26856  - [39m11/30/2026, 9:56:29 PM [95m  DEBUG[39m [38;5;3m[CeoLikeAgent] [39m[95mAgent CEO state: COMPLETED → IDLE (Agent ready for next task)[39m
+[95m[Nest] 26856  - [39m11/30/2026, 9:56:29 PM [95m  DEBUG[39m [38;5;3m[CeoLikeAgent] [39m[95mAgent CEO state: ACTING → COMPLETED (Task completed successfully)[39m
+[95m[Nest] 26856  - [39m11/30/2026, 9:56:29 PM [95m  DEBUG[39m [38;5;3m[CeoLikeAgent] [39m[95mAgent CEO state: COMPLETED → IDLE (Agent ready for next task)[39m
+[95m[Nest] 26856  - [39m11/30/2026, 9:56:29 PM [95m  DEBUG[39m [38;5;3m[CeoLikeAgent] [39m[95mAgent CEO state: IDLE → THINKING (Starting thought process)[39m
+[95m[Nest] 26856  - [39m11/30/2026, 9:56:29 PM [95m  DEBUG[39m [38;5;3m[CeoLikeAgent] [39m[95mAgent CEO state: THINKING → ACTING (Executing action based on thought)[39m
+[95m[Nest] 26856  - [39m11/30/2026, 9:56:29 PM [95m  DEBUG[39m [38;5;3m[CeoLikeAgent] [39m[95mAgent CEO state: ACTING → ERROR (Error during execution: Invalid API key)[39m
+[95m[Nest] 26856  - [39m11/30/2026, 9:56:29 PM [95m  DEBUG[39m [38;5;3m[CeoLikeAgent] [39m[95mAgent CEO state: IDLE → THINKING (Starting thought process)[39m
+[95m[Nest] 26856  - [39m11/30/2026, 9:56:29 PM [95m  DEBUG[39m [38;5;3m[CeoLikeAgent] [39m[95mAgent CEO state: THINKING → ACTING (Executing action based on thought)[39m
+[95m[Nest] 26856  - [39m11/30/2026, 9:56:29 PM [95m  DEBUG[39m [38;5;3m[CeoLikeAgent] [39m[95mAgent CEO state: ACTING → COMPLETED (Task completed successfully)[39m
+[95m[Nest] 26856  - [39m11/30/2026, 9:56:29 PM [95m  DEBUG[39m [38;5;3m[CeoLikeAgent] [39m[95mAgent CEO state: COMPLETED → IDLE (Agent ready for next task)[39m
+[95m[Nest] 26856  - [39m11/30/2026, 9:56:29 PM [95m  DEBUG[39m [38;5;3m[CeoLikeAgent] [39m[95mAgent CEO state: IDLE → THINKING (Starting thought process)[39m
+[95m[Nest] 26856  - [39m11/30/2026, 9:56:29 PM [95m  DEBUG[39m [38;5;3m[CeoLikeAgent] [39m[95mAgent CEO state: THINKING → ACTING (Executing action based on thought)[39m
+[95m[Nest] 26856  - [39m11/30/2026, 9:56:29 PM [95m  DEBUG[39m [38;5;3m[CeoLikeAgent] [39m[95mAgent CEO state: ACTING → ERROR (Error during execution: Request timeout)[39m
+[95m[Nest] 26856  - [39m11/30/2026, 9:56:29 PM [95m  DEBUG[39m [38;5;3m[CeoLikeAgent] [39m[95mAgent CEO state: ERROR → IDLE (Agent reset after transient error)[39m
+[95m[Nest] 26856  - [39m11/30/2026, 9:56:29 PM [95m  DEBUG[39m [38;5;3m[CeoLikeAgent] [39m[95mAgent CEO state: IDLE → THINKING (Starting thought process)[39m
+[95m[Nest] 26856  - [39m11/30/2026, 9:56:29 PM [95m  DEBUG[39m [38;5;3m[CeoLikeAgent] [39m[95mAgent CEO state: THINKING → ACTING (Executing action based on thought)[39m
+[95m[Nest] 26856  - [39m11/30/2026, 9:56:29 PM [95m  DEBUG[39m [38;5;3m[CeoLikeAgent] [39m[95mAgent CEO state: ACTING → COMPLETED (Task completed successfully)[39m
+[95m[Nest] 26856  - [39m11/30/2026, 9:56:29 PM [95m  DEBUG[39m [38;5;3m[CeoLikeAgent] [39m[95mAgent CEO state: COMPLETED → IDLE (Agent ready for next task)[39m
+[95m[Nest] 26856  - [39m11/30/2026, 9:56:29 PM [95m  DEBUG[39m [38;5;3m[CeoLikeAgent] [39m[95mAgent CEO state: IDLE → THINKING (Starting thought process)[39m
+[95m[Nest] 26856  - [39m11/30/2026, 9:56:29 PM [95m  DEBUG[39m [38;5;3m[CeoLikeAgent] [39m[95mAgent CEO state: THINKING → ACTING (Executing action based on thought)[39m
+[95m[Nest] 26856  - [39m11/30/2026, 9:56:29 PM [95m  DEBUG[39m [38;5;3m[CeoLikeAgent] [39m[95mAgent CEO state: ACTING → COMPLETED (Task completed successfully)[39m
+[95m[Nest] 26856  - [39m11/30/2026, 9:56:29 PM [95m  DEBUG[39m [38;5;3m[CeoLikeAgent] [39m[95mAgent CEO state: COMPLETED → IDLE (Agent ready for next task)[39m
+[95m[Nest] 26856  - [39m11/30/2026, 9:56:29 PM [95m  DEBUG[39m [38;5;3m[CeoLikeAgent] [39m[95mAgent CEO state: IDLE → THINKING (Starting thought process)[39m
+[95m[Nest] 26856  - [39m11/30/2026, 9:56:29 PM [95m  DEBUG[39m [38;5;3m[CeoLikeAgent] [39m[95mAgent CEO state: THINKING → ACTING (Executing action based on thought)[39m
+[95m[Nest] 26856  - [39m11/30/2026, 9:56:29 PM [95m  DEBUG[39m [38;5;3m[CeoLikeAgent] [39m[95mAgent CEO state: ACTING → COMPLETED (Task completed successfully)[39m
+[95m[Nest] 26856  - [39m11/30/2026, 9:56:29 PM [95m  DEBUG[39m [38;5;3m[CeoLikeAgent] [39m[95mAgent CEO state: COMPLETED → IDLE (Agent ready for next task)[39m
+[95m[Nest] 26856  - [39m11/30/2026, 9:56:29 PM [95m  DEBUG[39m [38;5;3m[CeoLikeAgent] [39m[95mCleaning up agent CEO - clearing observers[39m
+[95m[Nest] 26856  - [39m11/30/2026, 9:56:29 PM [95m  DEBUG[39m [38;5;3m[CeoLikeAgent] [39m[95mAgent CEO state: IDLE → THINKING (Starting thought process)[39m
+[95m[Nest] 26856  - [39m11/30/2026, 9:56:29 PM [95m  DEBUG[39m [38;5;3m[CeoLikeAgent] [39m[95mAgent CEO state: THINKING → ACTING (Executing action based on thought)[39m
+[95m[Nest] 26856  - [39m11/30/2026, 9:56:29 PM [95m  DEBUG[39m [38;5;3m[CeoLikeAgent] [39m[95mAgent CEO state: ACTING → COMPLETED (Task completed successfully)[39m
+[95m[Nest] 26856  - [39m11/30/2026, 9:56:29 PM [95m  DEBUG[39m [38;5;3m[CeoLikeAgent] [39m[95mAgent CEO state: COMPLETED → IDLE (Agent ready for next task)[39m
+PASS tests/unit/deployment/production-readiness.spec.ts
+[32m[Nest] 22480  - [39m11/30/2026, 9:56:30 PM [32m    LOG[39m [38;5;3m[AppWebSocketGateway] [39m[32mClient connected: socket-1, User ID: user-1[39m
+PASS tests/unit/workflow/sub-workflows.spec.ts
+[33m[Nest] 28612  - [39m11/30/2026, 9:56:30 PM [33m   WARN[39m [38;5;3m[WorkflowEngine] [39m[33mBullMQ unavailable, using degraded mode (direct execution): [39m
+PASS tests/unit/enterprise/services.spec.ts
+[33m[Nest] 28612  - [39m11/30/2026, 9:56:30 PM [33m   WARN[39m [38;5;3m[WorkflowEngine] [39m[33mBullMQ unavailable, using degraded mode (direct execution): [39m
+[33m[Nest] 28612  - [39m11/30/2026, 9:56:30 PM [33m   WARN[39m [38;5;3m[WorkflowEngine] [39m[33mBullMQ unavailable, using degraded mode (direct execution): [39m
+PASS tests/unit/analytics/estimation-domain.spec.ts
+PASS tests/unit/enterprise/audit-domain.spec.ts
+PASS tests/unit/domain/agent/IAgent.interface.spec.ts
+[95m[Nest] 26856  - [39m11/30/2026, 9:56:32 PM [95m  DEBUG[39m [38;5;3m[EventBus] [39m[95mNo handlers registered for event type: task.assigned[39m
+PASS tests/unit/workflow/workflow-domain.spec.ts
+PASS tests/unit/enterprise/webhooks.spec.ts
+[32m[Nest] 22480  - [39m11/30/2026, 9:56:32 PM [32m    LOG[39m [38;5;3m[TemplateService] [39m[32mUsing custom template path: D:\AI_CORP\AI-CORP\apps\api\src\modules\agents\templates\ooad[39m
+[95m[Nest] 22480  - [39m11/30/2026, 9:56:32 PM [95m  DEBUG[39m [38;5;3m[TemplateService] [39m[95mLoading template from D:\AI_CORP\AI-CORP\apps\api\src\modules\agents\templates\ooad\use-case-template.md[39m
+[95m[Nest] 22480  - [39m11/30/2026, 9:56:32 PM [95m  DEBUG[39m [38;5;3m[TemplateService] [39m[95mLoading template from D:\AI_CORP\AI-CORP\apps\api\src\modules\agents\templates\ooad\use-case-diagram.puml[39m
+[95m[Nest] 22480  - [39m11/30/2026, 9:56:32 PM [95m  DEBUG[39m [38;5;3m[TemplateService] [39m[95mLoading template from D:\AI_CORP\AI-CORP\apps\api\src\modules\agents\templates\ooad\domain-model-template.puml[39m
+[95m[Nest] 22480  - [39m11/30/2026, 9:56:32 PM [95m  DEBUG[39m [38;5;3m[TemplateService] [39m[95mLoading template from D:\AI_CORP\AI-CORP\apps\api\src\modules\agents\templates\ooad\class-diagram.puml[39m
+[95m[Nest] 22480  - [39m11/30/2026, 9:56:32 PM [95m  DEBUG[39m [38;5;3m[TemplateService] [39m[95mLoading template from D:\AI_CORP\AI-CORP\apps\api\src\modules\agents\templates\ooad\architecture-patterns-template.md[39m
+[95m[Nest] 22480  - [39m11/30/2026, 9:56:32 PM [95m  DEBUG[39m [38;5;3m[TemplateService] [39m[95mLoading template from D:\AI_CORP\AI-CORP\apps\api\src\modules\agents\templates\ooad\sequence-diagram.puml[39m
+[95m[Nest] 22480  - [39m11/30/2026, 9:56:32 PM [95m  DEBUG[39m [38;5;3m[TemplateService] [39m[95mLoading template from D:\AI_CORP\AI-CORP\apps\api\src\modules\agents\templates\ooad\skeleton\value-object.ts.hbs[39m
+[95m[Nest] 22480  - [39m11/30/2026, 9:56:32 PM [95m  DEBUG[39m [38;5;3m[TemplateService] [39m[95mLoading template from D:\AI_CORP\AI-CORP\apps\api\src\modules\agents\templates\ooad\skeleton\entity.ts.hbs[39m
+[95m[Nest] 22480  - [39m11/30/2026, 9:56:32 PM [95m  DEBUG[39m [38;5;3m[TemplateService] [39m[95mLoading template from D:\AI_CORP\AI-CORP\apps\api\src\modules\agents\templates\ooad\skeleton\repository.interface.ts.hbs[39m
+[95m[Nest] 22480  - [39m11/30/2026, 9:56:32 PM [95m  DEBUG[39m [38;5;3m[TemplateService] [39m[95mLoading template from D:\AI_CORP\AI-CORP\apps\api\src\modules\agents\templates\ooad\skeleton\service.ts.hbs[39m
+[95m[Nest] 22480  - [39m11/30/2026, 9:56:32 PM [95m  DEBUG[39m [38;5;3m[TemplateService] [39m[95mLoading template from D:\AI_CORP\AI-CORP\apps\api\src\modules\agents\templates\ooad\skeleton\in-memory-repository.ts.hbs[39m
+[95m[Nest] 22480  - [39m11/30/2026, 9:56:32 PM [95m  DEBUG[39m [38;5;3m[TemplateService] [39m[95mLoading template from D:\AI_CORP\AI-CORP\apps\api\src\modules\agents\templates\ooad\skeleton\controller.ts.hbs[39m
+[95m[Nest] 22480  - [39m11/30/2026, 9:56:32 PM [95m  DEBUG[39m [38;5;3m[TemplateService] [39m[95mLoading template from D:\AI_CORP\AI-CORP\apps\api\src\modules\agents\templates\ooad\skeleton\composition-root.ts.hbs[39m
+FAIL tests/unit/agents/ooad-artifacts.spec.ts
+  ● OOADArtifactService › generates a layered skeleton with one service method per use case
+
+    expect(received).toMatch(expected)
+
+    Expected pattern: /\/\/ UC-001: Place Order\n\s+async placeOrder/
+    Received string:  "import { Order } from '../../domain/entities/Order';·
+    import { IOrderRepository } from '../../domain/repositories/IOrderRepository';···
+    /**·
+     * OrderService: application service (application layer).·
+     * One method per use case; orchestrates domain objects through the repository port.·
+     */·
+    export class OrderService {·
+      constructor(private readonly repository: IOrderRepository) {}···
+      async getById(id: string): Promise<Order> {·
+        const order = await this.repository.findById(id);·
+        if (!order) {·
+          throw new Error(`Order ${id} not found`);·
+        }·
+        return order;·
+      }···
+      // UC-001: Place Order·
+      async placeOrder(input: unknown): Promise<unknown> {·
+        // TODO(Dev): implement the main flow of UC-001 (see docs/use-cases.md and docs/sequence-UC-001.puml)·
+        throw new Error('Not implemented: UC-001 Place Order');·
+      }···
+      // UC-002: Cancel Order·
+      async cancelOrder(input: unknown): Promise<unknown> {·
+        // TODO(Dev): implement the main flow of UC-002 (see docs/use-cases.md and docs/sequence-UC-002.puml)·
+        throw new Error('Not implemented: UC-002 Cancel Order');·
+      }···
+      // UC-005: Browse Catalog·
+      async browseCatalog(input: unknown): Promise<unknown> {·
+        // TODO(Dev): implement the main flow of UC-005 (see docs/use-cases.md and docs/sequence-UC-005.puml)·
+        throw new Error('Not implemented: UC-005 Browse Catalog');·
+      }···
+    }·
+    "
+
+    [0m [90m 90 |[39m     expect(content([32m'src/domain/entities/Order.ts'[39m))[33m.[39mtoContain([32m"import { Product } from './Product';"[39m)[33m;[39m
+     [90m 91 |[39m     expect(content([32m'src/domain/entities/Order.ts'[39m))[33m.[39mtoContain([32m'private _items: Product[],'[39m)[33m;[39m
+    [31m[1m>[22m[39m[90m 92 |[39m     expect(content([32m'src/application/services/OrderService.ts'[39m))[33m.[39mtoMatch([35m/\/\/ UC-001: Place Order\n\s+async placeOrder/[39m)[33m;[39m
+     [90m    |[39m                                                                 [31m[1m^[22m[39m
+     [90m 93 |[39m     expect(content([32m'src/application/services/PaymentService.ts'[39m))[33m.[39mtoContain([32m'// UC-004: Pay Invoice'[39m)[33m;[39m
+     [90m 94 |[39m
+     [90m 95 |[39m     [90m// Domain layer must not depend on outer layers[39m[0m
+
+      at Object.<anonymous> (tests/unit/agents/ooad-artifacts.spec.ts:92:65)
+
+[95m[Nest] 22480  - [39m11/30/2026, 9:56:32 PM [95m  DEBUG[39m [38;5;3m[TemplateService] [39m[95mLoading template from D:\AI_CORP\AI-CORP\apps\api\src\modules\agents\templates\ooad\skeleton\ARCHITECTURE.md.hbs[39m
+[95m[Nest] 22480  - [39m11/30/2026, 9:56:32 PM [95m  DEBUG[39m [38;5;3m[TemplateService] [39m[95mLoading template from D:\AI_CORP\AI-CORP\apps\api\src\modules\agents\templates\ooad\skeleton\package.json.hbs[39m
+[95m[Nest] 22480  - [39m11/30/2026, 9:56:32 PM [95m  DEBUG[39m [38;5;3m[TemplateService] [39m[95mLoading template from D:\AI_CORP\AI-CORP\apps\api\src\modules\agents\templates\ooad\skeleton\tsconfig.json.hbs[39m
+[95m[Nest] 22480  - [39m11/30/2026, 9:56:32 PM [95m  DEBUG[39m [38;5;3m[TemplateService] [39m[95mLoading template from D:\AI_CORP\AI-CORP\apps\api\src\modules\agents\templates\ooad\skeleton\jest.config.js.hbs[39m
+[32m[Nest] 22480  - [39m11/30/2026, 9:56:32 PM [32m    LOG[39m [38;5;3m[OOADArtifactService] [39m[32mWrote 1 OOAD file(s) under projects/p1[39m
+PASS tests/unit/workflow/run-control.spec.ts
+PASS tests/unit/sample.spec.ts
+[33m[Nest] 24748  - [39m11/30/2026, 9:56:33 PM [33m   WARN[39m [38;5;3m[WorkflowEngine] [39m[33mBullMQ unavailable, using degraded mode (direct execution): [39m
+PASS src/modules/projects/task-application.service.spec.ts
+[32m[Nest] 28384  - [39m11/30/2026, 9:56:33 PM [32m    LOG[39m [38;5;3m[TaskApplicationService] [39m[32mCreated task 62639b10-0faf-4c46-b90b-619d0d71cb68 for project project-1[39m
+[32m[Nest] 28384  - [39m11/30/2026, 9:56:33 PM [32m    LOG[39m [38;5;3m[TaskApplicationService] [39m[32mUpdated task task-1[39m
+[32m[Nest] 28384  - [39m11/30/2026, 9:56:33 PM [32m    LOG[39m [38;5;3m[TaskApplicationService] [39m[32mUpdated task task-1[39m
+[32m[Nest] 28384  - [39m11/30/2026, 9:56:33 PM [32m    LOG[39m [38;5;3m[TaskApplicationService] [39m[32mUpdated task task-1[39m
+[32m[Nest] 4400  - [39m11/30/2026, 9:56:33 PM [32m    LOG[39m [38;5;3m[QualityGateHandler] [39m[32mExecuting quality gate ooad_gate for project p1[39m
+[32m[Nest] 4400  - [39m11/30/2026, 9:56:33 PM [32m    LOG[39m [38;5;3m[QualityGateHandler] [39m[32mQuality gate ooad_gate for project p1: PASSED (score: 100%)[39m
+[32m[Nest] 4400  - [39m11/30/2026, 9:56:33 PM [32m    LOG[39m [38;5;3m[QualityGateHandler] [39m[32mExecuting quality gate ooad_gate for project p1[39m
+[32m[Nest] 4400  - [39m11/30/2026, 9:56:33 PM [32m    LOG[39m [38;5;3m[QualityGateHandler] [39m[32mQuality gate ooad_gate for project p1: FAILED (score: 75%)[39m
+[32m[Nest] 4400  - [39m11/30/2026, 9:56:33 PM [32m    LOG[39m [38;5;3m[test] [39m[32mQuality gate ooad_gate: failed (50%)[39m
+PASS tests/unit/workflow/ooad-workflow.spec.ts
+PASS tests/unit/enterprise/reporting-domain.spec.ts
+PASS tests/unit/enterprise/security-domain.spec.ts
+PASS tests/unit/agents/role-profile.spec.ts
+PASS tests/unit/domain/agent/AgentState.spec.ts
+PASS src/modules/projects/milestone-application.service.spec.ts
+PASS tests/unit/workflow/approval-and-signup.spec.ts
+[32m[Nest] 24748  - [39m11/30/2026, 9:56:35 PM [32m    LOG[39m [38;5;3m[MilestoneApplicationService] [39m[32mCreated milestone 7e6ffcf8-3b36-4db9-b60a-5b771e880f97 for project project-1[39m
+[32m[Nest] 22480  - [39m11/30/2026, 9:56:35 PM [32m    LOG[39m [38;5;3m[ApprovalService] [39m[32mApproval a1 was rejected. Resuming workflow run run-1.[39m
+[32m[Nest] 24748  - [39m11/30/2026, 9:56:35 PM [32m    LOG[39m [38;5;3m[MilestoneApplicationService] [39m[32mUpdated milestone milestone-1[39m
+[32m[Nest] 22480  - [39m11/30/2026, 9:56:35 PM [32m    LOG[39m [38;5;3m[AppWebSocketGateway] [39m[32mClient c1 subscribed to project p1[39m
+[32m[Nest] 22480  - [39m11/30/2026, 9:56:35 PM [32m    LOG[39m [38;5;3m[AppWebSocketGateway] [39m[32mClient c1 subscribed to project p2[39m
+PASS tests/unit/agents/agent-registry.spec.ts
+PASS tests/unit/workspace/project-workspace.spec.ts
+PASS tests/unit/agents/traceability.spec.ts
+PASS tests/unit/workflow/workflow-events.spec.ts
+[33m[Nest] 26856  - [39m11/30/2026, 9:56:36 PM [33m   WARN[39m [38;5;3m[WorkflowEngine] [39m[33mBullMQ unavailable, using degraded mode (direct execution): [39m
+PASS tests/unit/enterprise/reporting.spec.ts (11.823 s)
+
+=============================== Coverage summary ===============================
+Statements   : 77.21% ( 7233/9367 )
+Branches     : 62.51% ( 2493/3988 )
+Functions    : 73.21% ( 1501/2050 )
+Lines        : 77.31% ( 6358/8224 )
+================================================================================
+
+Summary of all failing tests
+FAIL tests/unit/agents/qc-verification.spec.ts (13.18 s)
+  ● SandboxExecutor.runInWorkspace › runs locally in a copy and leaves the project folder unchanged
+
+    (HTTP code 404) no such container - No such image: node:18-alpine
+
+      at ../../node_modules/.pnpm/docker-modem@5.0.7/node_modules/docker-modem/lib/modem.js:389:17
+      at getCause (../../node_modules/.pnpm/docker-modem@5.0.7/node_modules/docker-modem/lib/modem.js:424:7)
+      at Modem.Object.<anonymous>.Modem.buildPayload (../../node_modules/.pnpm/docker-modem@5.0.7/node_modules/docker-modem/lib/modem.js:385:5)
+      at IncomingMessage.<anonymous> (../../node_modules/.pnpm/docker-modem@5.0.7/node_modules/docker-modem/lib/modem.js:353:16)
+
+FAIL tests/unit/enterprise/access-http.spec.ts (32.981 s)
+  ● Phase 5: access control, audit and integration API over HTTP › Task 20: authentication and permissions › a viewer can read but not create; the denial is audited
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: 200
+    Received: 401
+
+    [0m [90m 150 |[39m     it([32m'a viewer can read but not create; the denial is audited'[39m[33m,[39m [36masync[39m () [33m=>[39m {
+     [90m 151 |[39m       [36mconst[39m bob [33m=[39m tokenFor([32m'bob'[39m)[33m;[39m
+    [31m[1m>[22m[39m[90m 152 |[39m       expect(([36mawait[39m req([32m'GET'[39m[33m,[39m [32m'/projects'[39m[33m,[39m { token[33m:[39m bob }))[33m.[39mstatus)[33m.[39mtoBe([35m200[39m)[33m;[39m
+     [90m     |[39m                                                                      [31m[1m^[22m[39m
+     [90m 153 |[39m       [36mconst[39m res [33m=[39m [36mawait[39m req([32m'POST'[39m[33m,[39m [32m'/projects'[39m[33m,[39m { token[33m:[39m bob[33m,[39m body[33m:[39m { name[33m:[39m [32m'New'[39m[33m,[39m description[33m:[39m [32m'd'[39m[33m,[39m goal[33m:[39m [32m'A goal that is long enough'[39m } })[33m;[39m
+     [90m 154 |[39m       expect(res[33m.[39mstatus)[33m.[39mtoBe([35m403[39m)[33m;[39m
+     [90m 155 |[39m       expect((([36mawait[39m res[33m.[39mjson()) [36mas[39m any)[33m.[39mmessage)[33m.[39mtoBe([32m'Missing permission: project:create'[39m)[33m;[39m[0m
+
+      at Object.<anonymous> (tests/unit/enterprise/access-http.spec.ts:152:70)
+
+  ● Phase 5: access control, audit and integration API over HTTP › Task 20: authentication and permissions › a board member creates a project; the action is audited with the request
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: 201
+    Received: 401
+
+    [0m [90m 163 |[39m     it([32m'a board member creates a project; the action is audited with the request'[39m[33m,[39m [36masync[39m () [33m=>[39m {
+     [90m 164 |[39m       [36mconst[39m res [33m=[39m [36mawait[39m req([32m'POST'[39m[33m,[39m [32m'/projects'[39m[33m,[39m { token[33m:[39m tokenFor([32m'alice'[39m)[33m,[39m body[33m:[39m { name[33m:[39m [32m'New shop'[39m[33m,[39m description[33m:[39m [32m'd'[39m[33m,[39m goal[33m:[39m [32m'A goal that is long enough'[39m } })[33m;[39m
+    [31m[1m>[22m[39m[90m 165 |[39m       expect(res[33m.[39mstatus)[33m.[39mtoBe([35m201[39m)[33m;[39m
+     [90m     |[39m                          [31m[1m^[22m[39m
+     [90m 166 |[39m       [36mconst[39m entry [33m=[39m audit[33m.[39mentries[33m.[39mfind(e [33m=>[39m e[33m.[39maction [33m===[39m [32m'project.create'[39m)[33m![39m[33m;[39m
+     [90m 167 |[39m       expect(entry[33m.[39mactor)[33m.[39mtoMatchObject({ type[33m:[39m [32m'user'[39m[33m,[39m userId[33m:[39m [32m'alice'[39m[33m,[39m label[33m:[39m [32m'alice@x.com'[39m })[33m;[39m
+     [90m 168 |[39m       expect(entry)[33m.[39mtoMatchObject({ resourceId[33m:[39m [32m'p-new'[39m[33m,[39m projectId[33m:[39m [32m'p-new'[39m[33m,[39m success[33m:[39m [36mtrue[39m[33m,[39m ipAddress[33m:[39m expect[33m.[39many([33mString[39m) })[33m;[39m[0m
+
+      at Object.<anonymous> (tests/unit/enterprise/access-http.spec.ts:165:26)
+
+  ● Phase 5: access control, audit and integration API over HTTP › Task 20: authentication and permissions › only the owner (or an admin) changes a project, and the change is audited before/after
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: 403
+    Received: 401
+
+    [0m [90m 171 |[39m
+     [90m 172 |[39m     it([32m'only the owner (or an admin) changes a project, and the change is audited before/after'[39m[33m,[39m [36masync[39m () [33m=>[39m {
+    [31m[1m>[22m[39m[90m 173 |[39m       expect(([36mawait[39m req([32m'PATCH'[39m[33m,[39m [32m'/projects/p-alice'[39m[33m,[39m { token[33m:[39m tokenFor([32m'carol'[39m)[33m,[39m body[33m:[39m { budget[33m:[39m [35m50[39m } }))[33m.[39mstatus)[33m.[39mtoBe([35m403[39m)[33m;[39m
+     [90m     |[39m                                                                                                                    [31m[1m^[22m[39m
+     [90m 174 |[39m       expect(audit[33m.[39mentries[33m.[39msome(e [33m=>[39m e[33m.[39maction [33m===[39m [32m'access.denied'[39m [33m&&[39m e[33m.[39mresourceId [33m===[39m [32m'update Project p-alice'[39m))[33m.[39mtoBe([36mtrue[39m)[33m;[39m
+     [90m 175 |[39m       expect(project[33m.[39mbudget)[33m.[39mtoBe([35m5[39m)[33m;[39m
+     [90m 176 |[39m[0m
+
+      at Object.<anonymous> (tests/unit/enterprise/access-http.spec.ts:173:116)
+
+  ● Phase 5: access control, audit and integration API over HTTP › Task 20: authentication and permissions › /auth/me returns the permissions the web app uses
+
+    expect(received).toMatchObject(expected)
+
+    - Expected  - 6
+    + Received  + 2
+
+      Object {
+    -   "id": "bob",
+    -   "permissions": Array [
+    -     "project:read",
+    -     "report:view",
+    -   ],
+    -   "role": "viewer",
+    +   "message": "Unauthorized",
+    +   "statusCode": 401,
+      }
+
+    [0m [90m 189 |[39m     it([32m'/auth/me returns the permissions the web app uses'[39m[33m,[39m [36masync[39m () [33m=>[39m {
+     [90m 190 |[39m       [36mconst[39m me[33m:[39m any [33m=[39m [36mawait[39m ([36mawait[39m req([32m'GET'[39m[33m,[39m [32m'/auth/me'[39m[33m,[39m { token[33m:[39m tokenFor([32m'bob'[39m) }))[33m.[39mjson()[33m;[39m
+    [31m[1m>[22m[39m[90m 191 |[39m       expect(me)[33m.[39mtoMatchObject({ id[33m:[39m [32m'bob'[39m[33m,[39m role[33m:[39m [32m'viewer'[39m[33m,[39m permissions[33m:[39m [[32m'project:read'[39m[33m,[39m [32m'report:view'[39m] })[33m;[39m
+     [90m     |[39m                  [31m[1m^[22m[39m
+     [90m 192 |[39m     })[33m;[39m
+     [90m 193 |[39m
+     [90m 194 |[39m     it([32m'user management is admin-only and protects the admin from locking themselves out'[39m[33m,[39m [36masync[39m () [33m=>[39m {[0m
+
+      at Object.<anonymous> (tests/unit/enterprise/access-http.spec.ts:191:18)
+
+  ● Phase 5: access control, audit and integration API over HTTP › Task 20: authentication and permissions › user management is admin-only and protects the admin from locking themselves out
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: 403
+    Received: 401
+
+    [0m [90m 193 |[39m
+     [90m 194 |[39m     it([32m'user management is admin-only and protects the admin from locking themselves out'[39m[33m,[39m [36masync[39m () [33m=>[39m {
+    [31m[1m>[22m[39m[90m 195 |[39m       expect(([36mawait[39m req([32m'GET'[39m[33m,[39m [32m'/users'[39m[33m,[39m { token[33m:[39m tokenFor([32m'alice'[39m) }))[33m.[39mstatus)[33m.[39mtoBe([35m403[39m)[33m;[39m
+     [90m     |[39m                                                                                 [31m[1m^[22m[39m
+     [90m 196 |[39m       expect(([36mawait[39m req([32m'GET'[39m[33m,[39m [32m'/users'[39m[33m,[39m { token[33m:[39m tokenFor([32m'admin'[39m) }))[33m.[39mstatus)[33m.[39mtoBe([35m200[39m)[33m;[39m
+     [90m 197 |[39m       expect(([36mawait[39m req([32m'PATCH'[39m[33m,[39m [32m'/users/admin/role'[39m[33m,[39m { token[33m:[39m tokenFor([32m'admin'[39m)[33m,[39m body[33m:[39m { role[33m:[39m [32m'viewer'[39m } }))[33m.[39mstatus)[33m.[39mtoBe([35m409[39m)[33m;[39m
+     [90m 198 |[39m       expect(([36mawait[39m req([32m'PATCH'[39m[33m,[39m [32m'/users/carol/role'[39m[33m,[39m { token[33m:[39m tokenFor([32m'admin'[39m)[33m,[39m body[33m:[39m { role[33m:[39m [32m'superuser'[39m } }))[33m.[39mstatus)[33m.[39mtoBe([35m400[39m)[33m;[39m[0m
+
+      at Object.<anonymous> (tests/unit/enterprise/access-http.spec.ts:195:81)
+
+  ● Phase 5: access control, audit and integration API over HTTP › Task 21: login auditing and the audit API › rate limits logins per IP and e-mail, which shows up as an anomaly
+
+    TypeError: anomalies.find is not a function
+
+    [0m [90m 225 |[39m
+     [90m 226 |[39m       [36mconst[39m anomalies[33m:[39m any [33m=[39m [36mawait[39m ([36mawait[39m req([32m'GET'[39m[33m,[39m [32m'/audit/anomalies'[39m[33m,[39m { token[33m:[39m tokenFor([32m'admin'[39m) }))[33m.[39mjson()[33m;[39m
+    [31m[1m>[22m[39m[90m 227 |[39m       expect(anomalies[33m.[39mfind((a[33m:[39m any) [33m=>[39m a[33m.[39msubject [33m===[39m [32m'account eve@x.com'[39m))[33m.[39mtoMatchObject({ rule[33m:[39m [32m'repeated_failed_login'[39m[33m,[39m count[33m:[39m [35m10[39m[33m,[39m severity[33m:[39m [32m'critical'[39m })[33m;[39m
+     [90m     |[39m                        [31m[1m^[22m[39m
+     [90m 228 |[39m     })[33m;[39m
+     [90m 229 |[39m
+     [90m 230 |[39m     it([32m'filters and exports the audit log to admins only'[39m[33m,[39m [36masync[39m () [33m=>[39m {[0m
+
+      at Object.<anonymous> (tests/unit/enterprise/access-http.spec.ts:227:24)
+
+  ● Phase 5: access control, audit and integration API over HTTP › Task 21: login auditing and the audit API › filters and exports the audit log to admins only
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: 403
+    Received: 401
+
+    [0m [90m 229 |[39m
+     [90m 230 |[39m     it([32m'filters and exports the audit log to admins only'[39m[33m,[39m [36masync[39m () [33m=>[39m {
+    [31m[1m>[22m[39m[90m 231 |[39m       expect(([36mawait[39m req([32m'GET'[39m[33m,[39m [32m'/audit'[39m[33m,[39m { token[33m:[39m tokenFor([32m'alice'[39m) }))[33m.[39mstatus)[33m.[39mtoBe([35m403[39m)[33m;[39m
+     [90m     |[39m                                                                                 [31m[1m^[22m[39m
+     [90m 232 |[39m       [36mconst[39m page[33m:[39m any [33m=[39m [36mawait[39m ([36mawait[39m req([32m'GET'[39m[33m,[39m [32m'/audit?action=project.*&pageSize=10'[39m[33m,[39m { token[33m:[39m tokenFor([32m'admin'[39m) }))[33m.[39mjson()[33m;[39m
+     [90m 233 |[39m       expect(page[33m.[39mitems[33m.[39mlength)[33m.[39mtoBeGreaterThan([35m0[39m)[33m;[39m
+     [90m 234 |[39m       expect(page[33m.[39mitems[33m.[39mevery((e[33m:[39m any) [33m=>[39m e[33m.[39maction[33m.[39mstartsWith([32m'project.'[39m)))[33m.[39mtoBe([36mtrue[39m)[33m;[39m[0m
+
+      at Object.<anonymous> (tests/unit/enterprise/access-http.spec.ts:231:81)
+
+  ● Phase 5: access control, audit and integration API over HTTP › Task 22: API keys › are rate limited per key with X-RateLimit headers and Retry-After
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: 200
+    Received: 401
+
+    [0m [90m 295 |[39m       expect(([36mawait[39m req([32m'GET'[39m[33m,[39m [32m'/v1/projects'[39m[33m,[39m { apiKey[33m:[39m other[33m.[39mtoken }))[33m.[39mstatus)[33m.[39mtoBe([35m200[39m)[33m;[39m
+     [90m 296 |[39m       [90m// users with a JWT are not limited by the API-key default[39m
+    [31m[1m>[22m[39m[90m 297 |[39m       [36mfor[39m ([36mlet[39m i [33m=[39m [35m0[39m[33m;[39m i [33m<[39m [35m6[39m[33m;[39m i[33m++[39m) expect(([36mawait[39m req([32m'GET'[39m[33m,[39m [32m'/v1/projects'[39m[33m,[39m { token[33m:[39m tokenFor([32m'alice'[39m) }))[33m.[39mstatus)[33m.[39mtoBe([35m200[39m)[33m;[39m
+     [90m     |[39m                                                                                                                   [31m[1m^[22m[39m
+     [90m 298 |[39m     })[33m;[39m
+     [90m 299 |[39m   })[33m;[39m
+     [90m 300 |[39m })[33m;[39m[0m
+
+      at Object.<anonymous> (tests/unit/enterprise/access-http.spec.ts:297:115)
+
+FAIL tests/unit/agents/ooad-artifacts.spec.ts
+  ● OOADArtifactService › generates a layered skeleton with one service method per use case
+
+    expect(received).toMatch(expected)
+
+    Expected pattern: /\/\/ UC-001: Place Order\n\s+async placeOrder/
+    Received string:  "import { Order } from '../../domain/entities/Order';·
+    import { IOrderRepository } from '../../domain/repositories/IOrderRepository';···
+    /**·
+     * OrderService: application service (application layer).·
+     * One method per use case; orchestrates domain objects through the repository port.·
+     */·
+    export class OrderService {·
+      constructor(private readonly repository: IOrderRepository) {}···
+      async getById(id: string): Promise<Order> {·
+        const order = await this.repository.findById(id);·
+        if (!order) {·
+          throw new Error(`Order ${id} not found`);·
+        }·
+        return order;·
+      }···
+      // UC-001: Place Order·
+      async placeOrder(input: unknown): Promise<unknown> {·
+        // TODO(Dev): implement the main flow of UC-001 (see docs/use-cases.md and docs/sequence-UC-001.puml)·
+        throw new Error('Not implemented: UC-001 Place Order');·
+      }···
+      // UC-002: Cancel Order·
+      async cancelOrder(input: unknown): Promise<unknown> {·
+        // TODO(Dev): implement the main flow of UC-002 (see docs/use-cases.md and docs/sequence-UC-002.puml)·
+        throw new Error('Not implemented: UC-002 Cancel Order');·
+      }···
+      // UC-005: Browse Catalog·
+      async browseCatalog(input: unknown): Promise<unknown> {·
+        // TODO(Dev): implement the main flow of UC-005 (see docs/use-cases.md and docs/sequence-UC-005.puml)·
+        throw new Error('Not implemented: UC-005 Browse Catalog');·
+      }···
+    }·
+    "
+
+    [0m [90m 90 |[39m     expect(content([32m'src/domain/entities/Order.ts'[39m))[33m.[39mtoContain([32m"import { Product } from './Product';"[39m)[33m;[39m
+     [90m 91 |[39m     expect(content([32m'src/domain/entities/Order.ts'[39m))[33m.[39mtoContain([32m'private _items: Product[],'[39m)[33m;[39m
+    [31m[1m>[22m[39m[90m 92 |[39m     expect(content([32m'src/application/services/OrderService.ts'[39m))[33m.[39mtoMatch([35m/\/\/ UC-001: Place Order\n\s+async placeOrder/[39m)[33m;[39m
+     [90m    |[39m                                                                 [31m[1m^[22m[39m
+     [90m 93 |[39m     expect(content([32m'src/application/services/PaymentService.ts'[39m))[33m.[39mtoContain([32m'// UC-004: Pay Invoice'[39m)[33m;[39m
+     [90m 94 |[39m
+     [90m 95 |[39m     [90m// Domain layer must not depend on outer layers[39m[0m
+
+      at Object.<anonymous> (tests/unit/agents/ooad-artifacts.spec.ts:92:65)
+
+
+Test Suites: 3 failed, 47 passed, 50 total
+Tests:       10 failed, 15 skipped, 697 passed, 722 total
+Snapshots:   1 passed, 1 total
+Time:        62.566 s
+Ran all test suites.
+exit 1

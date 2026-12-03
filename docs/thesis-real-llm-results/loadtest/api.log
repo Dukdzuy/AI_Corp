@@ -1,0 +1,213 @@
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[NestFactory] [39m[32mStarting Nest application...[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[TemplateService] [39m[32mUsing default template path: D:\AI_CORP\AI-CORP\apps\api\dist\modules\agents\templates\ooad[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAppModule dependencies initialized[39m[38;5;3m +8ms[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mPrismaModule dependencies initialized[39m[38;5;3m +9ms[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mWebSocketModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mToolsModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mWorkspaceModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mPassportModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mConfigHostModule dependencies initialized[39m[38;5;3m +4ms[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mInfrastructureModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mHealthModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mCostModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mUsersModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mConfigModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mConfigModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mOoadMetricsModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mCodeQualityModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mProjectArtifactsModule dependencies initialized[39m[38;5;3m +0ms[39m
+[33m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [33m   WARN[39m [38;5;3m[EmbeddingService] [39m[33mOPENAI_API_KEY not set or is placeholder. EmbeddingService disabled - memory search uses keyword/recency ranking.[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAnalyticsModule dependencies initialized[39m[38;5;3m +2ms[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAccessModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mJwtModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMemoryModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mReportingModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAuditModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mEventsModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mEstimationModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mLLMModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAuthModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAgentsModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mOrchestratorModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mLearningModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[WorkflowEngine] [39m[32mRegistered workflow definition: default-project-workflow@2.0.0[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[WorkflowEngine] [39m[32mRegistered workflow definition: pair-project-workflow@2.1.0[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[WorkflowDefinitionService] [39m[32mRegistered workflow definitions; new projects use default-project-workflow[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mWorkflowModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mApprovalsModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mIntegrationsModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mProjectsModule dependencies initialized[39m[38;5;3m +0ms[39m
+[33m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [33m   WARN[39m [38;5;3m[SandboxExecutor] [39m[33mDocker daemon not available - using local fallback for tool execution[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[WorkflowEngine] [39m[32mWorkflowEngine initialized with BullMQ[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[WorkflowEngine] [39m[32mRecovering 0 running workflows[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[AppWebSocketGateway] [39m[32mWebSocket Gateway Initialized[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[WebSocketsController] [39m[32mAppWebSocketGateway subscribed to the "subscribe_project" message[39m[38;5;3m +1ms[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[WebSocketsController] [39m[32mAppWebSocketGateway subscribed to the "unsubscribe_project" message[39m[38;5;3m +0ms[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[WebSocketsController] [39m[32mAppWebSocketGateway subscribed to the "human:approval_response" message[39m[38;5;3m +0ms[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mModelsController {/api/models}:[39m[38;5;3m +3ms[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/models, GET} route[39m[38;5;3m +2ms[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/models/available, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/models/:role, PATCH} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mLlmProvidersController {/api/llm-providers}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/llm-providers, GET} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/llm-providers/kinds, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/llm-providers, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/llm-providers/:id, PATCH} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/llm-providers/:id, DELETE} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/llm-providers/:id/test, POST} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/llm-providers/:id/remote-models, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/llm-providers/:id/models, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/llm-providers/:id/models/:modelId, PATCH} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/llm-providers/:id/models/:modelId, DELETE} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mProjectsController {/api/projects}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/projects, GET} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/projects, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/projects/:id, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/projects/:id, PATCH} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/projects/:id/workflow/start, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/projects/:id, DELETE} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mTasksController {/api}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/tasks, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/projects/:projectId/tasks, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/tasks/:id, PATCH} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mMilestonesController {/api}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/projects/:projectId/milestones, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/projects/:projectId/milestones, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/milestones/:id, PATCH} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mWorkflowsController {/api/workflows}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/workflows/templates, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/workflows/templates/:templateId/preview, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/workflows/definitions, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/workflows/definitions/:definitionId, GET} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/workflows/runs/:runId, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/workflows/runs/:runId/snapshots, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/workflows/runs/:runId/rollback, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/workflows/runs/:runId/pause, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/workflows/runs/:runId/resume, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mCodeQualityController {/api/projects/:id/code-quality}:[39m[38;5;3m +1ms[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/projects/:id/code-quality, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mEstimationController {/api}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/projects/:id/estimate, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/analytics/estimation, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mApprovalsController {/api/approvals}:[39m[38;5;3m +1ms[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/approvals, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/approvals/:id/approve, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/approvals/:id/reject, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mAuthController {/api/auth}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/auth/register, POST} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/auth/login, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/auth/me, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mHealthController {/api/health}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/health, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/health/live, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mCostController {/api/cost}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/cost/summary, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mOoadMetricsController {/api/ooad-metrics}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/ooad-metrics/dashboard, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/ooad-metrics/project/:id, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/ooad-metrics/leaderboard, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mProjectArtifactsController {/api/projects}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/projects/:id/files, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/projects/:id/files/*, GET} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/projects/:id/archive, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/projects/:id/quality-gates, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mLearningController {/api/agents}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/agents/:role/learning, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mAuditController {/api/audit}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/audit, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/audit/export, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/audit/anomalies, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mUsersController {/api/users}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/users, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/users/roles, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/users/:id/role, PATCH} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/users/:id/active, PATCH} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mReportsController {/api}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/reports/projects/:id/cost, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/reports/performance, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/reports/weekly/run, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/projects/:id/export, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mIntegrationsController {/api/integrations}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/integrations/events, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/integrations/api-keys, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/integrations/api-keys, POST} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/integrations/api-keys/:id, DELETE} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/integrations/webhooks, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/integrations/webhooks, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/integrations/webhooks/:id, DELETE} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/integrations/webhooks/:id/test, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/integrations/webhooks/:id/deliveries, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mIntegrationV1Controller {/api/v1}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/projects, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/projects, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/projects/:id/status, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/projects/:id/reports/cost, GET} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/projects/:id/export, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/webhooks, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/webhooks, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/webhooks/:id, DELETE} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mAnalyticsController {/api/analytics}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/analytics/agents, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[PrismaService] [39m[32mDatabase connected[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[NineRouterHealthService] [39m[32mInitializing NineRouterHealthService[39m
+[95m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [95m  DEBUG[39m [38;5;3m[NineRouterProvider] [39m[95mInitializing NineRouterProvider with baseURL: http://127.0.0.1:20128/v1[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[ConfiguredProviderRegistry] [39m[32mLoaded 1 configured LLM provider(s)[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mSubscribed handler to event type: workflow.started[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[WorkflowEngine] [39m[32mRegistered workflow definition: default-project-workflow@2.0.0[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[WorkflowEngine] [39m[32mRegistered workflow definition: pair-project-workflow@2.1.0[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[WorkflowEngine] [39m[32mRegistered workflow definition: ooad-analysis-design@1.0.0+8015ac27[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[WorkflowEngine] [39m[32mRegistered workflow definition: ooad-build-verify@1.0.0+5d9c7296[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[WorkflowEngine] [39m[32mRegistered workflow definition: ooad-software-project@1.0.0+91e42196[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[WorkflowEngine] [39m[32mRegistered workflow definition: ooad-design-only@1.0.0+d0085b07[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[WorkflowEngine] [39m[32mRegistered workflow definition: ooad-software-project@1.0.0+0c1681ca[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mSubscribed handler to event type: project.budget.exceeded[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mSubscribed handler to event type: agent.task.completed[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mSubscribed handler to event type: workflow.paused[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mSubscribed handler to event type: project.created[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mSubscribed handler to event type: project.created[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mSubscribed handler to event type: task.assigned[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mSubscribed handler to event type: task.assigned[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mSubscribed handler to event type: task.completed[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mSubscribed handler to event type: task.completed[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mSubscribed handler to event type: workflow.started[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mSubscribed handler to event type: workflow.started[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mSubscribed handler to event type: workflow.completed[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mSubscribed handler to event type: workflow.completed[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mSubscribed handler to event type: approval.requested[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mSubscribed handler to event type: approval.requested[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mSubscribed handler to event type: project.budget.exceeded[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mSubscribed handler to event type: project.budget.exceeded[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mSubscribed handler to event type: agent.task.completed[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mSubscribed handler to event type: agent.task.completed[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mSubscribed handler to event type: workflow.paused[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mSubscribed handler to event type: workflow.paused[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mSubscribed handler to event type: workflow.started[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mSubscribed handler to event type: workflow.completed[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mSubscribed handler to event type: workflow.failed[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mSubscribed handler to event type: workflow.paused[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mSubscribed handler to event type: approval.requested[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mSubscribed handler to event type: project.budget.exceeded[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mSubscribed handler to event type: quality.gate.evaluated[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mSubscribed handler to event type: task.completed[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mSubscribed handler to event type: agent.error[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mSubscribed handler to event type: task.status.changed[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mSubscribed handler to event type: agent.anomaly[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mSubscribed handler to event type: report.generated[39m
+EventsModule initialized: DomainEvents facade wired, handlers subscribed
+Total event types registered: 9
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mSubscribed handler to event type: agent.task.completed[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mSubscribed handler to event type: quality.gate.evaluated[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mSubscribed handler to event type: project.created[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mSubscribed handler to event type: workflow.started[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mSubscribed handler to event type: workflow.completed[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mSubscribed handler to event type: workflow.failed[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mSubscribed handler to event type: approval.requested[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mSubscribed handler to event type: quality.gate.evaluated[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mSubscribed handler to event type: project.budget.exceeded[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mSubscribed handler to event type: report.generated[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mSubscribed handler to event type: agent.anomaly[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mSubscribed handler to event type: workflow.completed[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mSubscribed handler to event type: workflow.failed[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[EnvValidator] [39m[32mEnvironment validated: 7 variables loaded[39m
+[32m[Nest] 11772  - [39m11/30/2026, 9:54:36 PM [32m    LOG[39m [38;5;3m[NestApplication] [39m[32mNest application successfully started[39m[38;5;3m +2ms[39m
+API Server running on port 3000

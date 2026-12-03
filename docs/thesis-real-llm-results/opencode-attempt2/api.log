@@ -1,0 +1,890 @@
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:15 PM [32m    LOG[39m [38;5;3m[NestFactory] [39m[32mStarting Nest application...[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:15 PM [32m    LOG[39m [38;5;3m[TemplateService] [39m[32mUsing default template path: D:\AI_CORP\AI-CORP\apps\api\dist\modules\agents\templates\ooad[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:15 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAppModule dependencies initialized[39m[38;5;3m +41ms[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:15 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mPrismaModule dependencies initialized[39m[38;5;3m +8ms[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:15 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mWebSocketModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:15 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mToolsModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:15 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mWorkspaceModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:15 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mPassportModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:15 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mConfigHostModule dependencies initialized[39m[38;5;3m +8ms[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:15 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mInfrastructureModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:15 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mHealthModule dependencies initialized[39m[38;5;3m +2ms[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:15 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mCostModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:15 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mUsersModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:15 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mConfigModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:15 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mConfigModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:15 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mOoadMetricsModule dependencies initialized[39m[38;5;3m +2ms[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:15 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mCodeQualityModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:15 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mProjectArtifactsModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:15 PM [32m    LOG[39m [38;5;3m[EmbeddingService] [39m[32mEmbeddingService initialized with OpenAI provider (model: text-embedding-3-small)[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:15 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAnalyticsModule dependencies initialized[39m[38;5;3m +4ms[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:15 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAccessModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:15 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mJwtModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:15 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMemoryModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:15 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mReportingModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:15 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAuditModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:15 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mEventsModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:15 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mEstimationModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:15 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mLLMModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:15 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAuthModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:15 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAgentsModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:15 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mOrchestratorModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:15 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mLearningModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:15 PM [32m    LOG[39m [38;5;3m[WorkflowEngine] [39m[32mRegistered workflow definition: default-project-workflow@2.0.0[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:15 PM [32m    LOG[39m [38;5;3m[WorkflowEngine] [39m[32mRegistered workflow definition: pair-project-workflow@2.1.0[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:15 PM [32m    LOG[39m [38;5;3m[WorkflowDefinitionService] [39m[32mRegistered workflow definitions; new projects use default-project-workflow[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:15 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mWorkflowModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:15 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mApprovalsModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:15 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mIntegrationsModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:15 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mProjectsModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:15 PM [32m    LOG[39m [38;5;3m[WorkflowEngine] [39m[32mWorkflowEngine initialized with BullMQ[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:15 PM [32m    LOG[39m [38;5;3m[SandboxExecutor] [39m[32mDocker daemon available for sandbox execution[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:15 PM [32m    LOG[39m [38;5;3m[WorkflowEngine] [39m[32mRecovering 0 running workflows[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:15 PM [32m    LOG[39m [38;5;3m[AppWebSocketGateway] [39m[32mWebSocket Gateway Initialized[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:15 PM [32m    LOG[39m [38;5;3m[WebSocketsController] [39m[32mAppWebSocketGateway subscribed to the "subscribe_project" message[39m[38;5;3m +2ms[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:15 PM [32m    LOG[39m [38;5;3m[WebSocketsController] [39m[32mAppWebSocketGateway subscribed to the "unsubscribe_project" message[39m[38;5;3m +0ms[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:15 PM [32m    LOG[39m [38;5;3m[WebSocketsController] [39m[32mAppWebSocketGateway subscribed to the "human:approval_response" message[39m[38;5;3m +0ms[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:15 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mModelsController {/api/models}:[39m[38;5;3m +4ms[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:15 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/models, GET} route[39m[38;5;3m +3ms[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:15 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/models/available, GET} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:15 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/models/:role, PATCH} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:15 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mLlmProvidersController {/api/llm-providers}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:15 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/llm-providers, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:15 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/llm-providers/kinds, GET} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:15 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/llm-providers, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:15 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/llm-providers/:id, PATCH} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:15 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/llm-providers/:id, DELETE} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:15 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/llm-providers/:id/test, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:15 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/llm-providers/:id/remote-models, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:15 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/llm-providers/:id/models, POST} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:15 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/llm-providers/:id/models/:modelId, PATCH} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:15 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/llm-providers/:id/models/:modelId, DELETE} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:15 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mProjectsController {/api/projects}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:15 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/projects, GET} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:15 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/projects, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:15 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/projects/:id, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:15 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/projects/:id, PATCH} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:15 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/projects/:id/workflow/start, POST} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:15 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/projects/:id, DELETE} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:15 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mTasksController {/api}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:15 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/tasks, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:15 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/projects/:projectId/tasks, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:15 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/tasks/:id, PATCH} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:15 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mMilestonesController {/api}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:15 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/projects/:projectId/milestones, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:15 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/projects/:projectId/milestones, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:15 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/milestones/:id, PATCH} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:15 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mWorkflowsController {/api/workflows}:[39m[38;5;3m +1ms[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:15 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/workflows/templates, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:15 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/workflows/templates/:templateId/preview, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:15 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/workflows/definitions, GET} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:15 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/workflows/definitions/:definitionId, GET} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:15 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/workflows/runs/:runId, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:15 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/workflows/runs/:runId/snapshots, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:15 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/workflows/runs/:runId/rollback, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:15 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/workflows/runs/:runId/pause, POST} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:15 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/workflows/runs/:runId/resume, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:15 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mCodeQualityController {/api/projects/:id/code-quality}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:15 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/projects/:id/code-quality, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:15 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mEstimationController {/api}:[39m[38;5;3m +1ms[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:15 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/projects/:id/estimate, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:15 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/analytics/estimation, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:15 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mApprovalsController {/api/approvals}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:15 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/approvals, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:15 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/approvals/:id/approve, POST} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:15 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/approvals/:id/reject, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:15 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mAuthController {/api/auth}:[39m[38;5;3m +2ms[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:15 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/auth/register, POST} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:15 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/auth/login, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:15 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/auth/me, GET} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:15 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mHealthController {/api/health}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:15 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/health, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:15 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/health/live, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:15 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mCostController {/api/cost}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:15 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/cost/summary, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:15 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mOoadMetricsController {/api/ooad-metrics}:[39m[38;5;3m +1ms[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:15 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/ooad-metrics/dashboard, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:15 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/ooad-metrics/project/:id, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:15 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/ooad-metrics/leaderboard, GET} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:15 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mProjectArtifactsController {/api/projects}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:15 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/projects/:id/files, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:15 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/projects/:id/files/*, GET} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:15 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/projects/:id/archive, GET} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:15 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/projects/:id/quality-gates, GET} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:15 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mLearningController {/api/agents}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:15 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/agents/:role/learning, GET} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:15 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mAuditController {/api/audit}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:15 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/audit, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:15 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/audit/export, GET} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:15 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/audit/anomalies, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:15 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mUsersController {/api/users}:[39m[38;5;3m +1ms[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:15 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/users, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:15 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/users/roles, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:15 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/users/:id/role, PATCH} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:15 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/users/:id/active, PATCH} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:15 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mReportsController {/api}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:15 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/reports/projects/:id/cost, GET} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:15 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/reports/performance, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:15 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/reports/weekly/run, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:15 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/projects/:id/export, GET} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:15 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mIntegrationsController {/api/integrations}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:15 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/integrations/events, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:15 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/integrations/api-keys, GET} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:15 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/integrations/api-keys, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:15 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/integrations/api-keys/:id, DELETE} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:15 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/integrations/webhooks, GET} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:15 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/integrations/webhooks, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:15 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/integrations/webhooks/:id, DELETE} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:15 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/integrations/webhooks/:id/test, POST} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:15 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/integrations/webhooks/:id/deliveries, GET} route[39m[38;5;3m +2ms[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:15 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mIntegrationV1Controller {/api/v1}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:15 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/projects, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:15 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/projects, POST} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:15 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/projects/:id/status, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:15 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/projects/:id/reports/cost, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:15 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/projects/:id/export, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:15 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/webhooks, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:15 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/webhooks, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:15 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/webhooks/:id, DELETE} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:15 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mAnalyticsController {/api/analytics}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:15 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/analytics/agents, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:15 PM [32m    LOG[39m [38;5;3m[PrismaService] [39m[32mDatabase connected[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:15 PM [32m    LOG[39m [38;5;3m[NineRouterHealthService] [39m[32mInitializing NineRouterHealthService[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:16 PM [32m    LOG[39m [38;5;3m[ConfiguredProviderRegistry] [39m[32mImported 9Router (http://127.0.0.1:20129/v1) as a configured provider; 8 agent(s) linked[39m
+[95m[Nest] 14680  - [39m11/30/2026, 5:09:16 PM [95m  DEBUG[39m [38;5;3m[NineRouterProvider] [39m[95mInitializing NineRouterProvider with baseURL: http://127.0.0.1:20129/v1[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:16 PM [32m    LOG[39m [38;5;3m[ConfiguredProviderRegistry] [39m[32mLoaded 1 configured LLM provider(s)[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:16 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mSubscribed handler to event type: workflow.started[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:16 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mSubscribed handler to event type: project.budget.exceeded[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:16 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mSubscribed handler to event type: agent.task.completed[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:16 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mSubscribed handler to event type: workflow.paused[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:16 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mSubscribed handler to event type: project.created[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:16 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mSubscribed handler to event type: project.created[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:16 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mSubscribed handler to event type: task.assigned[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:16 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mSubscribed handler to event type: task.assigned[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:16 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mSubscribed handler to event type: task.completed[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:16 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mSubscribed handler to event type: task.completed[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:16 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mSubscribed handler to event type: workflow.started[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:16 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mSubscribed handler to event type: workflow.started[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:16 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mSubscribed handler to event type: workflow.completed[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:16 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mSubscribed handler to event type: workflow.completed[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:16 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mSubscribed handler to event type: approval.requested[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:16 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mSubscribed handler to event type: approval.requested[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:16 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mSubscribed handler to event type: project.budget.exceeded[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:16 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mSubscribed handler to event type: project.budget.exceeded[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:16 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mSubscribed handler to event type: agent.task.completed[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:16 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mSubscribed handler to event type: agent.task.completed[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:16 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mSubscribed handler to event type: workflow.paused[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:16 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mSubscribed handler to event type: workflow.paused[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:16 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mSubscribed handler to event type: workflow.started[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:16 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mSubscribed handler to event type: workflow.completed[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:16 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mSubscribed handler to event type: workflow.failed[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:16 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mSubscribed handler to event type: workflow.paused[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:16 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mSubscribed handler to event type: approval.requested[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:16 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mSubscribed handler to event type: project.budget.exceeded[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:16 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mSubscribed handler to event type: quality.gate.evaluated[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:16 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mSubscribed handler to event type: task.completed[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:16 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mSubscribed handler to event type: agent.error[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:16 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mSubscribed handler to event type: task.status.changed[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:16 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mSubscribed handler to event type: agent.anomaly[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:16 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mSubscribed handler to event type: report.generated[39m
+EventsModule initialized: DomainEvents facade wired, handlers subscribed
+Total event types registered: 9
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:16 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mSubscribed handler to event type: agent.task.completed[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:16 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mSubscribed handler to event type: quality.gate.evaluated[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:16 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mSubscribed handler to event type: project.created[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:16 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mSubscribed handler to event type: workflow.started[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:16 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mSubscribed handler to event type: workflow.completed[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:16 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mSubscribed handler to event type: workflow.failed[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:16 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mSubscribed handler to event type: approval.requested[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:16 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mSubscribed handler to event type: quality.gate.evaluated[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:16 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mSubscribed handler to event type: project.budget.exceeded[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:16 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mSubscribed handler to event type: report.generated[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:16 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mSubscribed handler to event type: agent.anomaly[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:16 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mSubscribed handler to event type: workflow.completed[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:16 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mSubscribed handler to event type: workflow.failed[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:16 PM [32m    LOG[39m [38;5;3m[EnvValidator] [39m[32mEnvironment validated: 6 variables loaded[39m
+[33m[Nest] 14680  - [39m11/30/2026, 5:09:16 PM [33m   WARN[39m [38;5;3m[EnvValidator] [39m[33mPLACEHOLDER SECRETS DETECTED: ANTHROPIC_API_KEY - change before production![39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:16 PM [32m    LOG[39m [38;5;3m[NestApplication] [39m[32mNest application successfully started[39m[38;5;3m +2ms[39m
+API Server running on port 3000
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:46 PM [32m    LOG[39m [38;5;3m[PrismaProjectRepository] [39m[32mCreated project d8fafc6f-fea2-4b11-b084-54037cece5b0[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:46 PM [32m    LOG[39m [38;5;3m[ProjectApplicationService] [39m[32mCreated project d8fafc6f-fea2-4b11-b084-54037cece5b0[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:46 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mPublishing event: project.created (eventId: 95743bfb-cc29-4c8c-8f65-42de3dbfdfdd)[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:46 PM [32m    LOG[39m [38;5;3m[NotificationHandler] [39m[32m📊 [NOTIFICATION] Project Created: "Shop 1" (ID: d8fafc6f-fea2-4b11-b084-54037cece5b0) by user a6616782-f362-4481-a86d-94deeef7d82b[39m
+[95m[Nest] 14680  - [39m11/30/2026, 5:09:46 PM [95m  DEBUG[39m [38;5;3m[MetricsHandler] [39m[95m📈 [METRICS] Projects Created: 1[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:46 PM [32m    LOG[39m [38;5;3m[WorkflowEngine] [39m[32mRegistered workflow definition: ooad-analysis-design@1.0.0+8015ac27[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:46 PM [32m    LOG[39m [38;5;3m[WorkflowEngine] [39m[32mRegistered workflow definition: ooad-build-verify@1.0.0+5d9c7296[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:46 PM [32m    LOG[39m [38;5;3m[WorkflowEngine] [39m[32mRegistered workflow definition: ooad-software-project@1.0.0+91e42196[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:46 PM [32m    LOG[39m [38;5;3m[WorkflowEngine] [39m[32mStarted workflow run 9352e8d6-98a0-4fb8-a1d2-a17541b4ee1e for project d8fafc6f-fea2-4b11-b084-54037cece5b0[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:46 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mPublishing event: workflow.started (eventId: 021854c4-c484-4488-ae4f-8670b0e12d51)[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:46 PM [32m    LOG[39m [38;5;3m[NotificationHandler] [39m[32m🚀 [NOTIFICATION] Workflow Started: ooad-software-project (Run ID: 9352e8d6-98a0-4fb8-a1d2-a17541b4ee1e, Project: d8fafc6f-fea2-4b11-b084-54037cece5b0)[39m
+[95m[Nest] 14680  - [39m11/30/2026, 5:09:46 PM [95m  DEBUG[39m [38;5;3m[MetricsHandler] [39m[95m📈 [METRICS] Workflows Started: 1[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:46 PM [32m    LOG[39m [38;5;3m[ProjectApplicationService] [39m[32mStarted workflow ooad-software-project@1.0.0+91e42196 for project d8fafc6f-fea2-4b11-b084-54037cece5b0[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:46 PM [32m    LOG[39m [38;5;3m[WorkflowEngine] [39m[32mProcessing workflow node: run=9352e8d6-98a0-4fb8-a1d2-a17541b4ee1e, node=start[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:46 PM [32m    LOG[39m [38;5;3m[WorkflowEngine] [39m[32mExecuting node start of type agent_task[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:46 PM [32m    LOG[39m [38;5;3m[AgentOrchestratorService] [39m[32mInvoking agent [CEO] for project d8fafc6f-fea2-4b11-b084-54037cece5b0[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:46 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mPublishing event: task.assigned (eventId: cd903cfc-86a4-4817-8452-77a399897d39)[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:46 PM [32m    LOG[39m [38;5;3m[NotificationHandler] [39m[32m📝 [NOTIFICATION] Task Assigned: "Analyze the project goal and create a high-level milestone plan. Define 2-4 major milestones with clear deliverables." to agent CEO (Project: d8fafc6f-fea2-4b11-b084-54037cece5b0)[39m
+[95m[Nest] 14680  - [39m11/30/2026, 5:09:46 PM [95m  DEBUG[39m [38;5;3m[MetricsHandler] [39m[95m📈 [METRICS] Tasks Assigned: 1 (Agent: CEO)[39m
+[95m[Nest] 14680  - [39m11/30/2026, 5:09:46 PM [95m  DEBUG[39m [38;5;3m[CeoAgent] [39m[95mAgent CEO state: IDLE → THINKING (Starting thought process)[39m
+[31m[Nest] 14680  - [39m11/30/2026, 5:09:47 PM [31m  ERROR[39m [38;5;3m[EmbeddingService] [39m[31mFailed to generate embedding: 401 Incorrect API key provided: your_ope*******_key. You can find your API key at https://platform.openai.com/account/api-keys.[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:47 PM [32m    LOG[39m [38;5;3m[MemoryService] [39m[32m{"event":"memory_search","agentRole":"CEO","namespace":"strategy","query":"Build an online shop where customers order, cancel","resultCount":0,"threshold":0.7}[39m
+[95m[Nest] 14680  - [39m11/30/2026, 5:09:47 PM [95m  DEBUG[39m [38;5;3m[CeoAgent] [39m[95mAgent CEO state: THINKING → ACTING (Executing action based on thought)[39m
+[95m[Nest] 14680  - [39m11/30/2026, 5:09:47 PM [95m  DEBUG[39m [38;5;3m[NineRouterProvider] [39m[95mSending chat request to 9Router: model=oc/nemotron-3.5-lightning-free, messageCount=2[39m
+[95m[Nest] 14680  - [39m11/30/2026, 5:09:49 PM [95m  DEBUG[39m [38;5;3m[NineRouterProvider] [39m[95mReceived response from 9Router: actual_model=nemotron-3.5-lightning-free, usage={"prompt_tokens":1209,"completion_tokens":234,"total_tokens":1443,"prompt_tokens_details":{"cached_tokens":0},"completion_tokens_details":{"reasoning_tokens":60},"cost":0,"opencode":{"billing_source":"free","list_cost":0,"tokens":{"input":1209,"output":234,"reasoning":60,"cache_read":0,"cache_write_5m":0,"cache_write_1h":0}}}[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:49 PM [32m    LOG[39m [38;5;3m[NineRouterProvider] [39m[32mChat completed: model=nemotron-3.5-lightning-free, provider=9Router, tokens=1443, rtkSaved=undefined[39m
+[95m[Nest] 14680  - [39m11/30/2026, 5:09:49 PM [95m  DEBUG[39m [38;5;3m[ApiUsageService] [39m[95mLogged API usage for CEO: 1443 tokens, Cost: $0.000000[39m
+[31m[Nest] 14680  - [39m11/30/2026, 5:09:49 PM [31m  ERROR[39m [38;5;3m[EmbeddingService] [39m[31mFailed to generate embedding: 401 Incorrect API key provided: your_ope*******_key. You can find your API key at https://platform.openai.com/account/api-keys.[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:49 PM [32m    LOG[39m [38;5;3m[MemoryService] [39m[32m{"event":"memory_save","agentRole":"CEO","namespace":"strategy","importance":8,"contentLength":87,"embeddingTimeMs":183,"memoryId":"0fdcbcd3-c0eb-4c62-9ccc-fe87c5c4a78a"}[39m
+[95m[Nest] 14680  - [39m11/30/2026, 5:09:49 PM [95m  DEBUG[39m [38;5;3m[CeoAgent] [39m[95mAgent CEO state: ACTING → COMPLETED (Task completed successfully)[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:49 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mPublishing event: task.completed (eventId: b8189a4b-b9a9-4670-b53d-457ceb1258f6)[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:49 PM [32m    LOG[39m [38;5;3m[NotificationHandler] [39m[32m✅ [NOTIFICATION] Task Completed: "Analyze the project goal and create a high-level milestone plan. Define 2-4 major milestones with clear deliverables." by CEO (Project: d8fafc6f-fea2-4b11-b084-54037cece5b0) in 3002ms[39m
+[95m[Nest] 14680  - [39m11/30/2026, 5:09:49 PM [95m  DEBUG[39m [38;5;3m[MetricsHandler] [39m[95m📈 [METRICS] Tasks Completed: 1 | Avg Execution: 3002ms[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:49 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mPublishing event: agent.task.completed (eventId: 3aaf120c-5055-4225-aabb-69f0a31024de)[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:49 PM [32m    LOG[39m [38;5;3m[AgentCompletedTaskHandler] [39m[32mAgent CEO completed task start for project d8fafc6f-fea2-4b11-b084-54037cece5b0[39m
+[95m[Nest] 14680  - [39m11/30/2026, 5:09:49 PM [95m  DEBUG[39m [38;5;3m[NotificationHandler] [39m[95mNo notification logic for event type: agent.task.completed[39m
+[95m[Nest] 14680  - [39m11/30/2026, 5:09:49 PM [95m  DEBUG[39m [38;5;3m[MetricsHandler] [39m[95mNo metrics tracking for event type: agent.task.completed[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:49 PM [32m    LOG[39m [38;5;3m[AgentCompletedTaskHandler] [39m[32mAgent task completion event sent to project d8fafc6f-fea2-4b11-b084-54037cece5b0[39m
+[95m[Nest] 14680  - [39m11/30/2026, 5:09:49 PM [95m  DEBUG[39m [38;5;3m[CeoAgent] [39m[95mAgent CEO state: COMPLETED → IDLE (Agent ready for next task)[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:50 PM [32m    LOG[39m [38;5;3m[WorkflowEngine] [39m[32mCreated milestones from CEO output for project d8fafc6f-fea2-4b11-b084-54037cece5b0[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:50 PM [32m    LOG[39m [38;5;3m[WorkflowEngine] [39m[32m{"event":"workflow_step","workflowRunId":"9352e8d6-98a0-4fb8-a1d2-a17541b4ee1e","projectId":"d8fafc6f-fea2-4b11-b084-54037cece5b0","nodeId":"start","nodeType":"agent_task","agentRole":"CEO","status":"completed","durationMs":3044}[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:50 PM [32m    LOG[39m [38;5;3m[WorkflowEngine] [39m[32mTransitioned run 9352e8d6-98a0-4fb8-a1d2-a17541b4ee1e to node analysis_design[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:50 PM [32m    LOG[39m [38;5;3m[WorkflowEngine] [39m[32mProcessing workflow node: run=9352e8d6-98a0-4fb8-a1d2-a17541b4ee1e, node=analysis_design[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:50 PM [32m    LOG[39m [38;5;3m[WorkflowEngine] [39m[32mWorkflow job 9352e8d6-98a0-4fb8-a1d2-a17541b4ee1e-start completed successfully[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:50 PM [32m    LOG[39m [38;5;3m[WorkflowEngine] [39m[32mExecuting node analysis_design of type sub_workflow[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:50 PM [32m    LOG[39m [38;5;3m[WorkflowEngine] [39m[32mSub-workflow ooad-analysis-design@1.0.0+8015ac27 started as run a65d2344-3e25-4ebe-8b49-096e634645be (node analysis_design of run 9352e8d6-98a0-4fb8-a1d2-a17541b4ee1e, depth 1)[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:50 PM [32m    LOG[39m [38;5;3m[WorkflowEngine] [39m[32mExecuting node analyze of type agent_task[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:50 PM [32m    LOG[39m [38;5;3m[AgentOrchestratorService] [39m[32mInvoking agent [BA] for project d8fafc6f-fea2-4b11-b084-54037cece5b0[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:50 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mPublishing event: task.assigned (eventId: d8f7b925-c19e-458f-8f8f-3c7d8de58a24)[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:50 PM [32m    LOG[39m [38;5;3m[NotificationHandler] [39m[32m📝 [NOTIFICATION] Task Assigned: "Analyze the requirements and produce structured use cases with a use case diagram." to agent BA (Project: d8fafc6f-fea2-4b11-b084-54037cece5b0)[39m
+[95m[Nest] 14680  - [39m11/30/2026, 5:09:50 PM [95m  DEBUG[39m [38;5;3m[MetricsHandler] [39m[95m📈 [METRICS] Tasks Assigned: 2 (Agent: BA)[39m
+[95m[Nest] 14680  - [39m11/30/2026, 5:09:50 PM [95m  DEBUG[39m [38;5;3m[BaAgent] [39m[95mAgent BA state: IDLE → THINKING (Starting thought process)[39m
+[31m[Nest] 14680  - [39m11/30/2026, 5:09:50 PM [31m  ERROR[39m [38;5;3m[EmbeddingService] [39m[31mFailed to generate embedding: 401 Incorrect API key provided: your_ope*******_key. You can find your API key at https://platform.openai.com/account/api-keys.[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:50 PM [32m    LOG[39m [38;5;3m[MemoryService] [39m[32m{"event":"memory_search","agentRole":"BA","namespace":"requirements_analysis","query":"{\"projectId\":\"d8fafc6f-fea2-4b11-b084-54037cece5b0","resultCount":0,"threshold":0.7}[39m
+[95m[Nest] 14680  - [39m11/30/2026, 5:09:50 PM [95m  DEBUG[39m [38;5;3m[BaAgent] [39m[95mAgent BA state: THINKING → ACTING (Executing action based on thought)[39m
+[95m[Nest] 14680  - [39m11/30/2026, 5:09:50 PM [95m  DEBUG[39m [38;5;3m[NineRouterProvider] [39m[95mSending chat request to 9Router: model=oc/flint-40b-free, messageCount=2[39m
+[95m[Nest] 14680  - [39m11/30/2026, 5:09:58 PM [95m  DEBUG[39m [38;5;3m[NineRouterProvider] [39m[95mReceived response from 9Router: actual_model=flint-40b-free, usage={"prompt_tokens":1114,"completion_tokens":496,"total_tokens":1610,"prompt_tokens_details":{},"cost":0,"opencode":{"billing_source":"free","list_cost":0,"tokens":{"input":1114,"output":496,"reasoning":0,"cache_read":0,"cache_write_5m":0,"cache_write_1h":0}}}[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:58 PM [32m    LOG[39m [38;5;3m[NineRouterProvider] [39m[32mChat completed: model=flint-40b-free, provider=9Router, tokens=1610, rtkSaved=undefined[39m
+[95m[Nest] 14680  - [39m11/30/2026, 5:09:58 PM [95m  DEBUG[39m [38;5;3m[ApiUsageService] [39m[95mLogged API usage for BA: 1610 tokens, Cost: $0.000000[39m
+[31m[Nest] 14680  - [39m11/30/2026, 5:09:58 PM [31m  ERROR[39m [38;5;3m[BAActionStrategy] [39m[31mOOAD Schema validation failed: [
+  {
+    "validation": "regex",
+    "code": "invalid_string",
+    "message": "Use case ID must follow format UC-XXX",
+    "path": [
+      "useCases",
+      2,
+      "id"
+    ]
+  },
+  {
+    "received": " ",
+    "code": "invalid_enum_value",
+    "options": [
+      "High",
+      "Medium",
+      "Low"
+    ],
+    "path": [
+      "useCases",
+      4,
+      "priority"
+    ],
+    "message": "Invalid enum value. Expected 'High' | 'Medium' | 'Low', received ' '"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "array",
+    "received": "undefined",
+    "path": [
+      "useCases",
+      4,
+      "preConditions"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "array",
+    "received": "undefined",
+    "path": [
+      "useCases",
+      4,
+      "postConditions"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "array",
+    "received": "undefined",
+    "path": [
+      "useCases",
+      4,
+      "mainFlow"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "array",
+    "received": "undefined",
+    "path": [
+      "useCases",
+      4,
+      "alternativeFlows"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "array",
+    "received": "undefined",
+    "path": [
+      "useCases",
+      4,
+      "exceptionFlows"
+    ],
+    "message": "Required"
+  }
+][39m
+[95m[Nest] 14680  - [39m11/30/2026, 5:09:58 PM [95m  DEBUG[39m [38;5;3m[BaAgent] [39m[95mAgent BA state: ACTING → ERROR (Error during execution: OOAD schema validation failed for UseCaseData: [{"validation":"regex","code":"invalid_string","message":"Use case ID must follow format UC-XXX","path":["useCases",2,"id"]},{"received":" ","code":"invalid_enum_value","options":["High","Medium","Low"],"path":["useCases",4,"priority"],"message":"Invalid enum value. Expected 'High' | 'Medium' | 'Low', received ' '"},{"code":"invalid_type","expected":"array","received":"undefined","path":["useCases",4,"preConditions"],"message":"Required"},{"code":"invalid_type","expected":"array","received":"undefined","path":["useCases",4,"postConditions"],"message":"Required"},{"code":"invalid_type","expected":"array","received":"undefined","path":["useCases",4,"mainFlow"],"message":"Required"},{"code":"invalid_type","expected":"array","received":"undefined","path":["useCases",4,"alternativeFlows"],"message":"Required"},{"code":"invalid_type","expected":"array","received":"undefined","path":["useCases",4,"exceptionFlows"],"message":"Required"}])[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:58 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mPublishing event: agent.error (eventId: 41317a2f-cda6-45e2-806e-573a4d2e2195)[39m
+[31m[Nest] 14680  - [39m11/30/2026, 5:09:58 PM [31m  ERROR[39m [38;5;3m[BaAgent] [39m[31mAgent BA execution error: OOAD schema validation failed for UseCaseData: [{"validation":"regex","code":"invalid_string","message":"Use case ID must follow format UC-XXX","path":["useCases",2,"id"]},{"received":" ","code":"invalid_enum_value","options":["High","Medium","Low"],"path":["useCases",4,"priority"],"message":"Invalid enum value. Expected 'High' | 'Medium' | 'Low', received ' '"},{"code":"invalid_type","expected":"array","received":"undefined","path":["useCases",4,"preConditions"],"message":"Required"},{"code":"invalid_type","expected":"array","received":"undefined","path":["useCases",4,"postConditions"],"message":"Required"},{"code":"invalid_type","expected":"array","received":"undefined","path":["useCases",4,"mainFlow"],"message":"Required"},{"code":"invalid_type","expected":"array","received":"undefined","path":["useCases",4,"alternativeFlows"],"message":"Required"},{"code":"invalid_type","expected":"array","received":"undefined","path":["useCases",4,"exceptionFlows"],"message":"Required"}][39m
+OOADSchemaValidationError: OOAD schema validation failed for UseCaseData: [{"validation":"regex","code":"invalid_string","message":"Use case ID must follow format UC-XXX","path":["useCases",2,"id"]},{"received":" ","code":"invalid_enum_value","options":["High","Medium","Low"],"path":["useCases",4,"priority"],"message":"Invalid enum value. Expected 'High' | 'Medium' | 'Low', received ' '"},{"code":"invalid_type","expected":"array","received":"undefined","path":["useCases",4,"preConditions"],"message":"Required"},{"code":"invalid_type","expected":"array","received":"undefined","path":["useCases",4,"postConditions"],"message":"Required"},{"code":"invalid_type","expected":"array","received":"undefined","path":["useCases",4,"mainFlow"],"message":"Required"},{"code":"invalid_type","expected":"array","received":"undefined","path":["useCases",4,"alternativeFlows"],"message":"Required"},{"code":"invalid_type","expected":"array","received":"undefined","path":["useCases",4,"exceptionFlows"],"message":"Required"}]
+    at BAActionStrategy.generateUseCases (D:\AI_CORP\AI-CORP\apps\api\dist\modules\agents\strategies\BAActionStrategy.js:168:19)
+    at async BaAgent.execute (D:\AI_CORP\AI-CORP\apps\api\dist\modules\agents\base.agent.js:106:28)
+    at async AgentOrchestratorService.invokeAgent (D:\AI_CORP\AI-CORP\apps\api\dist\modules\orchestrator\agent-orchestrator.service.js:53:24)
+    at async AgentTaskStrategy.execute (D:\AI_CORP\AI-CORP\apps\api\dist\modules\workflow\strategies\agent-task.strategy.js:62:28)
+    at async WorkflowEngine.executeNode (D:\AI_CORP\AI-CORP\apps\api\dist\modules\workflow\workflow.engine.js:629:28)
+    at async SubWorkflowStrategy.executeWithRetry (D:\AI_CORP\AI-CORP\apps\api\dist\modules\workflow\strategies\sub-workflow.strategy.js:152:24)
+    at async SubWorkflowStrategy.runToCompletion (D:\AI_CORP\AI-CORP\apps\api\dist\modules\workflow\strategies\sub-workflow.strategy.js:130:28)
+    at async SubWorkflowStrategy.execute (D:\AI_CORP\AI-CORP\apps\api\dist\modules\workflow\strategies\sub-workflow.strategy.js:86:25)
+    at async WorkflowEngine.executeNode (D:\AI_CORP\AI-CORP\apps\api\dist\modules\workflow\workflow.engine.js:629:28)
+    at async WorkflowEngine.executeNodeJob (D:\AI_CORP\AI-CORP\apps\api\dist\modules\workflow\workflow.engine.js:551:24)
+[95m[Nest] 14680  - [39m11/30/2026, 5:09:58 PM [95m  DEBUG[39m [38;5;3m[BaAgent] [39m[95mAgent BA state: ERROR → IDLE (Agent reset after transient error)[39m
+[31m[Nest] 14680  - [39m11/30/2026, 5:09:58 PM [31m  ERROR[39m [38;5;3m[WorkflowEngine] [39m[31mAgent task execution failed for node analyze: OOAD schema validation failed for UseCaseData: [{"validation":"regex","code":"invalid_string","message":"Use case ID must follow format UC-XXX","path":["useCases",2,"id"]},{"received":" ","code":"invalid_enum_value","options":["High","Medium","Low"],"path":["useCases",4,"priority"],"message":"Invalid enum value. Expected 'High' | 'Medium' | 'Low', received ' '"},{"code":"invalid_type","expected":"array","received":"undefined","path":["useCases",4,"preConditions"],"message":"Required"},{"code":"invalid_type","expected":"array","received":"undefined","path":["useCases",4,"postConditions"],"message":"Required"},{"code":"invalid_type","expected":"array","received":"undefined","path":["useCases",4,"mainFlow"],"message":"Required"},{"code":"invalid_type","expected":"array","received":"undefined","path":["useCases",4,"alternativeFlows"],"message":"Required"},{"code":"invalid_type","expected":"array","received":"undefined","path":["useCases",4,"exceptionFlows"],"message":"Required"}][39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:58 PM [32m    LOG[39m [38;5;3m[WorkflowEngine] [39m[32m{"event":"workflow_step","workflowRunId":"a65d2344-3e25-4ebe-8b49-096e634645be","projectId":"d8fafc6f-fea2-4b11-b084-54037cece5b0","nodeId":"analyze","nodeType":"agent_task","agentRole":"BA","status":"failed","durationMs":7960,"error":"OOAD schema validation failed for UseCaseData: [{\"validation\":\"regex\",\"code\":\"invalid_string\",\"message\":\"Use case ID must follow format UC-XXX\",\"path\":[\"useCases\",2,\"id\"]},{\"received\":\" \",\"code\":\"invalid_enum_value\",\"options\":[\"High\",\"Medium\",\"Low\"],\"path\":[\"useCases\",4,\"priority\"],\"message\":\"Invalid enum value. Expected 'High' | 'Medium' | 'Low', received ' '\"},{\"code\":\"invalid_type\",\"expected\":\"array\",\"received\":\"undefined\",\"path\":[\"useCases\",4,\"preConditions\"],\"message\":\"Required\"},{\"code\":\"invalid_type\",\"expected\":\"array\",\"received\":\"undefined\",\"path\":[\"useCases\",4,\"postConditions\"],\"message\":\"Required\"},{\"code\":\"invalid_type\",\"expected\":\"array\",\"received\":\"undefined\",\"path\":[\"useCases\",4,\"mainFlow\"],\"message\":\"Required\"},{\"code\":\"invalid_type\",\"expected\":\"array\",\"received\":\"undefined\",\"path\":[\"useCases\",4,\"alternativeFlows\"],\"message\":\"Required\"},{\"code\":\"invalid_type\",\"expected\":\"array\",\"received\":\"undefined\",\"path\":[\"useCases\",4,\"exceptionFlows\"],\"message\":\"Required\"}]"}[39m
+[33m[Nest] 14680  - [39m11/30/2026, 5:09:58 PM [33m   WARN[39m [38;5;3m[WorkflowEngine] [39m[33mSub-workflow node analyze failed (attempt 1/4): OOAD schema validation failed for UseCaseData: [{"validation":"regex","code":"invalid_string","message":"Use case ID must follow format UC-XXX","path":["useCases",2,"id"]},{"received":" ","code":"invalid_enum_value","options":["High","Medium","Low"],"path":["useCases",4,"priority"],"message":"Invalid enum value. Expected 'High' | 'Medium' | 'Low', received ' '"},{"code":"invalid_type","expected":"array","received":"undefined","path":["useCases",4,"preConditions"],"message":"Required"},{"code":"invalid_type","expected":"array","received":"undefined","path":["useCases",4,"postConditions"],"message":"Required"},{"code":"invalid_type","expected":"array","received":"undefined","path":["useCases",4,"mainFlow"],"message":"Required"},{"code":"invalid_type","expected":"array","received":"undefined","path":["useCases",4,"alternativeFlows"],"message":"Required"},{"code":"invalid_type","expected":"array","received":"undefined","path":["useCases",4,"exceptionFlows"],"message":"Required"}][39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:59 PM [32m    LOG[39m [38;5;3m[WorkflowEngine] [39m[32mExecuting node analyze of type agent_task[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:59 PM [32m    LOG[39m [38;5;3m[AgentOrchestratorService] [39m[32mInvoking agent [BA] for project d8fafc6f-fea2-4b11-b084-54037cece5b0[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:59 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mPublishing event: task.assigned (eventId: 75d0f806-a7e7-4a16-8a9c-eab58220ab4f)[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:59 PM [32m    LOG[39m [38;5;3m[NotificationHandler] [39m[32m📝 [NOTIFICATION] Task Assigned: "Analyze the requirements and produce structured use cases with a use case diagram." to agent BA (Project: d8fafc6f-fea2-4b11-b084-54037cece5b0)[39m
+[95m[Nest] 14680  - [39m11/30/2026, 5:09:59 PM [95m  DEBUG[39m [38;5;3m[MetricsHandler] [39m[95m📈 [METRICS] Tasks Assigned: 3 (Agent: BA)[39m
+[95m[Nest] 14680  - [39m11/30/2026, 5:09:59 PM [95m  DEBUG[39m [38;5;3m[BaAgent] [39m[95mAgent BA state: IDLE → THINKING (Starting thought process)[39m
+[31m[Nest] 14680  - [39m11/30/2026, 5:09:59 PM [31m  ERROR[39m [38;5;3m[EmbeddingService] [39m[31mFailed to generate embedding: 401 Incorrect API key provided: your_ope*******_key. You can find your API key at https://platform.openai.com/account/api-keys.[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:09:59 PM [32m    LOG[39m [38;5;3m[MemoryService] [39m[32m{"event":"memory_search","agentRole":"BA","namespace":"requirements_analysis","query":"{\"projectId\":\"d8fafc6f-fea2-4b11-b084-54037cece5b0","resultCount":0,"threshold":0.7}[39m
+[95m[Nest] 14680  - [39m11/30/2026, 5:09:59 PM [95m  DEBUG[39m [38;5;3m[BaAgent] [39m[95mAgent BA state: THINKING → ACTING (Executing action based on thought)[39m
+[95m[Nest] 14680  - [39m11/30/2026, 5:09:59 PM [95m  DEBUG[39m [38;5;3m[NineRouterProvider] [39m[95mSending chat request to 9Router: model=oc/flint-40b-free, messageCount=2[39m
+[95m[Nest] 14680  - [39m11/30/2026, 5:10:13 PM [95m  DEBUG[39m [38;5;3m[NineRouterProvider] [39m[95mReceived response from 9Router: actual_model=flint-40b-free, usage={"prompt_tokens":1114,"completion_tokens":915,"total_tokens":2029,"prompt_tokens_details":{},"cost":0,"opencode":{"billing_source":"free","list_cost":0,"tokens":{"input":1114,"output":915,"reasoning":0,"cache_read":0,"cache_write_5m":0,"cache_write_1h":0}}}[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:10:13 PM [32m    LOG[39m [38;5;3m[NineRouterProvider] [39m[32mChat completed: model=flint-40b-free, provider=9Router, tokens=2029, rtkSaved=undefined[39m
+[95m[Nest] 14680  - [39m11/30/2026, 5:10:13 PM [95m  DEBUG[39m [38;5;3m[ApiUsageService] [39m[95mLogged API usage for BA: 2029 tokens, Cost: $0.000000[39m
+[95m[Nest] 14680  - [39m11/30/2026, 5:10:13 PM [95m  DEBUG[39m [38;5;3m[TemplateService] [39m[95mLoading template from D:\AI_CORP\AI-CORP\apps\api\dist\modules\agents\templates\ooad\use-case-template.md[39m
+[95m[Nest] 14680  - [39m11/30/2026, 5:10:13 PM [95m  DEBUG[39m [38;5;3m[TemplateService] [39m[95mLoading template from D:\AI_CORP\AI-CORP\apps\api\dist\modules\agents\templates\ooad\use-case-diagram.puml[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:10:13 PM [32m    LOG[39m [38;5;3m[OOADArtifactService] [39m[32mWrote 2 OOAD file(s) under projects/d8fafc6f-fea2-4b11-b084-54037cece5b0[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:10:13 PM [32m    LOG[39m [38;5;3m[BAActionStrategy] [39m[32mBA wrote OOAD artifacts for project d8fafc6f-fea2-4b11-b084-54037cece5b0[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:10:13 PM [32m    LOG[39m [38;5;3m[BAActionStrategy] [39m[32mSaved OOAD metadata to project d8fafc6f-fea2-4b11-b084-54037cece5b0[39m
+[31m[Nest] 14680  - [39m11/30/2026, 5:10:14 PM [31m  ERROR[39m [38;5;3m[EmbeddingService] [39m[31mFailed to generate embedding: 401 Incorrect API key provided: your_ope*******_key. You can find your API key at https://platform.openai.com/account/api-keys.[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:10:14 PM [32m    LOG[39m [38;5;3m[MemoryService] [39m[32m{"event":"memory_save","agentRole":"BA","namespace":"requirements_analysis","importance":7,"contentLength":85,"embeddingTimeMs":287,"memoryId":"19f585e3-7e85-4eac-9bdf-4750480c564d"}[39m
+[95m[Nest] 14680  - [39m11/30/2026, 5:10:14 PM [95m  DEBUG[39m [38;5;3m[BaAgent] [39m[95mAgent BA state: ACTING → COMPLETED (Task completed successfully)[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:10:14 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mPublishing event: task.completed (eventId: 4fb4fe72-8a09-42a4-a72f-9a9c54811fd2)[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:10:14 PM [32m    LOG[39m [38;5;3m[NotificationHandler] [39m[32m✅ [NOTIFICATION] Task Completed: "Analyze the requirements and produce structured use cases with a use case diagram." by BA (Project: d8fafc6f-fea2-4b11-b084-54037cece5b0) in 15108ms[39m
+[95m[Nest] 14680  - [39m11/30/2026, 5:10:14 PM [95m  DEBUG[39m [38;5;3m[MetricsHandler] [39m[95m📈 [METRICS] Tasks Completed: 2 | Avg Execution: 9055ms[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:10:14 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mPublishing event: agent.task.completed (eventId: e8b1860c-c276-4d21-9b6c-651e12805e6c)[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:10:14 PM [32m    LOG[39m [38;5;3m[AgentCompletedTaskHandler] [39m[32mAgent BA completed task analyze for project d8fafc6f-fea2-4b11-b084-54037cece5b0[39m
+[95m[Nest] 14680  - [39m11/30/2026, 5:10:14 PM [95m  DEBUG[39m [38;5;3m[NotificationHandler] [39m[95mNo notification logic for event type: agent.task.completed[39m
+[95m[Nest] 14680  - [39m11/30/2026, 5:10:14 PM [95m  DEBUG[39m [38;5;3m[MetricsHandler] [39m[95mNo metrics tracking for event type: agent.task.completed[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:10:14 PM [32m    LOG[39m [38;5;3m[AgentCompletedTaskHandler] [39m[32mAgent task completion event sent to project d8fafc6f-fea2-4b11-b084-54037cece5b0[39m
+[95m[Nest] 14680  - [39m11/30/2026, 5:10:14 PM [95m  DEBUG[39m [38;5;3m[BaAgent] [39m[95mAgent BA state: COMPLETED → IDLE (Agent ready for next task)[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:10:14 PM [32m    LOG[39m [38;5;3m[WorkflowEngine] [39m[32m{"event":"workflow_step","workflowRunId":"a65d2344-3e25-4ebe-8b49-096e634645be","projectId":"d8fafc6f-fea2-4b11-b084-54037cece5b0","nodeId":"analyze","nodeType":"agent_task","agentRole":"BA","status":"completed","durationMs":15133}[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:10:14 PM [32m    LOG[39m [38;5;3m[WorkflowEngine] [39m[32mExecuting node design of type agent_task[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:10:14 PM [32m    LOG[39m [38;5;3m[AgentOrchestratorService] [39m[32mInvoking agent [ARCHITECT] for project d8fafc6f-fea2-4b11-b084-54037cece5b0[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:10:14 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mPublishing event: task.assigned (eventId: 0e56bbf8-d1f6-410c-ad11-cfb263acd1eb)[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:10:14 PM [32m    LOG[39m [38;5;3m[NotificationHandler] [39m[32m📝 [NOTIFICATION] Task Assigned: "Design the domain model, class and sequence diagrams, choose design patterns and generate the layered code skeleton." to agent ARCHITECT (Project: d8fafc6f-fea2-4b11-b084-54037cece5b0)[39m
+[95m[Nest] 14680  - [39m11/30/2026, 5:10:14 PM [95m  DEBUG[39m [38;5;3m[MetricsHandler] [39m[95m📈 [METRICS] Tasks Assigned: 4 (Agent: ARCHITECT)[39m
+[95m[Nest] 14680  - [39m11/30/2026, 5:10:14 PM [95m  DEBUG[39m [38;5;3m[ArchitectAgent] [39m[95mAgent ARCHITECT state: IDLE → THINKING (Starting thought process)[39m
+[31m[Nest] 14680  - [39m11/30/2026, 5:10:14 PM [31m  ERROR[39m [38;5;3m[EmbeddingService] [39m[31mFailed to generate embedding: 401 Incorrect API key provided: your_ope*******_key. You can find your API key at https://platform.openai.com/account/api-keys.[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:10:14 PM [32m    LOG[39m [38;5;3m[MemoryService] [39m[32m{"event":"memory_search","agentRole":"ARCHITECT","namespace":"architecture_patterns","query":"{\"projectId\":\"d8fafc6f-fea2-4b11-b084-54037cece5b0","resultCount":0,"threshold":0.7}[39m
+[95m[Nest] 14680  - [39m11/30/2026, 5:10:14 PM [95m  DEBUG[39m [38;5;3m[ArchitectAgent] [39m[95mAgent ARCHITECT state: THINKING → ACTING (Executing action based on thought)[39m
+[95m[Nest] 14680  - [39m11/30/2026, 5:10:14 PM [95m  DEBUG[39m [38;5;3m[NineRouterProvider] [39m[95mSending chat request to 9Router: model=oc/deepseek-v4.1-flash-free, messageCount=2[39m
+[33m[Nest] 14680  - [39m11/30/2026, 5:10:17 PM [33m   WARN[39m [38;5;3m[NineRouterProvider] [39m[33mRetryable error on attempt 1: 429 [429]: {"type":"error","error":{"type":"FreeUsageLimitError","message":"Free usage limit reached. Free models work in OpenCode (https://opencode.ai); subscribe to OpenCode Go to keep going: https://opencode.ai/go"}}[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:10:17 PM [32m    LOG[39m [38;5;3m[NineRouterProvider] [39m[32mRetry attempt 1/3 after 1000ms[39m
+[95m[Nest] 14680  - [39m11/30/2026, 5:10:18 PM [95m  DEBUG[39m [38;5;3m[NineRouterProvider] [39m[95mSending chat request to 9Router: model=oc/deepseek-v4.1-flash-free, messageCount=2[39m
+[33m[Nest] 14680  - [39m11/30/2026, 5:10:20 PM [33m   WARN[39m [38;5;3m[NineRouterProvider] [39m[33mRetryable error on attempt 2: 429 [429]: {"type":"error","error":{"type":"FreeUsageLimitError","message":"Free usage limit reached. Free models work in OpenCode (https://opencode.ai); subscribe to OpenCode Go to keep going: https://opencode.ai/go"}}[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:10:20 PM [32m    LOG[39m [38;5;3m[NineRouterProvider] [39m[32mRetry attempt 2/3 after 2000ms[39m
+[95m[Nest] 14680  - [39m11/30/2026, 5:10:22 PM [95m  DEBUG[39m [38;5;3m[NineRouterProvider] [39m[95mSending chat request to 9Router: model=oc/deepseek-v4.1-flash-free, messageCount=2[39m
+[33m[Nest] 14680  - [39m11/30/2026, 5:10:24 PM [33m   WARN[39m [38;5;3m[NineRouterProvider] [39m[33mRetryable error on attempt 3: 429 [429]: {"type":"error","error":{"type":"FreeUsageLimitError","message":"Free usage limit reached. Free models work in OpenCode (https://opencode.ai); subscribe to OpenCode Go to keep going: https://opencode.ai/go"}}[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:10:24 PM [32m    LOG[39m [38;5;3m[NineRouterProvider] [39m[32mRetry attempt 3/3 after 4000ms[39m
+[95m[Nest] 14680  - [39m11/30/2026, 5:10:28 PM [95m  DEBUG[39m [38;5;3m[NineRouterProvider] [39m[95mSending chat request to 9Router: model=oc/deepseek-v4.1-flash-free, messageCount=2[39m
+[31m[Nest] 14680  - [39m11/30/2026, 5:10:31 PM [31m  ERROR[39m [38;5;3m[NineRouterProvider] [39m[31mFailed to call 9Router after 4 attempts: 429 [429]: {"type":"error","error":{"type":"FreeUsageLimitError","message":"Free usage limit reached. Free models work in OpenCode (https://opencode.ai); subscribe to OpenCode Go to keep going: https://opencode.ai/go"}}[39m
+Error: 429 [429]: {"type":"error","error":{"type":"FreeUsageLimitError","message":"Free usage limit reached. Free models work in OpenCode (https://opencode.ai); subscribe to OpenCode Go to keep going: https://opencode.ai/go"}}
+    at APIError.generate (D:\AI_CORP\AI-CORP\node_modules\.pnpm\openai@4.104.0_zod@3.22.4\node_modules\openai\error.js:63:20)
+    at OpenAI.makeStatusError (D:\AI_CORP\AI-CORP\node_modules\.pnpm\openai@4.104.0_zod@3.22.4\node_modules\openai\core.js:302:33)
+    at OpenAI.makeRequest (D:\AI_CORP\AI-CORP\node_modules\.pnpm\openai@4.104.0_zod@3.22.4\node_modules\openai\core.js:346:30)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async NineRouterProvider.chat (D:\AI_CORP\AI-CORP\apps\api\dist\modules\llm\nine-router-provider.js:64:34)
+    at async UsageTrackingLLMProvider.chat (D:\AI_CORP\AI-CORP\apps\api\dist\modules\llm\usage-tracking.provider.js:23:24)
+    at async ArchitectActionStrategy.generateDomainModel (D:\AI_CORP\AI-CORP\apps\api\dist\modules\agents\strategies\ArchitectActionStrategy.js:231:24)
+    at async ArchitectActionStrategy.design (D:\AI_CORP\AI-CORP\apps\api\dist\modules\agents\strategies\ArchitectActionStrategy.js:118:29)
+    at async ArchitectAgent.execute (D:\AI_CORP\AI-CORP\apps\api\dist\modules\agents\base.agent.js:106:28)
+    at async AgentOrchestratorService.invokeAgent (D:\AI_CORP\AI-CORP\apps\api\dist\modules\orchestrator\agent-orchestrator.service.js:53:24)
+[95m[Nest] 14680  - [39m11/30/2026, 5:10:31 PM [95m  DEBUG[39m [38;5;3m[ArchitectAgent] [39m[95mAgent ARCHITECT state: ACTING → ERROR (Error during execution: 429 [429]: {"type":"error","error":{"type":"FreeUsageLimitError","message":"Free usage limit reached. Free models work in OpenCode (https://opencode.ai); subscribe to OpenCode Go to keep going: https://opencode.ai/go"}})[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:10:31 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mPublishing event: agent.error (eventId: ab812389-45f8-4bf3-b3e7-d490415abf91)[39m
+[31m[Nest] 14680  - [39m11/30/2026, 5:10:31 PM [31m  ERROR[39m [38;5;3m[ArchitectAgent] [39m[31mAgent ARCHITECT execution error: 429 [429]: {"type":"error","error":{"type":"FreeUsageLimitError","message":"Free usage limit reached. Free models work in OpenCode (https://opencode.ai); subscribe to OpenCode Go to keep going: https://opencode.ai/go"}}[39m
+Error: 429 [429]: {"type":"error","error":{"type":"FreeUsageLimitError","message":"Free usage limit reached. Free models work in OpenCode (https://opencode.ai); subscribe to OpenCode Go to keep going: https://opencode.ai/go"}}
+    at APIError.generate (D:\AI_CORP\AI-CORP\node_modules\.pnpm\openai@4.104.0_zod@3.22.4\node_modules\openai\error.js:63:20)
+    at OpenAI.makeStatusError (D:\AI_CORP\AI-CORP\node_modules\.pnpm\openai@4.104.0_zod@3.22.4\node_modules\openai\core.js:302:33)
+    at OpenAI.makeRequest (D:\AI_CORP\AI-CORP\node_modules\.pnpm\openai@4.104.0_zod@3.22.4\node_modules\openai\core.js:346:30)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async NineRouterProvider.chat (D:\AI_CORP\AI-CORP\apps\api\dist\modules\llm\nine-router-provider.js:64:34)
+    at async UsageTrackingLLMProvider.chat (D:\AI_CORP\AI-CORP\apps\api\dist\modules\llm\usage-tracking.provider.js:23:24)
+    at async ArchitectActionStrategy.generateDomainModel (D:\AI_CORP\AI-CORP\apps\api\dist\modules\agents\strategies\ArchitectActionStrategy.js:231:24)
+    at async ArchitectActionStrategy.design (D:\AI_CORP\AI-CORP\apps\api\dist\modules\agents\strategies\ArchitectActionStrategy.js:118:29)
+    at async ArchitectAgent.execute (D:\AI_CORP\AI-CORP\apps\api\dist\modules\agents\base.agent.js:106:28)
+    at async AgentOrchestratorService.invokeAgent (D:\AI_CORP\AI-CORP\apps\api\dist\modules\orchestrator\agent-orchestrator.service.js:53:24)
+[95m[Nest] 14680  - [39m11/30/2026, 5:10:31 PM [95m  DEBUG[39m [38;5;3m[ArchitectAgent] [39m[95mAgent ARCHITECT state: ERROR → IDLE (Agent reset after transient error)[39m
+[31m[Nest] 14680  - [39m11/30/2026, 5:10:31 PM [31m  ERROR[39m [38;5;3m[WorkflowEngine] [39m[31mAgent task execution failed for node design: 429 [429]: {"type":"error","error":{"type":"FreeUsageLimitError","message":"Free usage limit reached. Free models work in OpenCode (https://opencode.ai); subscribe to OpenCode Go to keep going: https://opencode.ai/go"}}[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:10:31 PM [32m    LOG[39m [38;5;3m[WorkflowEngine] [39m[32m{"event":"workflow_step","workflowRunId":"a65d2344-3e25-4ebe-8b49-096e634645be","projectId":"d8fafc6f-fea2-4b11-b084-54037cece5b0","nodeId":"design","nodeType":"agent_task","agentRole":"ARCHITECT","status":"failed","durationMs":16830,"error":"429 [429]: {\"type\":\"error\",\"error\":{\"type\":\"FreeUsageLimitError\",\"message\":\"Free usage limit reached. Free models work in OpenCode (https://opencode.ai); subscribe to OpenCode Go to keep going: https://opencode.ai/go\"}}"}[39m
+[33m[Nest] 14680  - [39m11/30/2026, 5:10:31 PM [33m   WARN[39m [38;5;3m[WorkflowEngine] [39m[33mSub-workflow node design failed (attempt 1/4): 429 [429]: {"type":"error","error":{"type":"FreeUsageLimitError","message":"Free usage limit reached. Free models work in OpenCode (https://opencode.ai); subscribe to OpenCode Go to keep going: https://opencode.ai/go"}}[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:10:32 PM [32m    LOG[39m [38;5;3m[WorkflowEngine] [39m[32mExecuting node design of type agent_task[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:10:32 PM [32m    LOG[39m [38;5;3m[AgentOrchestratorService] [39m[32mInvoking agent [ARCHITECT] for project d8fafc6f-fea2-4b11-b084-54037cece5b0[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:10:32 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mPublishing event: task.assigned (eventId: 0ca5e048-1ff0-44a9-a061-be72d78e140a)[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:10:32 PM [32m    LOG[39m [38;5;3m[NotificationHandler] [39m[32m📝 [NOTIFICATION] Task Assigned: "Design the domain model, class and sequence diagrams, choose design patterns and generate the layered code skeleton." to agent ARCHITECT (Project: d8fafc6f-fea2-4b11-b084-54037cece5b0)[39m
+[95m[Nest] 14680  - [39m11/30/2026, 5:10:32 PM [95m  DEBUG[39m [38;5;3m[MetricsHandler] [39m[95m📈 [METRICS] Tasks Assigned: 5 (Agent: ARCHITECT)[39m
+[95m[Nest] 14680  - [39m11/30/2026, 5:10:32 PM [95m  DEBUG[39m [38;5;3m[ArchitectAgent] [39m[95mAgent ARCHITECT state: IDLE → THINKING (Starting thought process)[39m
+[31m[Nest] 14680  - [39m11/30/2026, 5:10:32 PM [31m  ERROR[39m [38;5;3m[EmbeddingService] [39m[31mFailed to generate embedding: 401 Incorrect API key provided: your_ope*******_key. You can find your API key at https://platform.openai.com/account/api-keys.[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:10:32 PM [32m    LOG[39m [38;5;3m[MemoryService] [39m[32m{"event":"memory_search","agentRole":"ARCHITECT","namespace":"architecture_patterns","query":"{\"projectId\":\"d8fafc6f-fea2-4b11-b084-54037cece5b0","resultCount":0,"threshold":0.7}[39m
+[95m[Nest] 14680  - [39m11/30/2026, 5:10:32 PM [95m  DEBUG[39m [38;5;3m[ArchitectAgent] [39m[95mAgent ARCHITECT state: THINKING → ACTING (Executing action based on thought)[39m
+[95m[Nest] 14680  - [39m11/30/2026, 5:10:32 PM [95m  DEBUG[39m [38;5;3m[NineRouterProvider] [39m[95mSending chat request to 9Router: model=oc/deepseek-v4.1-flash-free, messageCount=2[39m
+[33m[Nest] 14680  - [39m11/30/2026, 5:10:34 PM [33m   WARN[39m [38;5;3m[NineRouterProvider] [39m[33mRetryable error on attempt 1: 429 [429]: {"type":"error","error":{"type":"FreeUsageLimitError","message":"Free usage limit reached. Free models work in OpenCode (https://opencode.ai); subscribe to OpenCode Go to keep going: https://opencode.ai/go"}}[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:10:34 PM [32m    LOG[39m [38;5;3m[NineRouterProvider] [39m[32mRetry attempt 1/3 after 1000ms[39m
+[95m[Nest] 14680  - [39m11/30/2026, 5:10:35 PM [95m  DEBUG[39m [38;5;3m[NineRouterProvider] [39m[95mSending chat request to 9Router: model=oc/deepseek-v4.1-flash-free, messageCount=2[39m
+[33m[Nest] 14680  - [39m11/30/2026, 5:10:38 PM [33m   WARN[39m [38;5;3m[NineRouterProvider] [39m[33mRetryable error on attempt 2: 429 [429]: {"type":"error","error":{"type":"FreeUsageLimitError","message":"Free usage limit reached. Free models work in OpenCode (https://opencode.ai); subscribe to OpenCode Go to keep going: https://opencode.ai/go"}}[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:10:38 PM [32m    LOG[39m [38;5;3m[NineRouterProvider] [39m[32mRetry attempt 2/3 after 2000ms[39m
+[95m[Nest] 14680  - [39m11/30/2026, 5:10:40 PM [95m  DEBUG[39m [38;5;3m[NineRouterProvider] [39m[95mSending chat request to 9Router: model=oc/deepseek-v4.1-flash-free, messageCount=2[39m
+[33m[Nest] 14680  - [39m11/30/2026, 5:10:43 PM [33m   WARN[39m [38;5;3m[NineRouterProvider] [39m[33mRetryable error on attempt 3: 429 [429]: {"type":"error","error":{"type":"FreeUsageLimitError","message":"Free usage limit reached. Free models work in OpenCode (https://opencode.ai); subscribe to OpenCode Go to keep going: https://opencode.ai/go"}}[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:10:43 PM [32m    LOG[39m [38;5;3m[NineRouterProvider] [39m[32mRetry attempt 3/3 after 4000ms[39m
+[95m[Nest] 14680  - [39m11/30/2026, 5:10:47 PM [95m  DEBUG[39m [38;5;3m[NineRouterProvider] [39m[95mSending chat request to 9Router: model=oc/deepseek-v4.1-flash-free, messageCount=2[39m
+[31m[Nest] 14680  - [39m11/30/2026, 5:10:49 PM [31m  ERROR[39m [38;5;3m[NineRouterProvider] [39m[31mFailed to call 9Router after 4 attempts: 429 [429]: {"type":"error","error":{"type":"FreeUsageLimitError","message":"Free usage limit reached. Free models work in OpenCode (https://opencode.ai); subscribe to OpenCode Go to keep going: https://opencode.ai/go"}}[39m
+Error: 429 [429]: {"type":"error","error":{"type":"FreeUsageLimitError","message":"Free usage limit reached. Free models work in OpenCode (https://opencode.ai); subscribe to OpenCode Go to keep going: https://opencode.ai/go"}}
+    at APIError.generate (D:\AI_CORP\AI-CORP\node_modules\.pnpm\openai@4.104.0_zod@3.22.4\node_modules\openai\error.js:63:20)
+    at OpenAI.makeStatusError (D:\AI_CORP\AI-CORP\node_modules\.pnpm\openai@4.104.0_zod@3.22.4\node_modules\openai\core.js:302:33)
+    at OpenAI.makeRequest (D:\AI_CORP\AI-CORP\node_modules\.pnpm\openai@4.104.0_zod@3.22.4\node_modules\openai\core.js:346:30)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async NineRouterProvider.chat (D:\AI_CORP\AI-CORP\apps\api\dist\modules\llm\nine-router-provider.js:64:34)
+    at async UsageTrackingLLMProvider.chat (D:\AI_CORP\AI-CORP\apps\api\dist\modules\llm\usage-tracking.provider.js:23:24)
+    at async ArchitectActionStrategy.generateDomainModel (D:\AI_CORP\AI-CORP\apps\api\dist\modules\agents\strategies\ArchitectActionStrategy.js:231:24)
+    at async ArchitectActionStrategy.design (D:\AI_CORP\AI-CORP\apps\api\dist\modules\agents\strategies\ArchitectActionStrategy.js:118:29)
+    at async ArchitectAgent.execute (D:\AI_CORP\AI-CORP\apps\api\dist\modules\agents\base.agent.js:106:28)
+    at async AgentOrchestratorService.invokeAgent (D:\AI_CORP\AI-CORP\apps\api\dist\modules\orchestrator\agent-orchestrator.service.js:53:24)
+[95m[Nest] 14680  - [39m11/30/2026, 5:10:49 PM [95m  DEBUG[39m [38;5;3m[ArchitectAgent] [39m[95mAgent ARCHITECT state: ACTING → ERROR (Error during execution: 429 [429]: {"type":"error","error":{"type":"FreeUsageLimitError","message":"Free usage limit reached. Free models work in OpenCode (https://opencode.ai); subscribe to OpenCode Go to keep going: https://opencode.ai/go"}})[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:10:49 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mPublishing event: agent.error (eventId: 593ae6f9-ea45-4717-91fd-1f23936f3689)[39m
+[31m[Nest] 14680  - [39m11/30/2026, 5:10:49 PM [31m  ERROR[39m [38;5;3m[ArchitectAgent] [39m[31mAgent ARCHITECT execution error: 429 [429]: {"type":"error","error":{"type":"FreeUsageLimitError","message":"Free usage limit reached. Free models work in OpenCode (https://opencode.ai); subscribe to OpenCode Go to keep going: https://opencode.ai/go"}}[39m
+Error: 429 [429]: {"type":"error","error":{"type":"FreeUsageLimitError","message":"Free usage limit reached. Free models work in OpenCode (https://opencode.ai); subscribe to OpenCode Go to keep going: https://opencode.ai/go"}}
+    at APIError.generate (D:\AI_CORP\AI-CORP\node_modules\.pnpm\openai@4.104.0_zod@3.22.4\node_modules\openai\error.js:63:20)
+    at OpenAI.makeStatusError (D:\AI_CORP\AI-CORP\node_modules\.pnpm\openai@4.104.0_zod@3.22.4\node_modules\openai\core.js:302:33)
+    at OpenAI.makeRequest (D:\AI_CORP\AI-CORP\node_modules\.pnpm\openai@4.104.0_zod@3.22.4\node_modules\openai\core.js:346:30)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async NineRouterProvider.chat (D:\AI_CORP\AI-CORP\apps\api\dist\modules\llm\nine-router-provider.js:64:34)
+    at async UsageTrackingLLMProvider.chat (D:\AI_CORP\AI-CORP\apps\api\dist\modules\llm\usage-tracking.provider.js:23:24)
+    at async ArchitectActionStrategy.generateDomainModel (D:\AI_CORP\AI-CORP\apps\api\dist\modules\agents\strategies\ArchitectActionStrategy.js:231:24)
+    at async ArchitectActionStrategy.design (D:\AI_CORP\AI-CORP\apps\api\dist\modules\agents\strategies\ArchitectActionStrategy.js:118:29)
+    at async ArchitectAgent.execute (D:\AI_CORP\AI-CORP\apps\api\dist\modules\agents\base.agent.js:106:28)
+    at async AgentOrchestratorService.invokeAgent (D:\AI_CORP\AI-CORP\apps\api\dist\modules\orchestrator\agent-orchestrator.service.js:53:24)
+[95m[Nest] 14680  - [39m11/30/2026, 5:10:49 PM [95m  DEBUG[39m [38;5;3m[ArchitectAgent] [39m[95mAgent ARCHITECT state: ERROR → IDLE (Agent reset after transient error)[39m
+[31m[Nest] 14680  - [39m11/30/2026, 5:10:49 PM [31m  ERROR[39m [38;5;3m[WorkflowEngine] [39m[31mAgent task execution failed for node design: 429 [429]: {"type":"error","error":{"type":"FreeUsageLimitError","message":"Free usage limit reached. Free models work in OpenCode (https://opencode.ai); subscribe to OpenCode Go to keep going: https://opencode.ai/go"}}[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:10:49 PM [32m    LOG[39m [38;5;3m[WorkflowEngine] [39m[32m{"event":"workflow_step","workflowRunId":"a65d2344-3e25-4ebe-8b49-096e634645be","projectId":"d8fafc6f-fea2-4b11-b084-54037cece5b0","nodeId":"design","nodeType":"agent_task","agentRole":"ARCHITECT","status":"failed","durationMs":17835,"error":"429 [429]: {\"type\":\"error\",\"error\":{\"type\":\"FreeUsageLimitError\",\"message\":\"Free usage limit reached. Free models work in OpenCode (https://opencode.ai); subscribe to OpenCode Go to keep going: https://opencode.ai/go\"}}"}[39m
+[33m[Nest] 14680  - [39m11/30/2026, 5:10:49 PM [33m   WARN[39m [38;5;3m[WorkflowEngine] [39m[33mSub-workflow node design failed (attempt 2/4): 429 [429]: {"type":"error","error":{"type":"FreeUsageLimitError","message":"Free usage limit reached. Free models work in OpenCode (https://opencode.ai); subscribe to OpenCode Go to keep going: https://opencode.ai/go"}}[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:10:51 PM [32m    LOG[39m [38;5;3m[WorkflowEngine] [39m[32mExecuting node design of type agent_task[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:10:51 PM [32m    LOG[39m [38;5;3m[AgentOrchestratorService] [39m[32mInvoking agent [ARCHITECT] for project d8fafc6f-fea2-4b11-b084-54037cece5b0[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:10:51 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mPublishing event: task.assigned (eventId: e8b151f5-96d0-42df-ae07-646d7b5e82ec)[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:10:51 PM [32m    LOG[39m [38;5;3m[NotificationHandler] [39m[32m📝 [NOTIFICATION] Task Assigned: "Design the domain model, class and sequence diagrams, choose design patterns and generate the layered code skeleton." to agent ARCHITECT (Project: d8fafc6f-fea2-4b11-b084-54037cece5b0)[39m
+[95m[Nest] 14680  - [39m11/30/2026, 5:10:51 PM [95m  DEBUG[39m [38;5;3m[MetricsHandler] [39m[95m📈 [METRICS] Tasks Assigned: 6 (Agent: ARCHITECT)[39m
+[95m[Nest] 14680  - [39m11/30/2026, 5:10:51 PM [95m  DEBUG[39m [38;5;3m[ArchitectAgent] [39m[95mAgent ARCHITECT state: IDLE → THINKING (Starting thought process)[39m
+[31m[Nest] 14680  - [39m11/30/2026, 5:10:52 PM [31m  ERROR[39m [38;5;3m[EmbeddingService] [39m[31mFailed to generate embedding: 401 Incorrect API key provided: your_ope*******_key. You can find your API key at https://platform.openai.com/account/api-keys.[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:10:52 PM [32m    LOG[39m [38;5;3m[MemoryService] [39m[32m{"event":"memory_search","agentRole":"ARCHITECT","namespace":"architecture_patterns","query":"{\"projectId\":\"d8fafc6f-fea2-4b11-b084-54037cece5b0","resultCount":0,"threshold":0.7}[39m
+[95m[Nest] 14680  - [39m11/30/2026, 5:10:52 PM [95m  DEBUG[39m [38;5;3m[ArchitectAgent] [39m[95mAgent ARCHITECT state: THINKING → ACTING (Executing action based on thought)[39m
+[95m[Nest] 14680  - [39m11/30/2026, 5:10:52 PM [95m  DEBUG[39m [38;5;3m[NineRouterProvider] [39m[95mSending chat request to 9Router: model=oc/deepseek-v4.1-flash-free, messageCount=2[39m
+[33m[Nest] 14680  - [39m11/30/2026, 5:10:54 PM [33m   WARN[39m [38;5;3m[NineRouterProvider] [39m[33mRetryable error on attempt 1: 429 [429]: {"type":"error","error":{"type":"FreeUsageLimitError","message":"Free usage limit reached. Free models work in OpenCode (https://opencode.ai); subscribe to OpenCode Go to keep going: https://opencode.ai/go"}}[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:10:54 PM [32m    LOG[39m [38;5;3m[NineRouterProvider] [39m[32mRetry attempt 1/3 after 1000ms[39m
+[95m[Nest] 14680  - [39m11/30/2026, 5:10:55 PM [95m  DEBUG[39m [38;5;3m[NineRouterProvider] [39m[95mSending chat request to 9Router: model=oc/deepseek-v4.1-flash-free, messageCount=2[39m
+[33m[Nest] 14680  - [39m11/30/2026, 5:10:58 PM [33m   WARN[39m [38;5;3m[NineRouterProvider] [39m[33mRetryable error on attempt 2: 429 [429]: {"type":"error","error":{"type":"FreeUsageLimitError","message":"Free usage limit reached. Free models work in OpenCode (https://opencode.ai); subscribe to OpenCode Go to keep going: https://opencode.ai/go"}}[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:10:58 PM [32m    LOG[39m [38;5;3m[NineRouterProvider] [39m[32mRetry attempt 2/3 after 2000ms[39m
+[95m[Nest] 14680  - [39m11/30/2026, 5:11:00 PM [95m  DEBUG[39m [38;5;3m[NineRouterProvider] [39m[95mSending chat request to 9Router: model=oc/deepseek-v4.1-flash-free, messageCount=2[39m
+[33m[Nest] 14680  - [39m11/30/2026, 5:11:02 PM [33m   WARN[39m [38;5;3m[NineRouterProvider] [39m[33mRetryable error on attempt 3: 429 [429]: {"type":"error","error":{"type":"FreeUsageLimitError","message":"Free usage limit reached. Free models work in OpenCode (https://opencode.ai); subscribe to OpenCode Go to keep going: https://opencode.ai/go"}}[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:11:02 PM [32m    LOG[39m [38;5;3m[NineRouterProvider] [39m[32mRetry attempt 3/3 after 4000ms[39m
+[95m[Nest] 14680  - [39m11/30/2026, 5:11:06 PM [95m  DEBUG[39m [38;5;3m[NineRouterProvider] [39m[95mSending chat request to 9Router: model=oc/deepseek-v4.1-flash-free, messageCount=2[39m
+[31m[Nest] 14680  - [39m11/30/2026, 5:11:08 PM [31m  ERROR[39m [38;5;3m[NineRouterProvider] [39m[31mFailed to call 9Router after 4 attempts: 429 [429]: {"type":"error","error":{"type":"FreeUsageLimitError","message":"Free usage limit reached. Free models work in OpenCode (https://opencode.ai); subscribe to OpenCode Go to keep going: https://opencode.ai/go"}}[39m
+Error: 429 [429]: {"type":"error","error":{"type":"FreeUsageLimitError","message":"Free usage limit reached. Free models work in OpenCode (https://opencode.ai); subscribe to OpenCode Go to keep going: https://opencode.ai/go"}}
+    at APIError.generate (D:\AI_CORP\AI-CORP\node_modules\.pnpm\openai@4.104.0_zod@3.22.4\node_modules\openai\error.js:63:20)
+    at OpenAI.makeStatusError (D:\AI_CORP\AI-CORP\node_modules\.pnpm\openai@4.104.0_zod@3.22.4\node_modules\openai\core.js:302:33)
+    at OpenAI.makeRequest (D:\AI_CORP\AI-CORP\node_modules\.pnpm\openai@4.104.0_zod@3.22.4\node_modules\openai\core.js:346:30)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async NineRouterProvider.chat (D:\AI_CORP\AI-CORP\apps\api\dist\modules\llm\nine-router-provider.js:64:34)
+    at async UsageTrackingLLMProvider.chat (D:\AI_CORP\AI-CORP\apps\api\dist\modules\llm\usage-tracking.provider.js:23:24)
+    at async ArchitectActionStrategy.generateDomainModel (D:\AI_CORP\AI-CORP\apps\api\dist\modules\agents\strategies\ArchitectActionStrategy.js:231:24)
+    at async ArchitectActionStrategy.design (D:\AI_CORP\AI-CORP\apps\api\dist\modules\agents\strategies\ArchitectActionStrategy.js:118:29)
+    at async ArchitectAgent.execute (D:\AI_CORP\AI-CORP\apps\api\dist\modules\agents\base.agent.js:106:28)
+    at async AgentOrchestratorService.invokeAgent (D:\AI_CORP\AI-CORP\apps\api\dist\modules\orchestrator\agent-orchestrator.service.js:53:24)
+[95m[Nest] 14680  - [39m11/30/2026, 5:11:08 PM [95m  DEBUG[39m [38;5;3m[ArchitectAgent] [39m[95mAgent ARCHITECT state: ACTING → ERROR (Error during execution: 429 [429]: {"type":"error","error":{"type":"FreeUsageLimitError","message":"Free usage limit reached. Free models work in OpenCode (https://opencode.ai); subscribe to OpenCode Go to keep going: https://opencode.ai/go"}})[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:11:08 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mPublishing event: agent.error (eventId: ff522b27-0e45-46f9-84d4-af07977c08c8)[39m
+[31m[Nest] 14680  - [39m11/30/2026, 5:11:08 PM [31m  ERROR[39m [38;5;3m[ArchitectAgent] [39m[31mAgent ARCHITECT execution error: 429 [429]: {"type":"error","error":{"type":"FreeUsageLimitError","message":"Free usage limit reached. Free models work in OpenCode (https://opencode.ai); subscribe to OpenCode Go to keep going: https://opencode.ai/go"}}[39m
+Error: 429 [429]: {"type":"error","error":{"type":"FreeUsageLimitError","message":"Free usage limit reached. Free models work in OpenCode (https://opencode.ai); subscribe to OpenCode Go to keep going: https://opencode.ai/go"}}
+    at APIError.generate (D:\AI_CORP\AI-CORP\node_modules\.pnpm\openai@4.104.0_zod@3.22.4\node_modules\openai\error.js:63:20)
+    at OpenAI.makeStatusError (D:\AI_CORP\AI-CORP\node_modules\.pnpm\openai@4.104.0_zod@3.22.4\node_modules\openai\core.js:302:33)
+    at OpenAI.makeRequest (D:\AI_CORP\AI-CORP\node_modules\.pnpm\openai@4.104.0_zod@3.22.4\node_modules\openai\core.js:346:30)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async NineRouterProvider.chat (D:\AI_CORP\AI-CORP\apps\api\dist\modules\llm\nine-router-provider.js:64:34)
+    at async UsageTrackingLLMProvider.chat (D:\AI_CORP\AI-CORP\apps\api\dist\modules\llm\usage-tracking.provider.js:23:24)
+    at async ArchitectActionStrategy.generateDomainModel (D:\AI_CORP\AI-CORP\apps\api\dist\modules\agents\strategies\ArchitectActionStrategy.js:231:24)
+    at async ArchitectActionStrategy.design (D:\AI_CORP\AI-CORP\apps\api\dist\modules\agents\strategies\ArchitectActionStrategy.js:118:29)
+    at async ArchitectAgent.execute (D:\AI_CORP\AI-CORP\apps\api\dist\modules\agents\base.agent.js:106:28)
+    at async AgentOrchestratorService.invokeAgent (D:\AI_CORP\AI-CORP\apps\api\dist\modules\orchestrator\agent-orchestrator.service.js:53:24)
+[95m[Nest] 14680  - [39m11/30/2026, 5:11:08 PM [95m  DEBUG[39m [38;5;3m[ArchitectAgent] [39m[95mAgent ARCHITECT state: ERROR → IDLE (Agent reset after transient error)[39m
+[31m[Nest] 14680  - [39m11/30/2026, 5:11:08 PM [31m  ERROR[39m [38;5;3m[WorkflowEngine] [39m[31mAgent task execution failed for node design: 429 [429]: {"type":"error","error":{"type":"FreeUsageLimitError","message":"Free usage limit reached. Free models work in OpenCode (https://opencode.ai); subscribe to OpenCode Go to keep going: https://opencode.ai/go"}}[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:11:08 PM [32m    LOG[39m [38;5;3m[WorkflowEngine] [39m[32m{"event":"workflow_step","workflowRunId":"a65d2344-3e25-4ebe-8b49-096e634645be","projectId":"d8fafc6f-fea2-4b11-b084-54037cece5b0","nodeId":"design","nodeType":"agent_task","agentRole":"ARCHITECT","status":"failed","durationMs":16989,"error":"429 [429]: {\"type\":\"error\",\"error\":{\"type\":\"FreeUsageLimitError\",\"message\":\"Free usage limit reached. Free models work in OpenCode (https://opencode.ai); subscribe to OpenCode Go to keep going: https://opencode.ai/go\"}}"}[39m
+[33m[Nest] 14680  - [39m11/30/2026, 5:11:08 PM [33m   WARN[39m [38;5;3m[WorkflowEngine] [39m[33mSub-workflow node design failed (attempt 3/4): 429 [429]: {"type":"error","error":{"type":"FreeUsageLimitError","message":"Free usage limit reached. Free models work in OpenCode (https://opencode.ai); subscribe to OpenCode Go to keep going: https://opencode.ai/go"}}[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:11:12 PM [32m    LOG[39m [38;5;3m[WorkflowEngine] [39m[32mExecuting node design of type agent_task[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:11:12 PM [32m    LOG[39m [38;5;3m[AgentOrchestratorService] [39m[32mInvoking agent [ARCHITECT] for project d8fafc6f-fea2-4b11-b084-54037cece5b0[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:11:12 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mPublishing event: task.assigned (eventId: 16b359e0-07e7-4853-9389-697edceb11c6)[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:11:12 PM [32m    LOG[39m [38;5;3m[NotificationHandler] [39m[32m📝 [NOTIFICATION] Task Assigned: "Design the domain model, class and sequence diagrams, choose design patterns and generate the layered code skeleton." to agent ARCHITECT (Project: d8fafc6f-fea2-4b11-b084-54037cece5b0)[39m
+[95m[Nest] 14680  - [39m11/30/2026, 5:11:12 PM [95m  DEBUG[39m [38;5;3m[MetricsHandler] [39m[95m📈 [METRICS] Tasks Assigned: 7 (Agent: ARCHITECT)[39m
+[95m[Nest] 14680  - [39m11/30/2026, 5:11:12 PM [95m  DEBUG[39m [38;5;3m[ArchitectAgent] [39m[95mAgent ARCHITECT state: IDLE → THINKING (Starting thought process)[39m
+[31m[Nest] 14680  - [39m11/30/2026, 5:11:13 PM [31m  ERROR[39m [38;5;3m[EmbeddingService] [39m[31mFailed to generate embedding: 401 Incorrect API key provided: your_ope*******_key. You can find your API key at https://platform.openai.com/account/api-keys.[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:11:13 PM [32m    LOG[39m [38;5;3m[MemoryService] [39m[32m{"event":"memory_search","agentRole":"ARCHITECT","namespace":"architecture_patterns","query":"{\"projectId\":\"d8fafc6f-fea2-4b11-b084-54037cece5b0","resultCount":0,"threshold":0.7}[39m
+[95m[Nest] 14680  - [39m11/30/2026, 5:11:13 PM [95m  DEBUG[39m [38;5;3m[ArchitectAgent] [39m[95mAgent ARCHITECT state: THINKING → ACTING (Executing action based on thought)[39m
+[95m[Nest] 14680  - [39m11/30/2026, 5:11:13 PM [95m  DEBUG[39m [38;5;3m[NineRouterProvider] [39m[95mSending chat request to 9Router: model=oc/deepseek-v4.1-flash-free, messageCount=2[39m
+[33m[Nest] 14680  - [39m11/30/2026, 5:11:15 PM [33m   WARN[39m [38;5;3m[NineRouterProvider] [39m[33mRetryable error on attempt 1: 429 [429]: {"type":"error","error":{"type":"FreeUsageLimitError","message":"Free usage limit reached. Free models work in OpenCode (https://opencode.ai); subscribe to OpenCode Go to keep going: https://opencode.ai/go"}}[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:11:15 PM [32m    LOG[39m [38;5;3m[NineRouterProvider] [39m[32mRetry attempt 1/3 after 1000ms[39m
+[95m[Nest] 14680  - [39m11/30/2026, 5:11:16 PM [95m  DEBUG[39m [38;5;3m[NineRouterProvider] [39m[95mSending chat request to 9Router: model=oc/deepseek-v4.1-flash-free, messageCount=2[39m
+[33m[Nest] 14680  - [39m11/30/2026, 5:11:19 PM [33m   WARN[39m [38;5;3m[NineRouterProvider] [39m[33mRetryable error on attempt 2: 429 [429]: {"type":"error","error":{"type":"FreeUsageLimitError","message":"Free usage limit reached. Free models work in OpenCode (https://opencode.ai); subscribe to OpenCode Go to keep going: https://opencode.ai/go"}}[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:11:19 PM [32m    LOG[39m [38;5;3m[NineRouterProvider] [39m[32mRetry attempt 2/3 after 2000ms[39m
+[95m[Nest] 14680  - [39m11/30/2026, 5:11:21 PM [95m  DEBUG[39m [38;5;3m[NineRouterProvider] [39m[95mSending chat request to 9Router: model=oc/deepseek-v4.1-flash-free, messageCount=2[39m
+[33m[Nest] 14680  - [39m11/30/2026, 5:11:23 PM [33m   WARN[39m [38;5;3m[NineRouterProvider] [39m[33mRetryable error on attempt 3: 429 [429]: {"type":"error","error":{"type":"FreeUsageLimitError","message":"Free usage limit reached. Free models work in OpenCode (https://opencode.ai); subscribe to OpenCode Go to keep going: https://opencode.ai/go"}}[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:11:23 PM [32m    LOG[39m [38;5;3m[NineRouterProvider] [39m[32mRetry attempt 3/3 after 4000ms[39m
+[95m[Nest] 14680  - [39m11/30/2026, 5:11:27 PM [95m  DEBUG[39m [38;5;3m[NineRouterProvider] [39m[95mSending chat request to 9Router: model=oc/deepseek-v4.1-flash-free, messageCount=2[39m
+[31m[Nest] 14680  - [39m11/30/2026, 5:11:29 PM [31m  ERROR[39m [38;5;3m[NineRouterProvider] [39m[31mFailed to call 9Router after 4 attempts: 429 [429]: {"type":"error","error":{"type":"FreeUsageLimitError","message":"Free usage limit reached. Free models work in OpenCode (https://opencode.ai); subscribe to OpenCode Go to keep going: https://opencode.ai/go"}}[39m
+Error: 429 [429]: {"type":"error","error":{"type":"FreeUsageLimitError","message":"Free usage limit reached. Free models work in OpenCode (https://opencode.ai); subscribe to OpenCode Go to keep going: https://opencode.ai/go"}}
+    at APIError.generate (D:\AI_CORP\AI-CORP\node_modules\.pnpm\openai@4.104.0_zod@3.22.4\node_modules\openai\error.js:63:20)
+    at OpenAI.makeStatusError (D:\AI_CORP\AI-CORP\node_modules\.pnpm\openai@4.104.0_zod@3.22.4\node_modules\openai\core.js:302:33)
+    at OpenAI.makeRequest (D:\AI_CORP\AI-CORP\node_modules\.pnpm\openai@4.104.0_zod@3.22.4\node_modules\openai\core.js:346:30)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async NineRouterProvider.chat (D:\AI_CORP\AI-CORP\apps\api\dist\modules\llm\nine-router-provider.js:64:34)
+    at async UsageTrackingLLMProvider.chat (D:\AI_CORP\AI-CORP\apps\api\dist\modules\llm\usage-tracking.provider.js:23:24)
+    at async ArchitectActionStrategy.generateDomainModel (D:\AI_CORP\AI-CORP\apps\api\dist\modules\agents\strategies\ArchitectActionStrategy.js:231:24)
+    at async ArchitectActionStrategy.design (D:\AI_CORP\AI-CORP\apps\api\dist\modules\agents\strategies\ArchitectActionStrategy.js:118:29)
+    at async ArchitectAgent.execute (D:\AI_CORP\AI-CORP\apps\api\dist\modules\agents\base.agent.js:106:28)
+    at async AgentOrchestratorService.invokeAgent (D:\AI_CORP\AI-CORP\apps\api\dist\modules\orchestrator\agent-orchestrator.service.js:53:24)
+[95m[Nest] 14680  - [39m11/30/2026, 5:11:29 PM [95m  DEBUG[39m [38;5;3m[ArchitectAgent] [39m[95mAgent ARCHITECT state: ACTING → ERROR (Error during execution: 429 [429]: {"type":"error","error":{"type":"FreeUsageLimitError","message":"Free usage limit reached. Free models work in OpenCode (https://opencode.ai); subscribe to OpenCode Go to keep going: https://opencode.ai/go"}})[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:11:29 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mPublishing event: agent.error (eventId: c4fba34e-720b-417b-8d08-e6191dd9cab8)[39m
+[31m[Nest] 14680  - [39m11/30/2026, 5:11:29 PM [31m  ERROR[39m [38;5;3m[ArchitectAgent] [39m[31mAgent ARCHITECT execution error: 429 [429]: {"type":"error","error":{"type":"FreeUsageLimitError","message":"Free usage limit reached. Free models work in OpenCode (https://opencode.ai); subscribe to OpenCode Go to keep going: https://opencode.ai/go"}}[39m
+Error: 429 [429]: {"type":"error","error":{"type":"FreeUsageLimitError","message":"Free usage limit reached. Free models work in OpenCode (https://opencode.ai); subscribe to OpenCode Go to keep going: https://opencode.ai/go"}}
+    at APIError.generate (D:\AI_CORP\AI-CORP\node_modules\.pnpm\openai@4.104.0_zod@3.22.4\node_modules\openai\error.js:63:20)
+    at OpenAI.makeStatusError (D:\AI_CORP\AI-CORP\node_modules\.pnpm\openai@4.104.0_zod@3.22.4\node_modules\openai\core.js:302:33)
+    at OpenAI.makeRequest (D:\AI_CORP\AI-CORP\node_modules\.pnpm\openai@4.104.0_zod@3.22.4\node_modules\openai\core.js:346:30)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async NineRouterProvider.chat (D:\AI_CORP\AI-CORP\apps\api\dist\modules\llm\nine-router-provider.js:64:34)
+    at async UsageTrackingLLMProvider.chat (D:\AI_CORP\AI-CORP\apps\api\dist\modules\llm\usage-tracking.provider.js:23:24)
+    at async ArchitectActionStrategy.generateDomainModel (D:\AI_CORP\AI-CORP\apps\api\dist\modules\agents\strategies\ArchitectActionStrategy.js:231:24)
+    at async ArchitectActionStrategy.design (D:\AI_CORP\AI-CORP\apps\api\dist\modules\agents\strategies\ArchitectActionStrategy.js:118:29)
+    at async ArchitectAgent.execute (D:\AI_CORP\AI-CORP\apps\api\dist\modules\agents\base.agent.js:106:28)
+    at async AgentOrchestratorService.invokeAgent (D:\AI_CORP\AI-CORP\apps\api\dist\modules\orchestrator\agent-orchestrator.service.js:53:24)
+[95m[Nest] 14680  - [39m11/30/2026, 5:11:29 PM [95m  DEBUG[39m [38;5;3m[ArchitectAgent] [39m[95mAgent ARCHITECT state: ERROR → IDLE (Agent reset after transient error)[39m
+[31m[Nest] 14680  - [39m11/30/2026, 5:11:29 PM [31m  ERROR[39m [38;5;3m[WorkflowEngine] [39m[31mAgent task execution failed for node design: 429 [429]: {"type":"error","error":{"type":"FreeUsageLimitError","message":"Free usage limit reached. Free models work in OpenCode (https://opencode.ai); subscribe to OpenCode Go to keep going: https://opencode.ai/go"}}[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:11:29 PM [32m    LOG[39m [38;5;3m[WorkflowEngine] [39m[32m{"event":"workflow_step","workflowRunId":"a65d2344-3e25-4ebe-8b49-096e634645be","projectId":"d8fafc6f-fea2-4b11-b084-54037cece5b0","nodeId":"design","nodeType":"agent_task","agentRole":"ARCHITECT","status":"failed","durationMs":16896,"error":"429 [429]: {\"type\":\"error\",\"error\":{\"type\":\"FreeUsageLimitError\",\"message\":\"Free usage limit reached. Free models work in OpenCode (https://opencode.ai); subscribe to OpenCode Go to keep going: https://opencode.ai/go\"}}"}[39m
+[33m[Nest] 14680  - [39m11/30/2026, 5:11:29 PM [33m   WARN[39m [38;5;3m[WorkflowEngine] [39m[33mSub-workflow node design failed (attempt 4/4): 429 [429]: {"type":"error","error":{"type":"FreeUsageLimitError","message":"Free usage limit reached. Free models work in OpenCode (https://opencode.ai); subscribe to OpenCode Go to keep going: https://opencode.ai/go"}}[39m
+[31m[Nest] 14680  - [39m11/30/2026, 5:11:29 PM [31m  ERROR[39m [38;5;3m[WorkflowEngine] [39m[31mSub-workflow run a65d2344-3e25-4ebe-8b49-096e634645be failed: 429 [429]: {"type":"error","error":{"type":"FreeUsageLimitError","message":"Free usage limit reached. Free models work in OpenCode (https://opencode.ai); subscribe to OpenCode Go to keep going: https://opencode.ai/go"}}[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:11:29 PM [32m    LOG[39m [38;5;3m[WorkflowEngine] [39m[32m{"event":"workflow_step","workflowRunId":"9352e8d6-98a0-4fb8-a1d2-a17541b4ee1e","projectId":"d8fafc6f-fea2-4b11-b084-54037cece5b0","nodeId":"analysis_design","nodeType":"sub_workflow","status":"failed","durationMs":99772,"error":"Sub-workflow ooad-analysis-design failed: 429 [429]: {\"type\":\"error\",\"error\":{\"type\":\"FreeUsageLimitError\",\"message\":\"Free usage limit reached. Free models work in OpenCode (https://opencode.ai); subscribe to OpenCode Go to keep going: https://opencode.ai/go\"}}"}[39m
+[31m[Nest] 14680  - [39m11/30/2026, 5:11:29 PM [31m  ERROR[39m [38;5;3m[WorkflowEngine] [39m[31mNode analysis_design execution failed (attempt 1/1): Sub-workflow ooad-analysis-design failed: 429 [429]: {"type":"error","error":{"type":"FreeUsageLimitError","message":"Free usage limit reached. Free models work in OpenCode (https://opencode.ai); subscribe to OpenCode Go to keep going: https://opencode.ai/go"}}[39m
+[31m[Nest] 14680  - [39m11/30/2026, 5:11:29 PM [31m  ERROR[39m [38;5;3m[WorkflowEngine] [39m[31mNode analysis_design failed after 1 attempts[39m
+[31m[Nest] 14680  - [39m11/30/2026, 5:11:29 PM [31m  ERROR[39m [38;5;3m[WorkflowEngine] [39m[31mFailed to transition run 9352e8d6-98a0-4fb8-a1d2-a17541b4ee1e: Node 'analysis_design' failed and has no onFail edge[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:11:29 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mPublishing event: workflow.failed (eventId: d2637f31-992d-4146-8f95-001e44053195)[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:11:29 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mPublishing event: agent.anomaly (eventId: a96c3383-7a31-4081-b6d4-ee410817bc74)[39m
+[33m[Nest] 14680  - [39m11/30/2026, 5:11:29 PM [33m   WARN[39m [38;5;3m[AgentAnomalyMonitor] [39m[33mAgent anomaly: ARCHITECT failed its last 4 steps in a row[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:11:29 PM [32m    LOG[39m [38;5;3m[WorkflowEngine] [39m[32mWorkflow job 9352e8d6-98a0-4fb8-a1d2-a17541b4ee1e-analysis_design completed successfully[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:11:30 PM [32m    LOG[39m [38;5;3m[PrismaProjectRepository] [39m[32mCreated project 5020353d-7204-422e-a01d-14d836d7cbd7[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:11:30 PM [32m    LOG[39m [38;5;3m[ProjectApplicationService] [39m[32mCreated project 5020353d-7204-422e-a01d-14d836d7cbd7[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:11:30 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mPublishing event: project.created (eventId: eebb8616-b821-43eb-93f4-2b1fda453311)[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:11:30 PM [32m    LOG[39m [38;5;3m[NotificationHandler] [39m[32m📊 [NOTIFICATION] Project Created: "Shop 2" (ID: 5020353d-7204-422e-a01d-14d836d7cbd7) by user a6616782-f362-4481-a86d-94deeef7d82b[39m
+[95m[Nest] 14680  - [39m11/30/2026, 5:11:30 PM [95m  DEBUG[39m [38;5;3m[MetricsHandler] [39m[95m📈 [METRICS] Projects Created: 2[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:11:30 PM [32m    LOG[39m [38;5;3m[WorkflowEngine] [39m[32mRegistered workflow definition: ooad-analysis-design@1.0.0+8015ac27[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:11:30 PM [32m    LOG[39m [38;5;3m[WorkflowEngine] [39m[32mRegistered workflow definition: ooad-build-verify@1.0.0+5d9c7296[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:11:30 PM [32m    LOG[39m [38;5;3m[WorkflowEngine] [39m[32mRegistered workflow definition: ooad-software-project@1.0.0+91e42196[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:11:30 PM [32m    LOG[39m [38;5;3m[WorkflowEngine] [39m[32mStarted workflow run 3e32de1e-8e05-4a3d-9091-28b51a93589d for project 5020353d-7204-422e-a01d-14d836d7cbd7[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:11:30 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mPublishing event: workflow.started (eventId: 44f4ab8f-1831-4d8f-8930-c181cb003ffa)[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:11:30 PM [32m    LOG[39m [38;5;3m[NotificationHandler] [39m[32m🚀 [NOTIFICATION] Workflow Started: ooad-software-project (Run ID: 3e32de1e-8e05-4a3d-9091-28b51a93589d, Project: 5020353d-7204-422e-a01d-14d836d7cbd7)[39m
+[95m[Nest] 14680  - [39m11/30/2026, 5:11:30 PM [95m  DEBUG[39m [38;5;3m[MetricsHandler] [39m[95m📈 [METRICS] Workflows Started: 2[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:11:30 PM [32m    LOG[39m [38;5;3m[ProjectApplicationService] [39m[32mStarted workflow ooad-software-project@1.0.0+91e42196 for project 5020353d-7204-422e-a01d-14d836d7cbd7[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:11:30 PM [32m    LOG[39m [38;5;3m[WorkflowEngine] [39m[32mProcessing workflow node: run=3e32de1e-8e05-4a3d-9091-28b51a93589d, node=start[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:11:30 PM [32m    LOG[39m [38;5;3m[WorkflowEngine] [39m[32mExecuting node start of type agent_task[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:11:30 PM [32m    LOG[39m [38;5;3m[AgentOrchestratorService] [39m[32mInvoking agent [CEO] for project 5020353d-7204-422e-a01d-14d836d7cbd7[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:11:30 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mPublishing event: task.assigned (eventId: ad305b10-b82a-4c46-9b0c-356d7ef79e33)[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:11:30 PM [32m    LOG[39m [38;5;3m[NotificationHandler] [39m[32m📝 [NOTIFICATION] Task Assigned: "Analyze the project goal and create a high-level milestone plan. Define 2-4 major milestones with clear deliverables." to agent CEO (Project: 5020353d-7204-422e-a01d-14d836d7cbd7)[39m
+[95m[Nest] 14680  - [39m11/30/2026, 5:11:30 PM [95m  DEBUG[39m [38;5;3m[MetricsHandler] [39m[95m📈 [METRICS] Tasks Assigned: 8 (Agent: CEO)[39m
+[95m[Nest] 14680  - [39m11/30/2026, 5:11:30 PM [95m  DEBUG[39m [38;5;3m[CeoAgent] [39m[95mAgent CEO state: IDLE → THINKING (Starting thought process)[39m
+[31m[Nest] 14680  - [39m11/30/2026, 5:11:30 PM [31m  ERROR[39m [38;5;3m[EmbeddingService] [39m[31mFailed to generate embedding: 401 Incorrect API key provided: your_ope*******_key. You can find your API key at https://platform.openai.com/account/api-keys.[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:11:30 PM [32m    LOG[39m [38;5;3m[MemoryService] [39m[32m{"event":"memory_search","agentRole":"CEO","namespace":"strategy","query":"Build an online shop where customers order, cancel","resultCount":0,"threshold":0.7}[39m
+[95m[Nest] 14680  - [39m11/30/2026, 5:11:30 PM [95m  DEBUG[39m [38;5;3m[CeoAgent] [39m[95mAgent CEO state: THINKING → ACTING (Executing action based on thought)[39m
+[95m[Nest] 14680  - [39m11/30/2026, 5:11:30 PM [95m  DEBUG[39m [38;5;3m[NineRouterProvider] [39m[95mSending chat request to 9Router: model=oc/nemotron-3.5-lightning-free, messageCount=2[39m
+[95m[Nest] 14680  - [39m11/30/2026, 5:11:33 PM [95m  DEBUG[39m [38;5;3m[NineRouterProvider] [39m[95mReceived response from 9Router: actual_model=nemotron-3.5-lightning-free, usage={"prompt_tokens":1209,"completion_tokens":285,"total_tokens":1494,"prompt_tokens_details":{"cached_tokens":0},"completion_tokens_details":{"reasoning_tokens":105},"cost":0,"opencode":{"billing_source":"free","list_cost":0,"tokens":{"input":1209,"output":285,"reasoning":105,"cache_read":0,"cache_write_5m":0,"cache_write_1h":0}}}[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:11:33 PM [32m    LOG[39m [38;5;3m[NineRouterProvider] [39m[32mChat completed: model=nemotron-3.5-lightning-free, provider=9Router, tokens=1494, rtkSaved=undefined[39m
+[95m[Nest] 14680  - [39m11/30/2026, 5:11:33 PM [95m  DEBUG[39m [38;5;3m[ApiUsageService] [39m[95mLogged API usage for CEO: 1494 tokens, Cost: $0.000000[39m
+[31m[Nest] 14680  - [39m11/30/2026, 5:11:33 PM [31m  ERROR[39m [38;5;3m[EmbeddingService] [39m[31mFailed to generate embedding: 401 Incorrect API key provided: your_ope*******_key. You can find your API key at https://platform.openai.com/account/api-keys.[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:11:33 PM [32m    LOG[39m [38;5;3m[MemoryService] [39m[32m{"event":"memory_save","agentRole":"CEO","namespace":"strategy","importance":8,"contentLength":87,"embeddingTimeMs":158,"memoryId":"723461f8-a08e-4e31-8668-9779eb63a317"}[39m
+[95m[Nest] 14680  - [39m11/30/2026, 5:11:33 PM [95m  DEBUG[39m [38;5;3m[CeoAgent] [39m[95mAgent CEO state: ACTING → COMPLETED (Task completed successfully)[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:11:33 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mPublishing event: task.completed (eventId: c1d6331f-63f3-40de-8989-0522c20ca9ee)[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:11:33 PM [32m    LOG[39m [38;5;3m[NotificationHandler] [39m[32m✅ [NOTIFICATION] Task Completed: "Analyze the project goal and create a high-level milestone plan. Define 2-4 major milestones with clear deliverables." by CEO (Project: 5020353d-7204-422e-a01d-14d836d7cbd7) in 3166ms[39m
+[95m[Nest] 14680  - [39m11/30/2026, 5:11:33 PM [95m  DEBUG[39m [38;5;3m[MetricsHandler] [39m[95m📈 [METRICS] Tasks Completed: 3 | Avg Execution: 7092ms[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:11:33 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mPublishing event: agent.task.completed (eventId: 1ef3a22f-e5a2-4a22-a685-dc2ac74d7a5d)[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:11:33 PM [32m    LOG[39m [38;5;3m[AgentCompletedTaskHandler] [39m[32mAgent CEO completed task start for project 5020353d-7204-422e-a01d-14d836d7cbd7[39m
+[95m[Nest] 14680  - [39m11/30/2026, 5:11:33 PM [95m  DEBUG[39m [38;5;3m[NotificationHandler] [39m[95mNo notification logic for event type: agent.task.completed[39m
+[95m[Nest] 14680  - [39m11/30/2026, 5:11:33 PM [95m  DEBUG[39m [38;5;3m[MetricsHandler] [39m[95mNo metrics tracking for event type: agent.task.completed[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:11:33 PM [32m    LOG[39m [38;5;3m[AgentCompletedTaskHandler] [39m[32mAgent task completion event sent to project 5020353d-7204-422e-a01d-14d836d7cbd7[39m
+[95m[Nest] 14680  - [39m11/30/2026, 5:11:33 PM [95m  DEBUG[39m [38;5;3m[CeoAgent] [39m[95mAgent CEO state: COMPLETED → IDLE (Agent ready for next task)[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:11:33 PM [32m    LOG[39m [38;5;3m[WorkflowEngine] [39m[32mCreated milestones from CEO output for project 5020353d-7204-422e-a01d-14d836d7cbd7[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:11:33 PM [32m    LOG[39m [38;5;3m[WorkflowEngine] [39m[32m{"event":"workflow_step","workflowRunId":"3e32de1e-8e05-4a3d-9091-28b51a93589d","projectId":"5020353d-7204-422e-a01d-14d836d7cbd7","nodeId":"start","nodeType":"agent_task","agentRole":"CEO","status":"completed","durationMs":3199}[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:11:33 PM [32m    LOG[39m [38;5;3m[WorkflowEngine] [39m[32mTransitioned run 3e32de1e-8e05-4a3d-9091-28b51a93589d to node analysis_design[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:11:33 PM [32m    LOG[39m [38;5;3m[WorkflowEngine] [39m[32mProcessing workflow node: run=3e32de1e-8e05-4a3d-9091-28b51a93589d, node=analysis_design[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:11:33 PM [32m    LOG[39m [38;5;3m[WorkflowEngine] [39m[32mWorkflow job 3e32de1e-8e05-4a3d-9091-28b51a93589d-start completed successfully[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:11:33 PM [32m    LOG[39m [38;5;3m[WorkflowEngine] [39m[32mExecuting node analysis_design of type sub_workflow[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:11:33 PM [32m    LOG[39m [38;5;3m[WorkflowEngine] [39m[32mSub-workflow ooad-analysis-design@1.0.0+8015ac27 started as run d319abfe-a2c2-446d-93b2-20195efb3471 (node analysis_design of run 3e32de1e-8e05-4a3d-9091-28b51a93589d, depth 1)[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:11:33 PM [32m    LOG[39m [38;5;3m[WorkflowEngine] [39m[32mExecuting node analyze of type agent_task[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:11:33 PM [32m    LOG[39m [38;5;3m[AgentOrchestratorService] [39m[32mInvoking agent [BA] for project 5020353d-7204-422e-a01d-14d836d7cbd7[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:11:33 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mPublishing event: task.assigned (eventId: b500224b-5217-4ba3-8654-f0a0a6cfaa5e)[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:11:33 PM [32m    LOG[39m [38;5;3m[NotificationHandler] [39m[32m📝 [NOTIFICATION] Task Assigned: "Analyze the requirements and produce structured use cases with a use case diagram." to agent BA (Project: 5020353d-7204-422e-a01d-14d836d7cbd7)[39m
+[95m[Nest] 14680  - [39m11/30/2026, 5:11:33 PM [95m  DEBUG[39m [38;5;3m[MetricsHandler] [39m[95m📈 [METRICS] Tasks Assigned: 9 (Agent: BA)[39m
+[95m[Nest] 14680  - [39m11/30/2026, 5:11:33 PM [95m  DEBUG[39m [38;5;3m[BaAgent] [39m[95mAgent BA state: IDLE → THINKING (Starting thought process)[39m
+[31m[Nest] 14680  - [39m11/30/2026, 5:11:33 PM [31m  ERROR[39m [38;5;3m[EmbeddingService] [39m[31mFailed to generate embedding: 401 Incorrect API key provided: your_ope*******_key. You can find your API key at https://platform.openai.com/account/api-keys.[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:11:33 PM [32m    LOG[39m [38;5;3m[MemoryService] [39m[32m{"event":"memory_search","agentRole":"BA","namespace":"requirements_analysis","query":"{\"projectId\":\"5020353d-7204-422e-a01d-14d836d7cbd7","resultCount":0,"threshold":0.7}[39m
+[95m[Nest] 14680  - [39m11/30/2026, 5:11:33 PM [95m  DEBUG[39m [38;5;3m[BaAgent] [39m[95mAgent BA state: THINKING → ACTING (Executing action based on thought)[39m
+[95m[Nest] 14680  - [39m11/30/2026, 5:11:33 PM [95m  DEBUG[39m [38;5;3m[NineRouterProvider] [39m[95mSending chat request to 9Router: model=oc/flint-40b-free, messageCount=2[39m
+[95m[Nest] 14680  - [39m11/30/2026, 5:11:53 PM [95m  DEBUG[39m [38;5;3m[NineRouterProvider] [39m[95mReceived response from 9Router: actual_model=flint-40b-free, usage={"prompt_tokens":1114,"completion_tokens":1300,"total_tokens":2414,"prompt_tokens_details":{"cached_tokens":1024},"cost":0,"opencode":{"billing_source":"free","list_cost":0,"tokens":{"input":90,"output":1300,"reasoning":0,"cache_read":1024,"cache_write_5m":0,"cache_write_1h":0}}}[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:11:53 PM [32m    LOG[39m [38;5;3m[NineRouterProvider] [39m[32mChat completed: model=flint-40b-free, provider=9Router, tokens=2414, rtkSaved=undefined[39m
+[95m[Nest] 14680  - [39m11/30/2026, 5:11:53 PM [95m  DEBUG[39m [38;5;3m[ApiUsageService] [39m[95mLogged API usage for BA: 2414 tokens, Cost: $0.000000[39m
+[31m[Nest] 14680  - [39m11/30/2026, 5:11:53 PM [31m  ERROR[39m [38;5;3m[BAActionStrategy] [39m[31mOOAD Schema validation failed: [
+  {
+    "code": "too_small",
+    "minimum": 5,
+    "type": "array",
+    "inclusive": true,
+    "exact": false,
+    "message": "At least 5 use cases required",
+    "path": [
+      "useCases"
+    ]
+  }
+][39m
+[95m[Nest] 14680  - [39m11/30/2026, 5:11:53 PM [95m  DEBUG[39m [38;5;3m[BaAgent] [39m[95mAgent BA state: ACTING → ERROR (Error during execution: OOAD schema validation failed for UseCaseData: [{"code":"too_small","minimum":5,"type":"array","inclusive":true,"exact":false,"message":"At least 5 use cases required","path":["useCases"]}])[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:11:53 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mPublishing event: agent.error (eventId: aad3b4ff-9832-4232-8e12-8750ac80205e)[39m
+[31m[Nest] 14680  - [39m11/30/2026, 5:11:53 PM [31m  ERROR[39m [38;5;3m[BaAgent] [39m[31mAgent BA execution error: OOAD schema validation failed for UseCaseData: [{"code":"too_small","minimum":5,"type":"array","inclusive":true,"exact":false,"message":"At least 5 use cases required","path":["useCases"]}][39m
+OOADSchemaValidationError: OOAD schema validation failed for UseCaseData: [{"code":"too_small","minimum":5,"type":"array","inclusive":true,"exact":false,"message":"At least 5 use cases required","path":["useCases"]}]
+    at BAActionStrategy.generateUseCases (D:\AI_CORP\AI-CORP\apps\api\dist\modules\agents\strategies\BAActionStrategy.js:168:19)
+    at async BaAgent.execute (D:\AI_CORP\AI-CORP\apps\api\dist\modules\agents\base.agent.js:106:28)
+    at async AgentOrchestratorService.invokeAgent (D:\AI_CORP\AI-CORP\apps\api\dist\modules\orchestrator\agent-orchestrator.service.js:53:24)
+    at async AgentTaskStrategy.execute (D:\AI_CORP\AI-CORP\apps\api\dist\modules\workflow\strategies\agent-task.strategy.js:62:28)
+    at async WorkflowEngine.executeNode (D:\AI_CORP\AI-CORP\apps\api\dist\modules\workflow\workflow.engine.js:629:28)
+    at async SubWorkflowStrategy.executeWithRetry (D:\AI_CORP\AI-CORP\apps\api\dist\modules\workflow\strategies\sub-workflow.strategy.js:152:24)
+    at async SubWorkflowStrategy.runToCompletion (D:\AI_CORP\AI-CORP\apps\api\dist\modules\workflow\strategies\sub-workflow.strategy.js:130:28)
+    at async SubWorkflowStrategy.execute (D:\AI_CORP\AI-CORP\apps\api\dist\modules\workflow\strategies\sub-workflow.strategy.js:86:25)
+    at async WorkflowEngine.executeNode (D:\AI_CORP\AI-CORP\apps\api\dist\modules\workflow\workflow.engine.js:629:28)
+    at async WorkflowEngine.executeNodeJob (D:\AI_CORP\AI-CORP\apps\api\dist\modules\workflow\workflow.engine.js:551:24)
+[95m[Nest] 14680  - [39m11/30/2026, 5:11:53 PM [95m  DEBUG[39m [38;5;3m[BaAgent] [39m[95mAgent BA state: ERROR → IDLE (Agent reset after transient error)[39m
+[31m[Nest] 14680  - [39m11/30/2026, 5:11:53 PM [31m  ERROR[39m [38;5;3m[WorkflowEngine] [39m[31mAgent task execution failed for node analyze: OOAD schema validation failed for UseCaseData: [{"code":"too_small","minimum":5,"type":"array","inclusive":true,"exact":false,"message":"At least 5 use cases required","path":["useCases"]}][39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:11:53 PM [32m    LOG[39m [38;5;3m[WorkflowEngine] [39m[32m{"event":"workflow_step","workflowRunId":"d319abfe-a2c2-446d-93b2-20195efb3471","projectId":"5020353d-7204-422e-a01d-14d836d7cbd7","nodeId":"analyze","nodeType":"agent_task","agentRole":"BA","status":"failed","durationMs":20108,"error":"OOAD schema validation failed for UseCaseData: [{\"code\":\"too_small\",\"minimum\":5,\"type\":\"array\",\"inclusive\":true,\"exact\":false,\"message\":\"At least 5 use cases required\",\"path\":[\"useCases\"]}]"}[39m
+[33m[Nest] 14680  - [39m11/30/2026, 5:11:53 PM [33m   WARN[39m [38;5;3m[WorkflowEngine] [39m[33mSub-workflow node analyze failed (attempt 1/4): OOAD schema validation failed for UseCaseData: [{"code":"too_small","minimum":5,"type":"array","inclusive":true,"exact":false,"message":"At least 5 use cases required","path":["useCases"]}][39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:11:54 PM [32m    LOG[39m [38;5;3m[WorkflowEngine] [39m[32mExecuting node analyze of type agent_task[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:11:54 PM [32m    LOG[39m [38;5;3m[AgentOrchestratorService] [39m[32mInvoking agent [BA] for project 5020353d-7204-422e-a01d-14d836d7cbd7[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:11:54 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mPublishing event: task.assigned (eventId: f4a4ffdd-e8af-43d3-9b8f-c7d81221709f)[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:11:54 PM [32m    LOG[39m [38;5;3m[NotificationHandler] [39m[32m📝 [NOTIFICATION] Task Assigned: "Analyze the requirements and produce structured use cases with a use case diagram." to agent BA (Project: 5020353d-7204-422e-a01d-14d836d7cbd7)[39m
+[95m[Nest] 14680  - [39m11/30/2026, 5:11:54 PM [95m  DEBUG[39m [38;5;3m[MetricsHandler] [39m[95m📈 [METRICS] Tasks Assigned: 10 (Agent: BA)[39m
+[95m[Nest] 14680  - [39m11/30/2026, 5:11:54 PM [95m  DEBUG[39m [38;5;3m[BaAgent] [39m[95mAgent BA state: IDLE → THINKING (Starting thought process)[39m
+[31m[Nest] 14680  - [39m11/30/2026, 5:11:54 PM [31m  ERROR[39m [38;5;3m[EmbeddingService] [39m[31mFailed to generate embedding: 401 Incorrect API key provided: your_ope*******_key. You can find your API key at https://platform.openai.com/account/api-keys.[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:11:54 PM [32m    LOG[39m [38;5;3m[MemoryService] [39m[32m{"event":"memory_search","agentRole":"BA","namespace":"requirements_analysis","query":"{\"projectId\":\"5020353d-7204-422e-a01d-14d836d7cbd7","resultCount":0,"threshold":0.7}[39m
+[95m[Nest] 14680  - [39m11/30/2026, 5:11:54 PM [95m  DEBUG[39m [38;5;3m[BaAgent] [39m[95mAgent BA state: THINKING → ACTING (Executing action based on thought)[39m
+[95m[Nest] 14680  - [39m11/30/2026, 5:11:54 PM [95m  DEBUG[39m [38;5;3m[NineRouterProvider] [39m[95mSending chat request to 9Router: model=oc/flint-40b-free, messageCount=2[39m
+[95m[Nest] 14680  - [39m11/30/2026, 5:11:58 PM [95m  DEBUG[39m [38;5;3m[NineRouterProvider] [39m[95mReceived response from 9Router: actual_model=flint-40b-free, usage={"prompt_tokens":1114,"completion_tokens":280,"total_tokens":1394,"prompt_tokens_details":{},"cost":0,"opencode":{"billing_source":"free","list_cost":0,"tokens":{"input":1114,"output":280,"reasoning":0,"cache_read":0,"cache_write_5m":0,"cache_write_1h":0}}}[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:11:58 PM [32m    LOG[39m [38;5;3m[NineRouterProvider] [39m[32mChat completed: model=flint-40b-free, provider=9Router, tokens=1394, rtkSaved=undefined[39m
+[95m[Nest] 14680  - [39m11/30/2026, 5:11:58 PM [95m  DEBUG[39m [38;5;3m[ApiUsageService] [39m[95mLogged API usage for BA: 1394 tokens, Cost: $0.000000[39m
+[31m[Nest] 14680  - [39m11/30/2026, 5:11:58 PM [31m  ERROR[39m [38;5;3m[BAActionStrategy] [39m[31mOOAD Schema validation failed: [
+  {
+    "code": "too_small",
+    "minimum": 5,
+    "type": "array",
+    "inclusive": true,
+    "exact": false,
+    "message": "At least 5 use cases required",
+    "path": [
+      "useCases"
+    ]
+  },
+  {
+    "validation": "regex",
+    "code": "invalid_string",
+    "message": "Use case ID must follow format UC-XXX",
+    "path": [
+      "useCases",
+      2,
+      "id"
+    ]
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "useCases",
+      2,
+      "name"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "useCases",
+      2,
+      "actor"
+    ],
+    "message": "Required"
+  },
+  {
+    "expected": "'High' | 'Medium' | 'Low'",
+    "received": "undefined",
+    "code": "invalid_type",
+    "path": [
+      "useCases",
+      2,
+      "priority"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "array",
+    "received": "undefined",
+    "path": [
+      "useCases",
+      2,
+      "preConditions"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "array",
+    "received": "undefined",
+    "path": [
+      "useCases",
+      2,
+      "postConditions"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "array",
+    "received": "undefined",
+    "path": [
+      "useCases",
+      2,
+      "mainFlow"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "array",
+    "received": "undefined",
+    "path": [
+      "useCases",
+      2,
+      "alternativeFlows"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "array",
+    "received": "undefined",
+    "path": [
+      "useCases",
+      2,
+      "exceptionFlows"
+    ],
+    "message": "Required"
+  }
+][39m
+[95m[Nest] 14680  - [39m11/30/2026, 5:11:58 PM [95m  DEBUG[39m [38;5;3m[BaAgent] [39m[95mAgent BA state: ACTING → ERROR (Error during execution: OOAD schema validation failed for UseCaseData: [{"code":"too_small","minimum":5,"type":"array","inclusive":true,"exact":false,"message":"At least 5 use cases required","path":["useCases"]},{"validation":"regex","code":"invalid_string","message":"Use case ID must follow format UC-XXX","path":["useCases",2,"id"]},{"code":"invalid_type","expected":"string","received":"undefined","path":["useCases",2,"name"],"message":"Required"},{"code":"invalid_type","expected":"string","received":"undefined","path":["useCases",2,"actor"],"message":"Required"},{"expected":"'High' | 'Medium' | 'Low'","received":"undefined","code":"invalid_type","path":["useCases",2,"priority"],"message":"Required"},{"code":"invalid_type","expected":"array","received":"undefined","path":["useCases",2,"preConditions"],"message":"Required"},{"code":"invalid_type","expected":"array","received":"undefined","path":["useCases",2,"postConditions"],"message":"Required"},{"code":"invalid_type","expected":"array","received":"undefined","path":["useCases",2,"mainFlow"],"message":"Required"},{"code":"invalid_type","expected":"array","received":"undefined","path":["useCases",2,"alternativeFlows"],"message":"Required"},{"code":"invalid_type","expected":"array","received":"undefined","path":["useCases",2,"exceptionFlows"],"message":"Required"}])[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:11:58 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mPublishing event: agent.error (eventId: f1116136-40fa-4702-bcb2-ae597461ea37)[39m
+[31m[Nest] 14680  - [39m11/30/2026, 5:11:58 PM [31m  ERROR[39m [38;5;3m[BaAgent] [39m[31mAgent BA execution error: OOAD schema validation failed for UseCaseData: [{"code":"too_small","minimum":5,"type":"array","inclusive":true,"exact":false,"message":"At least 5 use cases required","path":["useCases"]},{"validation":"regex","code":"invalid_string","message":"Use case ID must follow format UC-XXX","path":["useCases",2,"id"]},{"code":"invalid_type","expected":"string","received":"undefined","path":["useCases",2,"name"],"message":"Required"},{"code":"invalid_type","expected":"string","received":"undefined","path":["useCases",2,"actor"],"message":"Required"},{"expected":"'High' | 'Medium' | 'Low'","received":"undefined","code":"invalid_type","path":["useCases",2,"priority"],"message":"Required"},{"code":"invalid_type","expected":"array","received":"undefined","path":["useCases",2,"preConditions"],"message":"Required"},{"code":"invalid_type","expected":"array","received":"undefined","path":["useCases",2,"postConditions"],"message":"Required"},{"code":"invalid_type","expected":"array","received":"undefined","path":["useCases",2,"mainFlow"],"message":"Required"},{"code":"invalid_type","expected":"array","received":"undefined","path":["useCases",2,"alternativeFlows"],"message":"Required"},{"code":"invalid_type","expected":"array","received":"undefined","path":["useCases",2,"exceptionFlows"],"message":"Required"}][39m
+OOADSchemaValidationError: OOAD schema validation failed for UseCaseData: [{"code":"too_small","minimum":5,"type":"array","inclusive":true,"exact":false,"message":"At least 5 use cases required","path":["useCases"]},{"validation":"regex","code":"invalid_string","message":"Use case ID must follow format UC-XXX","path":["useCases",2,"id"]},{"code":"invalid_type","expected":"string","received":"undefined","path":["useCases",2,"name"],"message":"Required"},{"code":"invalid_type","expected":"string","received":"undefined","path":["useCases",2,"actor"],"message":"Required"},{"expected":"'High' | 'Medium' | 'Low'","received":"undefined","code":"invalid_type","path":["useCases",2,"priority"],"message":"Required"},{"code":"invalid_type","expected":"array","received":"undefined","path":["useCases",2,"preConditions"],"message":"Required"},{"code":"invalid_type","expected":"array","received":"undefined","path":["useCases",2,"postConditions"],"message":"Required"},{"code":"invalid_type","expected":"array","received":"undefined","path":["useCases",2,"mainFlow"],"message":"Required"},{"code":"invalid_type","expected":"array","received":"undefined","path":["useCases",2,"alternativeFlows"],"message":"Required"},{"code":"invalid_type","expected":"array","received":"undefined","path":["useCases",2,"exceptionFlows"],"message":"Required"}]
+    at BAActionStrategy.generateUseCases (D:\AI_CORP\AI-CORP\apps\api\dist\modules\agents\strategies\BAActionStrategy.js:168:19)
+    at async BaAgent.execute (D:\AI_CORP\AI-CORP\apps\api\dist\modules\agents\base.agent.js:106:28)
+    at async AgentOrchestratorService.invokeAgent (D:\AI_CORP\AI-CORP\apps\api\dist\modules\orchestrator\agent-orchestrator.service.js:53:24)
+    at async AgentTaskStrategy.execute (D:\AI_CORP\AI-CORP\apps\api\dist\modules\workflow\strategies\agent-task.strategy.js:62:28)
+    at async WorkflowEngine.executeNode (D:\AI_CORP\AI-CORP\apps\api\dist\modules\workflow\workflow.engine.js:629:28)
+    at async SubWorkflowStrategy.executeWithRetry (D:\AI_CORP\AI-CORP\apps\api\dist\modules\workflow\strategies\sub-workflow.strategy.js:152:24)
+    at async SubWorkflowStrategy.runToCompletion (D:\AI_CORP\AI-CORP\apps\api\dist\modules\workflow\strategies\sub-workflow.strategy.js:130:28)
+    at async SubWorkflowStrategy.execute (D:\AI_CORP\AI-CORP\apps\api\dist\modules\workflow\strategies\sub-workflow.strategy.js:86:25)
+    at async WorkflowEngine.executeNode (D:\AI_CORP\AI-CORP\apps\api\dist\modules\workflow\workflow.engine.js:629:28)
+    at async WorkflowEngine.executeNodeJob (D:\AI_CORP\AI-CORP\apps\api\dist\modules\workflow\workflow.engine.js:551:24)
+[95m[Nest] 14680  - [39m11/30/2026, 5:11:58 PM [95m  DEBUG[39m [38;5;3m[BaAgent] [39m[95mAgent BA state: ERROR → IDLE (Agent reset after transient error)[39m
+[31m[Nest] 14680  - [39m11/30/2026, 5:11:58 PM [31m  ERROR[39m [38;5;3m[WorkflowEngine] [39m[31mAgent task execution failed for node analyze: OOAD schema validation failed for UseCaseData: [{"code":"too_small","minimum":5,"type":"array","inclusive":true,"exact":false,"message":"At least 5 use cases required","path":["useCases"]},{"validation":"regex","code":"invalid_string","message":"Use case ID must follow format UC-XXX","path":["useCases",2,"id"]},{"code":"invalid_type","expected":"string","received":"undefined","path":["useCases",2,"name"],"message":"Required"},{"code":"invalid_type","expected":"string","received":"undefined","path":["useCases",2,"actor"],"message":"Required"},{"expected":"'High' | 'Medium' | 'Low'","received":"undefined","code":"invalid_type","path":["useCases",2,"priority"],"message":"Required"},{"code":"invalid_type","expected":"array","received":"undefined","path":["useCases",2,"preConditions"],"message":"Required"},{"code":"invalid_type","expected":"array","received":"undefined","path":["useCases",2,"postConditions"],"message":"Required"},{"code":"invalid_type","expected":"array","received":"undefined","path":["useCases",2,"mainFlow"],"message":"Required"},{"code":"invalid_type","expected":"array","received":"undefined","path":["useCases",2,"alternativeFlows"],"message":"Required"},{"code":"invalid_type","expected":"array","received":"undefined","path":["useCases",2,"exceptionFlows"],"message":"Required"}][39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:11:58 PM [32m    LOG[39m [38;5;3m[WorkflowEngine] [39m[32m{"event":"workflow_step","workflowRunId":"d319abfe-a2c2-446d-93b2-20195efb3471","projectId":"5020353d-7204-422e-a01d-14d836d7cbd7","nodeId":"analyze","nodeType":"agent_task","agentRole":"BA","status":"failed","durationMs":4194,"error":"OOAD schema validation failed for UseCaseData: [{\"code\":\"too_small\",\"minimum\":5,\"type\":\"array\",\"inclusive\":true,\"exact\":false,\"message\":\"At least 5 use cases required\",\"path\":[\"useCases\"]},{\"validation\":\"regex\",\"code\":\"invalid_string\",\"message\":\"Use case ID must follow format UC-XXX\",\"path\":[\"useCases\",2,\"id\"]},{\"code\":\"invalid_type\",\"expected\":\"string\",\"received\":\"undefined\",\"path\":[\"useCases\",2,\"name\"],\"message\":\"Required\"},{\"code\":\"invalid_type\",\"expected\":\"string\",\"received\":\"undefined\",\"path\":[\"useCases\",2,\"actor\"],\"message\":\"Required\"},{\"expected\":\"'High' | 'Medium' | 'Low'\",\"received\":\"undefined\",\"code\":\"invalid_type\",\"path\":[\"useCases\",2,\"priority\"],\"message\":\"Required\"},{\"code\":\"invalid_type\",\"expected\":\"array\",\"received\":\"undefined\",\"path\":[\"useCases\",2,\"preConditions\"],\"message\":\"Required\"},{\"code\":\"invalid_type\",\"expected\":\"array\",\"received\":\"undefined\",\"path\":[\"useCases\",2,\"postConditions\"],\"message\":\"Required\"},{\"code\":\"invalid_type\",\"expected\":\"array\",\"received\":\"undefined\",\"path\":[\"useCases\",2,\"mainFlow\"],\"message\":\"Required\"},{\"code\":\"invalid_type\",\"expected\":\"array\",\"received\":\"undefined\",\"path\":[\"useCases\",2,\"alternativeFlows\"],\"message\":\"Required\"},{\"code\":\"invalid_type\",\"expected\":\"array\",\"received\":\"undefined\",\"path\":[\"useCases\",2,\"exceptionFlows\"],\"message\":\"Required\"}]"}[39m
+[33m[Nest] 14680  - [39m11/30/2026, 5:11:58 PM [33m   WARN[39m [38;5;3m[WorkflowEngine] [39m[33mSub-workflow node analyze failed (attempt 2/4): OOAD schema validation failed for UseCaseData: [{"code":"too_small","minimum":5,"type":"array","inclusive":true,"exact":false,"message":"At least 5 use cases required","path":["useCases"]},{"validation":"regex","code":"invalid_string","message":"Use case ID must follow format UC-XXX","path":["useCases",2,"id"]},{"code":"invalid_type","expected":"string","received":"undefined","path":["useCases",2,"name"],"message":"Required"},{"code":"invalid_type","expected":"string","received":"undefined","path":["useCases",2,"actor"],"message":"Required"},{"expected":"'High' | 'Medium' | 'Low'","received":"undefined","code":"invalid_type","path":["useCases",2,"priority"],"message":"Required"},{"code":"invalid_type","expected":"array","received":"undefined","path":["useCases",2,"preConditions"],"message":"Required"},{"code":"invalid_type","expected":"array","received":"undefined","path":["useCases",2,"postConditions"],"message":"Required"},{"code":"invalid_type","expected":"array","received":"undefined","path":["useCases",2,"mainFlow"],"message":"Required"},{"code":"invalid_type","expected":"array","received":"undefined","path":["useCases",2,"alternativeFlows"],"message":"Required"},{"code":"invalid_type","expected":"array","received":"undefined","path":["useCases",2,"exceptionFlows"],"message":"Required"}][39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:12:00 PM [32m    LOG[39m [38;5;3m[WorkflowEngine] [39m[32mExecuting node analyze of type agent_task[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:12:00 PM [32m    LOG[39m [38;5;3m[AgentOrchestratorService] [39m[32mInvoking agent [BA] for project 5020353d-7204-422e-a01d-14d836d7cbd7[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:12:00 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mPublishing event: task.assigned (eventId: 940f0441-8b50-43e9-93e4-026f924b97c6)[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:12:00 PM [32m    LOG[39m [38;5;3m[NotificationHandler] [39m[32m📝 [NOTIFICATION] Task Assigned: "Analyze the requirements and produce structured use cases with a use case diagram." to agent BA (Project: 5020353d-7204-422e-a01d-14d836d7cbd7)[39m
+[95m[Nest] 14680  - [39m11/30/2026, 5:12:00 PM [95m  DEBUG[39m [38;5;3m[MetricsHandler] [39m[95m📈 [METRICS] Tasks Assigned: 11 (Agent: BA)[39m
+[95m[Nest] 14680  - [39m11/30/2026, 5:12:00 PM [95m  DEBUG[39m [38;5;3m[BaAgent] [39m[95mAgent BA state: IDLE → THINKING (Starting thought process)[39m
+[31m[Nest] 14680  - [39m11/30/2026, 5:12:01 PM [31m  ERROR[39m [38;5;3m[EmbeddingService] [39m[31mFailed to generate embedding: 401 Incorrect API key provided: your_ope*******_key. You can find your API key at https://platform.openai.com/account/api-keys.[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:12:01 PM [32m    LOG[39m [38;5;3m[MemoryService] [39m[32m{"event":"memory_search","agentRole":"BA","namespace":"requirements_analysis","query":"{\"projectId\":\"5020353d-7204-422e-a01d-14d836d7cbd7","resultCount":0,"threshold":0.7}[39m
+[95m[Nest] 14680  - [39m11/30/2026, 5:12:01 PM [95m  DEBUG[39m [38;5;3m[BaAgent] [39m[95mAgent BA state: THINKING → ACTING (Executing action based on thought)[39m
+[95m[Nest] 14680  - [39m11/30/2026, 5:12:01 PM [95m  DEBUG[39m [38;5;3m[NineRouterProvider] [39m[95mSending chat request to 9Router: model=oc/flint-40b-free, messageCount=2[39m
+[95m[Nest] 14680  - [39m11/30/2026, 5:12:12 PM [95m  DEBUG[39m [38;5;3m[NineRouterProvider] [39m[95mReceived response from 9Router: actual_model=flint-40b-free, usage={"prompt_tokens":1114,"completion_tokens":750,"total_tokens":1864,"prompt_tokens_details":{},"cost":0,"opencode":{"billing_source":"free","list_cost":0,"tokens":{"input":1114,"output":750,"reasoning":0,"cache_read":0,"cache_write_5m":0,"cache_write_1h":0}}}[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:12:12 PM [32m    LOG[39m [38;5;3m[NineRouterProvider] [39m[32mChat completed: model=flint-40b-free, provider=9Router, tokens=1864, rtkSaved=undefined[39m
+[95m[Nest] 14680  - [39m11/30/2026, 5:12:12 PM [95m  DEBUG[39m [38;5;3m[ApiUsageService] [39m[95mLogged API usage for BA: 1864 tokens, Cost: $0.000000[39m
+[31m[Nest] 14680  - [39m11/30/2026, 5:12:12 PM [31m  ERROR[39m [38;5;3m[BAActionStrategy] [39m[31mOOAD Schema validation failed: [
+  {
+    "code": "invalid_type",
+    "expected": "array",
+    "received": "undefined",
+    "path": [
+      "useCases",
+      5,
+      "alternativeFlows"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "array",
+    "received": "undefined",
+    "path": [
+      "useCases",
+      5,
+      "exceptionFlows"
+    ],
+    "message": "Required"
+  }
+][39m
+[95m[Nest] 14680  - [39m11/30/2026, 5:12:12 PM [95m  DEBUG[39m [38;5;3m[BaAgent] [39m[95mAgent BA state: ACTING → ERROR (Error during execution: OOAD schema validation failed for UseCaseData: [{"code":"invalid_type","expected":"array","received":"undefined","path":["useCases",5,"alternativeFlows"],"message":"Required"},{"code":"invalid_type","expected":"array","received":"undefined","path":["useCases",5,"exceptionFlows"],"message":"Required"}])[39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:12:12 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mPublishing event: agent.error (eventId: ddb6f705-2cad-45ba-8815-9185a3cb1b7b)[39m
+[31m[Nest] 14680  - [39m11/30/2026, 5:12:12 PM [31m  ERROR[39m [38;5;3m[BaAgent] [39m[31mAgent BA execution error: OOAD schema validation failed for UseCaseData: [{"code":"invalid_type","expected":"array","received":"undefined","path":["useCases",5,"alternativeFlows"],"message":"Required"},{"code":"invalid_type","expected":"array","received":"undefined","path":["useCases",5,"exceptionFlows"],"message":"Required"}][39m
+OOADSchemaValidationError: OOAD schema validation failed for UseCaseData: [{"code":"invalid_type","expected":"array","received":"undefined","path":["useCases",5,"alternativeFlows"],"message":"Required"},{"code":"invalid_type","expected":"array","received":"undefined","path":["useCases",5,"exceptionFlows"],"message":"Required"}]
+    at BAActionStrategy.generateUseCases (D:\AI_CORP\AI-CORP\apps\api\dist\modules\agents\strategies\BAActionStrategy.js:168:19)
+    at async BaAgent.execute (D:\AI_CORP\AI-CORP\apps\api\dist\modules\agents\base.agent.js:106:28)
+    at async AgentOrchestratorService.invokeAgent (D:\AI_CORP\AI-CORP\apps\api\dist\modules\orchestrator\agent-orchestrator.service.js:53:24)
+    at async AgentTaskStrategy.execute (D:\AI_CORP\AI-CORP\apps\api\dist\modules\workflow\strategies\agent-task.strategy.js:62:28)
+    at async WorkflowEngine.executeNode (D:\AI_CORP\AI-CORP\apps\api\dist\modules\workflow\workflow.engine.js:629:28)
+    at async SubWorkflowStrategy.executeWithRetry (D:\AI_CORP\AI-CORP\apps\api\dist\modules\workflow\strategies\sub-workflow.strategy.js:152:24)
+    at async SubWorkflowStrategy.runToCompletion (D:\AI_CORP\AI-CORP\apps\api\dist\modules\workflow\strategies\sub-workflow.strategy.js:130:28)
+    at async SubWorkflowStrategy.execute (D:\AI_CORP\AI-CORP\apps\api\dist\modules\workflow\strategies\sub-workflow.strategy.js:86:25)
+    at async WorkflowEngine.executeNode (D:\AI_CORP\AI-CORP\apps\api\dist\modules\workflow\workflow.engine.js:629:28)
+    at async WorkflowEngine.executeNodeJob (D:\AI_CORP\AI-CORP\apps\api\dist\modules\workflow\workflow.engine.js:551:24)
+[95m[Nest] 14680  - [39m11/30/2026, 5:12:12 PM [95m  DEBUG[39m [38;5;3m[BaAgent] [39m[95mAgent BA state: ERROR → IDLE (Agent reset after transient error)[39m
+[31m[Nest] 14680  - [39m11/30/2026, 5:12:12 PM [31m  ERROR[39m [38;5;3m[WorkflowEngine] [39m[31mAgent task execution failed for node analyze: OOAD schema validation failed for UseCaseData: [{"code":"invalid_type","expected":"array","received":"undefined","path":["useCases",5,"alternativeFlows"],"message":"Required"},{"code":"invalid_type","expected":"array","received":"undefined","path":["useCases",5,"exceptionFlows"],"message":"Required"}][39m
+[32m[Nest] 14680  - [39m11/30/2026, 5:12:12 PM [32m    LOG[39m [38;5;3m[WorkflowEngine] [39m[32m{"event":"workflow_step","workflowRunId":"d319abfe-a2c2-446d-93b2-20195efb3471","projectId":"5020353d-7204-422e-a01d-14d836d7cbd7","nodeId":"analyze","nodeType":"agent_task","agentRole":"BA","status":"failed","durationMs":11841,"error":"OOAD schema validation failed for UseCaseData: [{\"code\":\"invalid_type\",\"expected\":\"array\",\"received\":\"undefined\",\"path\":[\"useCases\",5,\"alternativeFlows\"],\"message\":\"Required\"},{\"code\":\"invalid_type\",\"expected\":\"array\",\"received\":\"undefined\",\"path\":[\"useCases\",5,\"exceptionFlows\"],\"message\":\"Required\"}]"}[39m
+[33m[Nest] 14680  - [39m11/30/2026, 5:12:12 PM [33m   WARN[39m [38;5;3m[WorkflowEngine] [39m[33mSub-workflow node analyze failed (attempt 3/4): OOAD schema validation failed for UseCaseData: [{"code":"invalid_type","expected":"array","received":"undefined","path":["useCases",5,"alternativeFlows"],"message":"Required"},{"code":"invalid_type","expected":"array","received":"undefined","path":["useCases",5,"exceptionFlows"],"message":"Required"}][39m

@@ -1,0 +1,11 @@
+#!/bin/bash
+S=/c/Users/Admin/AppData/Local/Temp/claude/b32ff6ebfab455ae/e09a8886-c7c0-4251-89ac-5036642c054b/scratchpad
+cd /d/AI_CORP/AI-CORP/apps/api
+export DATABASE_URL=${DATABASE_URL:-postgresql://postgres:password@localhost:5432/ai_corp_realllm_p7}
+export REDIS_HOST=127.0.0.1 REDIS_PORT=6380 REDIS_URL=redis://127.0.0.1:6380
+export NINE_ROUTER_URL=http://127.0.0.1:20128/v1
+export NINE_ROUTER_API_KEY=<9Router key, not recorded>
+export NODE_ENV=production JWT_SECRET=<64 hex, random, not recorded> CORS_ORIGIN=http://localhost:8080 ENABLE_SWAGGER=false
+export ANTHROPIC_API_KEY= OPENAI_API_KEY=  # apps/api/.env holds placeholders that the production check rejects
+export SANDBOX_ALLOW_LOCAL_RUN=true DOCKER_HOST=tcp://127.0.0.1:1 PORT=3000
+exec node dist/main.js
