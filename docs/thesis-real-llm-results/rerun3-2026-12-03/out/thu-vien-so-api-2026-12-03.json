@@ -1,0 +1,371 @@
+{
+  "exportedAt": "2026-12-03T03:52:09.499Z",
+  "exportedBy": "alice@aicorp.com",
+  "project": {
+    "id": "06043d86-9b0c-4774-b9bd-c48c2ddf473e",
+    "name": "Thư viện số (API)",
+    "description": "Mượn và trả sách",
+    "goal": "Hệ thống quản lý thư viện số cho trường học",
+    "status": "completed",
+    "budget": 12,
+    "costAccrued": 0,
+    "createdAt": "2026-12-03T03:51:18.619Z",
+    "owner": "alice@aicorp.com"
+  },
+  "milestones": [
+    {
+      "id": "103b3ce2-0de3-4ed0-a317-b7b71c9803df",
+      "title": "**Khởi tạo hạ tầng dữ liệu và Hệ thống định danh (Core Foundation):** Xây dựng cơ sở dữ liệu số hóa",
+      "status": "pending",
+      "dueDate": null
+    },
+    {
+      "id": "c4217c6a-2f3a-484f-99b1-1ca36ef327d3",
+      "title": "**Triển khai quy trình Nghiệp vụ cốt lõi (Core Transaction Engine):** Phát triển module tự động hóa",
+      "status": "pending",
+      "dueDate": null
+    },
+    {
+      "id": "b9d3f766-c331-4d2f-a9d7-f80d1d02e6fa",
+      "title": "**Tối ưu hóa Trải nghiệm người dùng và Hệ thống báo cáo (Dashboard & UX Optimization):** Hoàn thiện",
+      "status": "pending",
+      "dueDate": null
+    }
+  ],
+  "tasks": [
+    {
+      "id": "297e34d4-1e88-48b4-a124-4a84e10e03f9",
+      "title": "**UC-001 Tìm kiếm tài liệu số** – Phát triển API tìm kiếm theo từ khóa (tên sách, tác giả, mã ISBN) và xây dựng giao diện thanh tìm kiếm có bộ lọc nâng cao. (Độ phức tạp: Cao)",
+      "status": "done",
+      "priority": "medium",
+      "assignedAgent": null,
+      "milestone": null,
+      "actualCost": 0,
+      "createdAt": "2026-12-03T03:51:39.873Z",
+      "updatedAt": "2026-12-03T03:51:59.705Z"
+    },
+    {
+      "id": "a307a910-b5bf-409b-bbd7-685d93a1cdc4",
+      "title": "**UC-002 Mượn tài liệu số** – Xây dựng logic kiểm tra quyền hạn người dùng và trạng thái tài liệu; thực thi chức năng ghi nhận giao dịch mượn vào cơ sở dữ liệu. (Độ phức tạp: Cao)",
+      "status": "done",
+      "priority": "medium",
+      "assignedAgent": null,
+      "milestone": null,
+      "actualCost": 0,
+      "createdAt": "2026-12-03T03:51:39.876Z",
+      "updatedAt": "2026-12-03T03:51:59.702Z"
+    },
+    {
+      "id": "00ae9740-238c-40a6-a94b-493e38f60429",
+      "title": "**UC-003 Trả tài liệu số** – Thiết lập luồng xử lý hoàn trả tài liệu, cập nhật trạng thái khả dụng của tài liệu trong hệ thống và đóng giao dịch mượn tương ứng. (Độ phức tạp: Trung bình)",
+      "status": "done",
+      "priority": "medium",
+      "assignedAgent": null,
+      "milestone": null,
+      "actualCost": 0,
+      "createdAt": "2026-12-03T03:51:39.879Z",
+      "updatedAt": "2026-12-03T03:51:59.700Z"
+    },
+    {
+      "id": "13b945f1-3e19-40de-bfa3-2a88ec6fe790",
+      "title": "**UC-004 Quản lý danh mục tài liệu** – Xây dựng module quản trị (CRUD) để thêm, sửa, xóa và phân loại tài liệu (thể loại, ngôn ngữ, định dạng file). (Độ phức tạp: Trung bình)",
+      "status": "done",
+      "priority": "medium",
+      "assignedAgent": null,
+      "milestone": null,
+      "actualCost": 0,
+      "createdAt": "2026-12-03T03:51:39.882Z",
+      "updatedAt": "2026-12-03T03:51:59.697Z"
+    },
+    {
+      "id": "faaee9bf-ecf6-493c-b29d-d02d79c084c4",
+      "title": "**UC-005 Báo cáo thống kê mượn trả** – Phát triển dashboard thống kê số lượng tài liệu được mượn theo thời gian và danh sách người dùng mượn nhiều nhất. (Độ phức tạp: Trung bình)",
+      "status": "done",
+      "priority": "medium",
+      "assignedAgent": null,
+      "milestone": null,
+      "actualCost": 0,
+      "createdAt": "2026-12-03T03:51:39.884Z",
+      "updatedAt": "2026-12-03T03:51:59.694Z"
+    },
+    {
+      "id": "3c228253-27a8-4f75-bf4e-c77cf6b638f1",
+      "title": "Các task được đánh dấu **High Priority** (UC-001, UC-002, UC-003) cần được ưu tiên hoàn thành trước để đảm bảo lõi hệ thống vận hành trơn tru.",
+      "status": "done",
+      "priority": "medium",
+      "assignedAgent": null,
+      "milestone": null,
+      "actualCost": 0,
+      "createdAt": "2026-12-03T03:51:39.887Z",
+      "updatedAt": "2026-12-03T03:51:59.691Z"
+    },
+    {
+      "id": "482e6f51-eb91-49bd-9a31-d03f5d7b6e6e",
+      "title": "Mọi thay đổi trong code cần đi kèm với Unit Test tương ứng.",
+      "status": "done",
+      "priority": "medium",
+      "assignedAgent": null,
+      "milestone": null,
+      "actualCost": 0,
+      "createdAt": "2026-12-03T03:51:39.889Z",
+      "updatedAt": "2026-12-03T03:51:59.688Z"
+    },
+    {
+      "id": "667d5892-dcbc-4b3a-a749-02fe0a1ea9b7",
+      "title": "Hãy cập nhật trạng thái trên bảng Kanban ngay khi bạn bắt đầu hoặc hoàn thành công việc.",
+      "status": "done",
+      "priority": "medium",
+      "assignedAgent": null,
+      "milestone": null,
+      "actualCost": 0,
+      "createdAt": "2026-12-03T03:51:39.892Z",
+      "updatedAt": "2026-12-03T03:51:59.685Z"
+    }
+  ],
+  "workflowRuns": [
+    {
+      "id": "46daa5e8-20b8-4c3c-9dc7-7d35c8851166",
+      "definition": "ooad-software-project@1.0.0+0c1681ca",
+      "status": "completed",
+      "startedAt": "2026-12-03T03:51:18.647Z",
+      "completedAt": "2026-12-03T03:52:05.790Z",
+      "steps": 7
+    }
+  ],
+  "qualityGates": [
+    {
+      "gateId": "ooad_gate",
+      "passed": true,
+      "at": "2026-12-03T03:51:35.740Z"
+    }
+  ],
+  "ooad": {
+    "useCases": 5,
+    "traceabilityCoverage": 80,
+    "artifacts": 42
+  },
+  "cost": {
+    "projectId": "06043d86-9b0c-4774-b9bd-c48c2ddf473e",
+    "generatedAt": "2026-12-03T03:52:09.499Z",
+    "currency": "USD",
+    "total": 0,
+    "totalTokens": 57940,
+    "calls": 13,
+    "fallbackCalls": 13,
+    "avgResponseTimeMs": 2839,
+    "budget": 12,
+    "budgetUsed": 0,
+    "byAgent": [
+      {
+        "key": "ARCHITECT",
+        "cost": 0,
+        "tokens": 19046,
+        "calls": 6,
+        "share": 0
+      },
+      {
+        "key": "BA",
+        "cost": 0,
+        "tokens": 3498,
+        "calls": 1,
+        "share": 0
+      },
+      {
+        "key": "CEO",
+        "cost": 0,
+        "tokens": 5316,
+        "calls": 2,
+        "share": 0
+      },
+      {
+        "key": "DEV",
+        "cost": 0,
+        "tokens": 13614,
+        "calls": 1,
+        "share": 0
+      },
+      {
+        "key": "MARKETING",
+        "cost": 0,
+        "tokens": 2380,
+        "calls": 1,
+        "share": 0
+      },
+      {
+        "key": "PM",
+        "cost": 0,
+        "tokens": 2906,
+        "calls": 1,
+        "share": 0
+      },
+      {
+        "key": "QA",
+        "cost": 0,
+        "tokens": 11180,
+        "calls": 1,
+        "share": 0
+      }
+    ],
+    "byModel": [
+      {
+        "key": "gemini-3.1-flash-lite",
+        "cost": 0,
+        "tokens": 14100,
+        "calls": 5,
+        "share": 0
+      },
+      {
+        "key": "gemini-3.5-flash-lite",
+        "cost": 0,
+        "tokens": 43840,
+        "calls": 8,
+        "share": 0
+      }
+    ],
+    "byDay": [
+      {
+        "date": "2026-12-03",
+        "cost": 0,
+        "calls": 13
+      }
+    ]
+  },
+  "performance": {
+    "projectId": "06043d86-9b0c-4774-b9bd-c48c2ddf473e",
+    "generatedAt": "2026-12-03T03:52:09.499Z",
+    "totalSteps": 14,
+    "overallSuccessRate": 1,
+    "byRole": [
+      {
+        "role": "CEO",
+        "executions": 2,
+        "completed": 2,
+        "failed": 0,
+        "successRate": 1,
+        "avgDurationMs": 2766,
+        "p95DurationMs": 2899,
+        "retries": 0
+      },
+      {
+        "role": "(analysis_design)",
+        "executions": 1,
+        "completed": 1,
+        "failed": 0,
+        "successRate": 1,
+        "avgDurationMs": 14613,
+        "p95DurationMs": 14613,
+        "retries": 0
+      },
+      {
+        "role": "(approval)",
+        "executions": 1,
+        "completed": 0,
+        "failed": 0,
+        "successRate": null,
+        "avgDurationMs": 66,
+        "p95DurationMs": 66,
+        "retries": 0
+      },
+      {
+        "role": "(build)",
+        "executions": 1,
+        "completed": 1,
+        "failed": 0,
+        "successRate": 1,
+        "avgDurationMs": 19768,
+        "p95DurationMs": 19768,
+        "retries": 0
+      },
+      {
+        "role": "(ooad_gate)",
+        "executions": 1,
+        "completed": 1,
+        "failed": 0,
+        "successRate": 1,
+        "avgDurationMs": 396,
+        "p95DurationMs": 396,
+        "retries": 0
+      },
+      {
+        "role": "(qa_condition)",
+        "executions": 1,
+        "completed": 1,
+        "failed": 0,
+        "successRate": 1,
+        "avgDurationMs": 3,
+        "p95DurationMs": 3,
+        "retries": 0
+      },
+      {
+        "role": "ARCHITECT",
+        "executions": 1,
+        "completed": 1,
+        "failed": 0,
+        "successRate": 1,
+        "avgDurationMs": 10483,
+        "p95DurationMs": 10483,
+        "retries": 0
+      },
+      {
+        "role": "BA",
+        "executions": 1,
+        "completed": 1,
+        "failed": 0,
+        "successRate": 1,
+        "avgDurationMs": 3603,
+        "p95DurationMs": 3603,
+        "retries": 0
+      },
+      {
+        "role": "DEV",
+        "executions": 1,
+        "completed": 1,
+        "failed": 0,
+        "successRate": 1,
+        "avgDurationMs": 12371,
+        "p95DurationMs": 12371,
+        "retries": 0
+      },
+      {
+        "role": "MARKETING",
+        "executions": 1,
+        "completed": 1,
+        "failed": 0,
+        "successRate": 1,
+        "avgDurationMs": 2128,
+        "p95DurationMs": 2128,
+        "retries": 0
+      },
+      {
+        "role": "PM",
+        "executions": 1,
+        "completed": 1,
+        "failed": 0,
+        "successRate": 1,
+        "avgDurationMs": 3591,
+        "p95DurationMs": 3591,
+        "retries": 0
+      },
+      {
+        "role": "QA",
+        "executions": 1,
+        "completed": 1,
+        "failed": 0,
+        "successRate": 1,
+        "avgDurationMs": 3628,
+        "p95DurationMs": 3628,
+        "retries": 0
+      },
+      {
+        "role": "QC",
+        "executions": 1,
+        "completed": 1,
+        "failed": 0,
+        "successRate": 1,
+        "avgDurationMs": 3527,
+        "p95DurationMs": 3527,
+        "retries": 0
+      }
+    ]
+  }
+}

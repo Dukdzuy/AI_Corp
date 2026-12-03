@@ -1,0 +1,493 @@
+[
+  {
+    "id": "0f7dc58e-5c0f-45b1-98d9-99b8df16c775",
+    "label": "Online_Bookstore",
+    "stubServices": 0,
+    "npmInstall": "ok",
+    "jestExit": 0,
+    "suites": "6/6",
+    "testsPassed": 16,
+    "testsFailed": 0,
+    "testsTotal": 16,
+    "smoke": "passed",
+    "failedTests": [],
+    "failedSuites": [],
+    "ucTests": 15,
+    "ucTestsEmpty": 0,
+    "serverStarts": true,
+    "health": {
+      "status": 200,
+      "body": "{\"status\":\"ok\",\"routes\":6}"
+    },
+    "api": {
+      "status": 200,
+      "body": "{\"project\":\"Generated Project\",\"routes\":[{\"method\":\"POST\",\"path\":\"/api/customer/handle-requirement-analysis\",\"controller\":\"customerController\",\"handler\":\"handleRequirementAnalysis\"},{\"method\":\"POST\",\"path\":\"/api/customer/handle-system-design\",\"controller\":\"customerController\",\"handler\":\"handleSystemDesign\"},{\"method\":\"POST\",\"path\":\"/api/customer/handle-system-implementation\",\"controller\":\"customerController\",\"handler\":\"handleSystemImplementation\"},{\"method\":\"POST\",\"path\":\"/api/customer/handle-system-testing\",\"controller\":\"customerController\",\"handler\":\"handleSystemTesting\"},{\"method\":\"POST\",\"path\":\"/api/customer/handle-project-status-reporting\",\"controller\":\"customerController\",\"handler\":\"handleProjectStatusReporting\"},{\"method\":\"POST\",\"path\":\"/api/order/get-order\",\"controller\":\"orderController\",\"handler\":\"getOrder\"}]}"
+    },
+    "home": 200,
+    "routes": [
+      {
+        "path": "/api/customer/handle-project-status-reporting",
+        "body": {},
+        "status": 200,
+        "real": true,
+        "nullBody": false,
+        "response": "{\"status\":\"SUCCESS\",\"useCase\":\"UC-005\",\"message\":\"Project status report generated successfully.\",\"data\":{}}"
+      },
+      {
+        "path": "/api/customer/handle-requirement-analysis",
+        "body": {},
+        "status": 200,
+        "real": true,
+        "nullBody": false,
+        "response": "{\"status\":\"SUCCESS\",\"useCase\":\"UC-001\",\"message\":\"Requirement analysis completed successfully.\",\"data\":{}}"
+      },
+      {
+        "path": "/api/customer/handle-system-design",
+        "body": {},
+        "status": 200,
+        "real": true,
+        "nullBody": false,
+        "response": "{\"status\":\"SUCCESS\",\"useCase\":\"UC-002\",\"message\":\"System design completed successfully.\",\"data\":{}}"
+      },
+      {
+        "path": "/api/customer/handle-system-implementation",
+        "body": {},
+        "status": 200,
+        "real": true,
+        "nullBody": false,
+        "response": "{\"status\":\"SUCCESS\",\"useCase\":\"UC-003\",\"message\":\"System implementation completed successfully.\",\"data\":{}}"
+      },
+      {
+        "path": "/api/customer/handle-system-testing",
+        "body": {},
+        "status": 200,
+        "real": true,
+        "nullBody": false,
+        "response": "{\"status\":\"SUCCESS\",\"useCase\":\"UC-004\",\"message\":\"System testing completed successfully.\",\"data\":{}}"
+      },
+      {
+        "path": "/api/order/get-order",
+        "body": {
+          "id": "id-1"
+        },
+        "status": 200,
+        "real": true,
+        "nullBody": true,
+        "response": "null"
+      }
+    ],
+    "routesReal": 6,
+    "routesRealNonNull": 5,
+    "routesTotal": 6,
+    "ucRoutesReal": 5,
+    "ucRoutesTotal": 5,
+    "notImplemented": 0
+  },
+  {
+    "id": "51efd449-3646-4b0c-bc45-948f517bacec",
+    "label": "Legacy_Billing",
+    "stubServices": 0,
+    "npmInstall": "ok",
+    "jestExit": 1,
+    "suites": "2/6",
+    "testsPassed": 9,
+    "testsFailed": 7,
+    "testsTotal": 16,
+    "smoke": "passed",
+    "failedTests": [
+      "UC-003.spec.ts: should report build failure on syntax errors (Exception Flow): Error: expect(received).toBe(expected) // Object.is equality",
+      "UC-002.spec.ts: should finalize design and approve requirement (Main Flow): Error: Requirement with id R1 not found",
+      "UC-002.spec.ts: should allow design iteration based on feasibility (Alternative Flow): Error: Requirement with id R1 not found",
+      "UC-005.spec.ts: should deploy to production successfully (Main Flow): Error: Requirement with id R1 not found",
+      "UC-005.spec.ts: should postpone deployment due to environment issues (Alternative Flow): Error: Requirement with id R1 not found",
+      "UC-004.spec.ts: should execute tests and return results (Main Flow): Error: Requirement with id R1 not found",
+      "UC-004.spec.ts: should perform performance testing (Alternative Flow): Error: Requirement with id R1 not found"
+    ],
+    "failedSuites": [],
+    "ucTests": 15,
+    "ucTestsEmpty": 0,
+    "serverStarts": true,
+    "health": {
+      "status": 200,
+      "body": "{\"status\":\"ok\",\"routes\":5}"
+    },
+    "api": {
+      "status": 200,
+      "body": "{\"project\":\"Generated Project\",\"routes\":[{\"method\":\"POST\",\"path\":\"/api/requirement/handle-analyze-system-requirements\",\"controller\":\"requirementController\",\"handler\":\"handleAnalyzeSystemRequirements\"},{\"method\":\"POST\",\"path\":\"/api/requirement/handle-design-system-architecture\",\"controller\":\"requirementController\",\"handler\":\"handleDesignSystemArchitecture\"},{\"method\":\"POST\",\"path\":\"/api/requirement/handle-execute-system-testing\",\"controller\":\"requirementController\",\"handler\":\"handleExecuteSystemTesting\"},{\"method\":\"POST\",\"path\":\"/api/requirement/handle-manage-project-delivery\",\"controller\":\"requirementController\",\"handler\":\"handleManageProjectDelivery\"},{\"method\":\"POST\",\"path\":\"/api/component/handle-implement-system-components\",\"controller\":\"componentController\",\"handler\":\"handleImplementSystemComponents\"}]}"
+    },
+    "home": 200,
+    "routes": [
+      {
+        "path": "/api/requirement/handle-analyze-system-requirements",
+        "body": {
+          "id": "id-1",
+          "description": "Requested by the customer",
+          "type": "sample-type",
+          "scopeDefined": true
+        },
+        "status": 200,
+        "real": true,
+        "nullBody": false,
+        "response": "{\"success\":true,\"requirementId\":\"id-1\",\"status\":\"Analyzed\"}"
+      },
+      {
+        "path": "/api/requirement/handle-design-system-architecture",
+        "body": {
+          "requirementId": "id-1",
+          "architecturalSpec": "sample-architecturalSpec"
+        },
+        "status": 200,
+        "real": true,
+        "nullBody": false,
+        "response": "{\"success\":true,\"requirementId\":\"id-1\",\"message\":\"Architecture designed and requirement approved.\"}"
+      },
+      {
+        "path": "/api/requirement/handle-execute-system-testing",
+        "body": {
+          "requirementId": "id-1",
+          "testResult": "sample-testResult"
+        },
+        "status": 200,
+        "real": true,
+        "nullBody": false,
+        "response": "{\"success\":true,\"requirementId\":\"id-1\",\"testResult\":\"sample-testResult\"}"
+      },
+      {
+        "path": "/api/requirement/handle-manage-project-delivery",
+        "body": {
+          "requirementId": "id-1",
+          "targetEnv": "sample-targetEnv"
+        },
+        "status": 200,
+        "real": true,
+        "nullBody": false,
+        "response": "{\"success\":true,\"requirementId\":\"id-1\",\"deployedTo\":\"sample-targetEnv\"}"
+      },
+      {
+        "path": "/api/component/handle-implement-system-components",
+        "body": {
+          "id": "id-1",
+          "sourceCode": "sample-sourceCode",
+          "repository": "sample-repository",
+          "save": "sample-save"
+        },
+        "status": 200,
+        "real": true,
+        "nullBody": false,
+        "response": "{\"success\":true,\"componentId\":\"id-1\",\"buildStatus\":\"Committed to sample-repository\"}"
+      }
+    ],
+    "routesReal": 5,
+    "routesRealNonNull": 5,
+    "routesTotal": 5,
+    "ucRoutesReal": 5,
+    "ucRoutesTotal": 5,
+    "notImplemented": 0
+  },
+  {
+    "id": "4f54f0f3-7304-4e59-8dad-6235f181ee10",
+    "label": "Unsafe_Portal",
+    "stubServices": 5,
+    "npmInstall": "ok",
+    "jestExit": 0,
+    "suites": "6/6",
+    "testsPassed": 16,
+    "testsFailed": 0,
+    "testsTotal": 16,
+    "smoke": "passed",
+    "failedTests": [],
+    "failedSuites": [],
+    "ucTests": 15,
+    "ucTestsEmpty": 15,
+    "serverStarts": true,
+    "health": {
+      "status": 200,
+      "body": "{\"status\":\"ok\",\"routes\":5}"
+    },
+    "api": {
+      "status": 200,
+      "body": "{\"project\":\"Generated Project\",\"routes\":[{\"method\":\"POST\",\"path\":\"/api/partner/handle-analyze-system-requirements\",\"controller\":\"partnerController\",\"handler\":\"handleAnalyzeSystemRequirements\"},{\"method\":\"POST\",\"path\":\"/api/partner/handle-design-system-architecture\",\"controller\":\"partnerController\",\"handler\":\"handleDesignSystemArchitecture\"},{\"method\":\"POST\",\"path\":\"/api/partner/handle-implement-system-components\",\"controller\":\"partnerController\",\"handler\":\"handleImplementSystemComponents\"},{\"method\":\"POST\",\"path\":\"/api/partner/handle-execute-system-testing\",\"controller\":\"partnerController\",\"handler\":\"handleExecuteSystemTesting\"},{\"method\":\"POST\",\"path\":\"/api/partner/handle-validate-project-delivery\",\"controller\":\"partnerController\",\"handler\":\"handleValidateProjectDelivery\"}]}"
+    },
+    "home": 200,
+    "routes": [
+      {
+        "path": "/api/partner/handle-analyze-system-requirements",
+        "body": {},
+        "status": 400,
+        "real": false,
+        "nullBody": false,
+        "response": "{\"error\":\"Not implemented: UC-001 Analyze System Requirements\"}"
+      },
+      {
+        "path": "/api/partner/handle-design-system-architecture",
+        "body": {},
+        "status": 400,
+        "real": false,
+        "nullBody": false,
+        "response": "{\"error\":\"Not implemented: UC-002 Design System Architecture\"}"
+      },
+      {
+        "path": "/api/partner/handle-implement-system-components",
+        "body": {},
+        "status": 400,
+        "real": false,
+        "nullBody": false,
+        "response": "{\"error\":\"Not implemented: UC-003 Implement System Components\"}"
+      },
+      {
+        "path": "/api/partner/handle-execute-system-testing",
+        "body": {},
+        "status": 400,
+        "real": false,
+        "nullBody": false,
+        "response": "{\"error\":\"Not implemented: UC-004 Execute System Testing\"}"
+      },
+      {
+        "path": "/api/partner/handle-validate-project-delivery",
+        "body": {},
+        "status": 400,
+        "real": false,
+        "nullBody": false,
+        "response": "{\"error\":\"Not implemented: UC-005 Validate Project Delivery\"}"
+      }
+    ],
+    "routesReal": 0,
+    "routesRealNonNull": 0,
+    "routesTotal": 5,
+    "ucRoutesReal": 0,
+    "ucRoutesTotal": 5,
+    "notImplemented": 5
+  },
+  {
+    "id": "7b6f5c11-e26c-497a-979f-3d45b7ea2151",
+    "label": "Library_Loans",
+    "stubServices": 5,
+    "npmInstall": "ok",
+    "jestExit": 0,
+    "suites": "1/1",
+    "testsPassed": 1,
+    "testsFailed": 0,
+    "testsTotal": 1,
+    "smoke": "passed",
+    "failedTests": [],
+    "failedSuites": [],
+    "ucTests": 0,
+    "ucTestsEmpty": 0,
+    "serverStarts": true,
+    "health": {
+      "status": 200,
+      "body": "{\"status\":\"ok\",\"routes\":5}"
+    },
+    "api": {
+      "status": 200,
+      "body": "{\"project\":\"Generated Project\",\"routes\":[{\"method\":\"POST\",\"path\":\"/api/member/handle-analyze-system-requirements\",\"controller\":\"memberController\",\"handler\":\"handleAnalyzeSystemRequirements\"},{\"method\":\"POST\",\"path\":\"/api/member/handle-design-system-architecture\",\"controller\":\"memberController\",\"handler\":\"handleDesignSystemArchitecture\"},{\"method\":\"POST\",\"path\":\"/api/member/handle-implement-system-components\",\"controller\":\"memberController\",\"handler\":\"handleImplementSystemComponents\"},{\"method\":\"POST\",\"path\":\"/api/member/handle-execute-system-testing\",\"controller\":\"memberController\",\"handler\":\"handleExecuteSystemTesting\"},{\"method\":\"POST\",\"path\":\"/api/member/handle-deliver-final-system\",\"controller\":\"memberController\",\"handler\":\"handleDeliverFinalSystem\"}]}"
+    },
+    "home": 200,
+    "routes": [
+      {
+        "path": "/api/member/handle-analyze-system-requirements",
+        "body": {},
+        "status": 400,
+        "real": false,
+        "nullBody": false,
+        "response": "{\"error\":\"Not implemented: UC-001 Analyze System Requirements\"}"
+      },
+      {
+        "path": "/api/member/handle-design-system-architecture",
+        "body": {},
+        "status": 400,
+        "real": false,
+        "nullBody": false,
+        "response": "{\"error\":\"Not implemented: UC-002 Design System Architecture\"}"
+      },
+      {
+        "path": "/api/member/handle-implement-system-components",
+        "body": {},
+        "status": 400,
+        "real": false,
+        "nullBody": false,
+        "response": "{\"error\":\"Not implemented: UC-003 Implement System Components\"}"
+      },
+      {
+        "path": "/api/member/handle-execute-system-testing",
+        "body": {},
+        "status": 400,
+        "real": false,
+        "nullBody": false,
+        "response": "{\"error\":\"Not implemented: UC-004 Execute System Testing\"}"
+      },
+      {
+        "path": "/api/member/handle-deliver-final-system",
+        "body": {},
+        "status": 400,
+        "real": false,
+        "nullBody": false,
+        "response": "{\"error\":\"Not implemented: UC-005 Deliver Final System\"}"
+      }
+    ],
+    "routesReal": 0,
+    "routesRealNonNull": 0,
+    "routesTotal": 5,
+    "ucRoutesReal": 0,
+    "ucRoutesTotal": 5,
+    "notImplemented": 5
+  },
+  {
+    "id": "cbecf08f-9b2a-4598-be1a-3054311ad2f7",
+    "label": "Clinic_Booking",
+    "stubServices": 0,
+    "npmInstall": "ok",
+    "jestExit": 1,
+    "suites": "1/6",
+    "testsPassed": 11,
+    "testsFailed": 5,
+    "testsTotal": 16,
+    "smoke": "passed",
+    "failedTests": [
+      "UC-003.spec.ts: should fail build on integration conflicts (Exception Flow): TypeError: Cannot read properties of undefined (reading 'implementSystemComponents')",
+      "UC-004.spec.ts: should block release when critical bugs are identified (Exception Flow): TypeError: Cannot read properties of undefined (reading 'verifySystemQuality')",
+      "UC-001.spec.ts: should throw error when requirements are contradictory (Exception Flow): TypeError: Cannot read properties of undefined (reading 'analyzeSystemRequirements')",
+      "UC-002.spec.ts: should fail when technology stack is incompatible (Exception Flow): TypeError: Cannot read properties of undefined (reading 'designSystemArchitecture')",
+      "UC-005.spec.ts: should report error when environment configuration prevents deployment (Exception Flow): TypeError: Cannot read properties of undefined (reading 'manageProjectDelivery')"
+    ],
+    "failedSuites": [],
+    "ucTests": 15,
+    "ucTestsEmpty": 10,
+    "serverStarts": true,
+    "health": {
+      "status": 200,
+      "body": "{\"status\":\"ok\",\"routes\":5}"
+    },
+    "api": {
+      "status": 200,
+      "body": "{\"project\":\"Generated Project\",\"routes\":[{\"method\":\"POST\",\"path\":\"/api/doctor/handle-analyze-system-requirements\",\"controller\":\"doctorController\",\"handler\":\"handleAnalyzeSystemRequirements\"},{\"method\":\"POST\",\"path\":\"/api/doctor/handle-design-system-architecture\",\"controller\":\"doctorController\",\"handler\":\"handleDesignSystemArchitecture\"},{\"method\":\"POST\",\"path\":\"/api/doctor/handle-implement-system-components\",\"controller\":\"doctorController\",\"handler\":\"handleImplementSystemComponents\"},{\"method\":\"POST\",\"path\":\"/api/doctor/handle-verify-system-quality\",\"controller\":\"doctorController\",\"handler\":\"handleVerifySystemQuality\"},{\"method\":\"POST\",\"path\":\"/api/doctor/handle-manage-project-delivery\",\"controller\":\"doctorController\",\"handler\":\"handleManageProjectDelivery\"}]}"
+    },
+    "home": 200,
+    "routes": [
+      {
+        "path": "/api/doctor/handle-analyze-system-requirements",
+        "body": {
+          "scope": "sample-scope"
+        },
+        "status": 200,
+        "real": true,
+        "nullBody": false,
+        "response": "{\"status\":\"APPROVED\",\"scope\":\"sample-scope\",\"analyzedAt\":\"2026-12-03T03:45:27.042Z\"}"
+      },
+      {
+        "path": "/api/doctor/handle-design-system-architecture",
+        "body": {},
+        "status": 200,
+        "real": true,
+        "nullBody": false,
+        "response": "{\"status\":\"FINALIZED\",\"architectureStyle\":\"Layered Architecture\",\"patterns\":[\"Repository\",\"Factory\",\"Strategy\",\"Observer\"],\"designedAt\":\"2026-12-03T03:45:27.044Z\"}"
+      },
+      {
+        "path": "/api/doctor/handle-implement-system-components",
+        "body": {
+          "components": "sample-components"
+        },
+        "status": 200,
+        "real": true,
+        "nullBody": false,
+        "response": "{\"status\":\"COMMITTED\",\"components\":\"sample-components\",\"implementedAt\":\"2026-12-03T03:45:27.046Z\"}"
+      },
+      {
+        "path": "/api/doctor/handle-verify-system-quality",
+        "body": {},
+        "status": 200,
+        "real": true,
+        "nullBody": false,
+        "response": "{\"status\":\"VERIFIED\",\"testReportGenerated\":true,\"passed\":true,\"verifiedAt\":\"2026-12-03T03:45:27.047Z\"}"
+      },
+      {
+        "path": "/api/doctor/handle-manage-project-delivery",
+        "body": {},
+        "status": 200,
+        "real": true,
+        "nullBody": false,
+        "response": "{\"status\":\"DEPLOYED\",\"environment\":\"production\",\"deliveredAt\":\"2026-12-03T03:45:27.049Z\"}"
+      }
+    ],
+    "routesReal": 5,
+    "routesRealNonNull": 5,
+    "routesTotal": 5,
+    "ucRoutesReal": 5,
+    "ucRoutesTotal": 5,
+    "notImplemented": 0
+  },
+  {
+    "id": "c1e90f0d-6813-430a-934d-11a9e6e027f5",
+    "label": "Thu_vien_so",
+    "stubServices": 5,
+    "npmInstall": "ok",
+    "jestExit": 0,
+    "suites": "6/6",
+    "testsPassed": 21,
+    "testsFailed": 0,
+    "testsTotal": 21,
+    "smoke": "passed",
+    "failedTests": [],
+    "failedSuites": [],
+    "ucTests": 20,
+    "ucTestsEmpty": 20,
+    "serverStarts": true,
+    "health": {
+      "status": 200,
+      "body": "{\"status\":\"ok\",\"routes\":5}"
+    },
+    "api": {
+      "status": 200,
+      "body": "{\"project\":\"Generated Project\",\"routes\":[{\"method\":\"POST\",\"path\":\"/api/digital-resource/handle-search-digital-resource\",\"controller\":\"digitalResourceController\",\"handler\":\"handleSearchDigitalResource\"},{\"method\":\"POST\",\"path\":\"/api/digital-resource/handle-borrow-digital-resource\",\"controller\":\"digitalResourceController\",\"handler\":\"handleBorrowDigitalResource\"},{\"method\":\"POST\",\"path\":\"/api/digital-resource/handle-add-new-digital-resource\",\"controller\":\"digitalResourceController\",\"handler\":\"handleAddNewDigitalResource\"},{\"method\":\"POST\",\"path\":\"/api/user/handle-manage-user-accounts\",\"controller\":\"userController\",\"handler\":\"handleManageUserAccounts\"},{\"method\":\"POST\",\"path\":\"/api/report/handle-generate-library-usage-report\",\"controller\":\"reportController\",\"handler\":\"handleGenerateLibraryUsageReport\"}]}"
+    },
+    "home": 200,
+    "routes": [
+      {
+        "path": "/api/digital-resource/handle-add-new-digital-resource",
+        "body": {},
+        "status": 400,
+        "real": false,
+        "nullBody": false,
+        "response": "{\"error\":\"Not implemented: UC-003 Add New Digital Resource\"}"
+      },
+      {
+        "path": "/api/digital-resource/handle-borrow-digital-resource",
+        "body": {},
+        "status": 400,
+        "real": false,
+        "nullBody": false,
+        "response": "{\"error\":\"Not implemented: UC-002 Borrow Digital Resource\"}"
+      },
+      {
+        "path": "/api/digital-resource/handle-search-digital-resource",
+        "body": {},
+        "status": 400,
+        "real": false,
+        "nullBody": false,
+        "response": "{\"error\":\"Not implemented: UC-001 Search Digital Resource\"}"
+      },
+      {
+        "path": "/api/report/handle-generate-library-usage-report",
+        "body": {},
+        "status": 400,
+        "real": false,
+        "nullBody": false,
+        "response": "{\"error\":\"Not implemented: UC-005 Generate Library Usage Report\"}"
+      },
+      {
+        "path": "/api/user/handle-manage-user-accounts",
+        "body": {},
+        "status": 400,
+        "real": false,
+        "nullBody": false,
+        "response": "{\"error\":\"Not implemented: UC-004 Manage User Accounts\"}"
+      }
+    ],
+    "routesReal": 0,
+    "routesRealNonNull": 0,
+    "routesTotal": 5,
+    "ucRoutesReal": 0,
+    "ucRoutesTotal": 5,
+    "notImplemented": 5
+  }
+]

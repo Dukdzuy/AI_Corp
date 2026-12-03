@@ -1,0 +1,10 @@
+#!/bin/bash
+cd /d/AI_CORP/AI-CORP/src/apps/api
+export DATABASE_URL=postgresql://postgres:password@localhost:5432/ai_corp_realllm_p9_p5
+export REDIS_HOST=127.0.0.1 REDIS_PORT=6380 REDIS_URL=redis://127.0.0.1:6380
+export NINE_ROUTER_URL=http://127.0.0.1:20128/v1
+export NINE_ROUTER_API_KEY=$(grep '^NINE_ROUTER_API_KEY=' .env | cut -d= -f2- | tr -d '"\r')
+export JWT_SECRET=realllm-local-measurement-secret
+export SANDBOX_ALLOW_LOCAL_RUN=true DOCKER_HOST=tcp://127.0.0.1:1 WEBHOOK_ALLOW_PRIVATE_NETWORKS=true API_RATE_LIMIT_PER_MINUTE=20 SIGNUP_ROLE=board_member
+export PORT=3000
+exec node dist/main.js

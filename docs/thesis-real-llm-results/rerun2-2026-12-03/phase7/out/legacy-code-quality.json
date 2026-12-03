@@ -1,0 +1,224 @@
+{
+  "score": 100,
+  "files": [
+    {
+      "path": "src/application/services/InvoiceService.ts",
+      "score": 100,
+      "loc": 163,
+      "maxComplexity": 9,
+      "maintainabilityIndex": 24.5,
+      "findings": []
+    },
+    {
+      "path": "src/application/services/LineItemService.ts",
+      "score": 100,
+      "loc": 13,
+      "maxComplexity": 1,
+      "maintainabilityIndex": 57,
+      "findings": []
+    },
+    {
+      "path": "src/application/services/OrderService.ts",
+      "score": 100,
+      "loc": 13,
+      "maxComplexity": 1,
+      "maintainabilityIndex": 57,
+      "findings": []
+    },
+    {
+      "path": "src/application/services/PaymentService.ts",
+      "score": 100,
+      "loc": 13,
+      "maxComplexity": 1,
+      "maintainabilityIndex": 57,
+      "findings": []
+    },
+    {
+      "path": "src/composition-root.ts",
+      "score": 100,
+      "loc": 34,
+      "maxComplexity": 1,
+      "maintainabilityIndex": 44.9,
+      "findings": []
+    },
+    {
+      "path": "src/domain/entities/Invoice.ts",
+      "score": 100,
+      "loc": 76,
+      "maxComplexity": 5,
+      "maintainabilityIndex": 31.8,
+      "findings": []
+    },
+    {
+      "path": "src/domain/entities/LineItem.ts",
+      "score": 100,
+      "loc": 13,
+      "maxComplexity": 1,
+      "maintainabilityIndex": 57.4,
+      "findings": []
+    },
+    {
+      "path": "src/domain/entities/Order.ts",
+      "score": 100,
+      "loc": 17,
+      "maxComplexity": 2,
+      "maintainabilityIndex": 53.9,
+      "findings": []
+    },
+    {
+      "path": "src/domain/entities/Payment.ts",
+      "score": 100,
+      "loc": 15,
+      "maxComplexity": 1,
+      "maintainabilityIndex": 55.4,
+      "findings": []
+    },
+    {
+      "path": "src/domain/repositories/IInvoiceRepository.ts",
+      "score": 100,
+      "loc": 8,
+      "maxComplexity": 0,
+      "maintainabilityIndex": 62.2,
+      "findings": []
+    },
+    {
+      "path": "src/domain/repositories/ILineItemRepository.ts",
+      "score": 100,
+      "loc": 7,
+      "maxComplexity": 0,
+      "maintainabilityIndex": 64.2,
+      "findings": []
+    },
+    {
+      "path": "src/domain/repositories/IOrderRepository.ts",
+      "score": 100,
+      "loc": 7,
+      "maxComplexity": 0,
+      "maintainabilityIndex": 64.2,
+      "findings": []
+    },
+    {
+      "path": "src/domain/repositories/IPaymentRepository.ts",
+      "score": 100,
+      "loc": 7,
+      "maxComplexity": 0,
+      "maintainabilityIndex": 64.2,
+      "findings": []
+    },
+    {
+      "path": "src/domain/value-objects/Address.ts",
+      "score": 100,
+      "loc": 8,
+      "maxComplexity": 1,
+      "maintainabilityIndex": 65.3,
+      "findings": []
+    },
+    {
+      "path": "src/domain/value-objects/Money.ts",
+      "score": 100,
+      "loc": 31,
+      "maxComplexity": 3,
+      "maintainabilityIndex": 45.2,
+      "findings": []
+    },
+    {
+      "path": "src/domain/value-objects/Receipt.ts",
+      "score": 100,
+      "loc": 6,
+      "maxComplexity": 1,
+      "maintainabilityIndex": 69.4,
+      "findings": []
+    },
+    {
+      "path": "src/index.ts",
+      "score": 100,
+      "loc": 6,
+      "maxComplexity": 1,
+      "maintainabilityIndex": 66.9,
+      "findings": []
+    },
+    {
+      "path": "src/infrastructure/persistence/InMemoryInvoiceRepository.ts",
+      "score": 100,
+      "loc": 25,
+      "maxComplexity": 3,
+      "maintainabilityIndex": 47.2,
+      "findings": []
+    },
+    {
+      "path": "src/infrastructure/persistence/InMemoryLineItemRepository.ts",
+      "score": 100,
+      "loc": 17,
+      "maxComplexity": 2,
+      "maintainabilityIndex": 52.2,
+      "findings": []
+    },
+    {
+      "path": "src/infrastructure/persistence/InMemoryOrderRepository.ts",
+      "score": 100,
+      "loc": 17,
+      "maxComplexity": 2,
+      "maintainabilityIndex": 52.2,
+      "findings": []
+    },
+    {
+      "path": "src/infrastructure/persistence/InMemoryPaymentRepository.ts",
+      "score": 100,
+      "loc": 17,
+      "maxComplexity": 2,
+      "maintainabilityIndex": 52.2,
+      "findings": []
+    },
+    {
+      "path": "src/presentation/controllers/InvoiceController.ts",
+      "score": 100,
+      "loc": 19,
+      "maxComplexity": 1,
+      "maintainabilityIndex": 51.1,
+      "findings": []
+    },
+    {
+      "path": "src/presentation/controllers/LineItemController.ts",
+      "score": 100,
+      "loc": 4,
+      "maxComplexity": 1,
+      "maintainabilityIndex": 73.3,
+      "findings": []
+    },
+    {
+      "path": "src/presentation/controllers/OrderController.ts",
+      "score": 100,
+      "loc": 16,
+      "maxComplexity": 6,
+      "maintainabilityIndex": 54.3,
+      "findings": []
+    },
+    {
+      "path": "src/presentation/controllers/PaymentController.ts",
+      "score": 100,
+      "loc": 8,
+      "maxComplexity": 1,
+      "maintainabilityIndex": 64,
+      "findings": []
+    },
+    {
+      "path": "src/server.ts",
+      "score": 100,
+      "loc": 87,
+      "maxComplexity": 8,
+      "maintainabilityIndex": 28,
+      "findings": []
+    }
+  ],
+  "totals": {
+    "syntax": 0,
+    "complexity": 0,
+    "maintainability": 0,
+    "security": 0,
+    "layering": 0,
+    "traceability": 0
+  },
+  "predictedQaVerdict": "pass",
+  "reasons": [],
+  "threshold": 70
+}

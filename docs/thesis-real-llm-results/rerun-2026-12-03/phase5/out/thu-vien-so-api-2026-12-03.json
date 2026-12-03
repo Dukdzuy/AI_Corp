@@ -1,0 +1,351 @@
+{
+  "exportedAt": "2026-12-03T03:27:18.614Z",
+  "exportedBy": "alice@aicorp.com",
+  "project": {
+    "id": "c1e90f0d-6813-430a-934d-11a9e6e027f5",
+    "name": "Thư viện số (API)",
+    "description": "Mượn và trả sách",
+    "goal": "Hệ thống quản lý thư viện số cho trường học",
+    "status": "completed",
+    "budget": 12,
+    "costAccrued": 0,
+    "createdAt": "2026-12-03T03:25:58.151Z",
+    "owner": "alice@aicorp.com"
+  },
+  "milestones": [
+    {
+      "id": "b2045280-45f6-4899-8bbf-74f8b40909d9",
+      "title": "**Core Infrastructure & Digital Asset Repository** – Delivery of a secure, cloud-based backend archi",
+      "status": "pending",
+      "dueDate": null
+    },
+    {
+      "id": "b5bb7e39-23c3-4425-8153-b8db97e411d1",
+      "title": "**User Experience & Access Control Framework** – Delivery of an intuitive, responsive web-based inte",
+      "status": "pending",
+      "dueDate": null
+    },
+    {
+      "id": "2de7be56-ebd2-4e80-9131-06b73b59c6c8",
+      "title": "**Engagement & Analytical Dashboard Suite** – Delivery of an administrative toolkit featuring real-t",
+      "status": "pending",
+      "dueDate": null
+    },
+    {
+      "id": "757c3026-e81e-40dd-8dcd-69217996fa1d",
+      "title": "**System Hardening & Deployment Readiness** – Final delivery of a fully tested platform including se",
+      "status": "pending",
+      "dueDate": null
+    }
+  ],
+  "tasks": [
+    {
+      "id": "59a13152-cf14-46da-8d88-eed89a4dbf5f",
+      "title": "**UC-001: Implement Search Engine API** – Develop the backend search service with filtering capabilities (by category, author, and title) and integrate with the frontend search bar. **Complexity: High",
+      "status": "done",
+      "priority": "medium",
+      "assignedAgent": null,
+      "milestone": null,
+      "actualCost": 0,
+      "createdAt": "2026-12-03T03:26:22.814Z",
+      "updatedAt": "2026-12-03T03:26:52.816Z"
+    },
+    {
+      "id": "7f738f06-4986-4d6c-aa33-85ee4aa62946",
+      "title": "**UC-002: Implement Digital Resource Borrowing Logic** – Build the borrowing workflow, including availability checks, user limit validation, and updating the resource status in the database. **Complex",
+      "status": "done",
+      "priority": "medium",
+      "assignedAgent": null,
+      "milestone": null,
+      "actualCost": 0,
+      "createdAt": "2026-12-03T03:26:22.821Z",
+      "updatedAt": "2026-12-03T03:26:52.811Z"
+    },
+    {
+      "id": "33e6945b-c581-4392-a8e2-8f6b6b6b0fd7",
+      "title": "**UC-003: Develop Resource Upload Module** – Create an admin interface and backend endpoint to upload digital assets (PDF/e-book files) and map them to metadata in the database. **Complexity: High**",
+      "status": "done",
+      "priority": "medium",
+      "assignedAgent": null,
+      "milestone": null,
+      "actualCost": 0,
+      "createdAt": "2026-12-03T03:26:22.826Z",
+      "updatedAt": "2026-12-03T03:26:52.805Z"
+    },
+    {
+      "id": "f9781dfb-f383-414b-8cb7-61576bf64a9d",
+      "title": "**UC-004: Build User Account Management System** – Implement CRUD operations for user profiles, including role-based access control (Student vs. Librarian) and account authentication. **Complexity: Me",
+      "status": "done",
+      "priority": "medium",
+      "assignedAgent": null,
+      "milestone": null,
+      "actualCost": 0,
+      "createdAt": "2026-12-03T03:26:22.830Z",
+      "updatedAt": "2026-12-03T03:26:52.800Z"
+    },
+    {
+      "id": "d4143113-1aa6-4894-b3af-a1a52ca96ae0",
+      "title": "**UC-005: Create Library Usage Analytics Dashboard** – Develop a reporting engine that aggregates borrowing data and generates visual summaries of resource usage over time. **Complexity: Medium**",
+      "status": "done",
+      "priority": "medium",
+      "assignedAgent": null,
+      "milestone": null,
+      "actualCost": 0,
+      "createdAt": "2026-12-03T03:26:22.835Z",
+      "updatedAt": "2026-12-03T03:26:52.794Z"
+    }
+  ],
+  "workflowRuns": [
+    {
+      "id": "370637e1-d777-4464-afe9-5b8248f760c6",
+      "definition": "ooad-software-project@1.0.0+0c1681ca",
+      "status": "completed",
+      "startedAt": "2026-12-03T03:25:58.185Z",
+      "completedAt": "2026-12-03T03:27:08.026Z",
+      "steps": 7
+    }
+  ],
+  "qualityGates": [
+    {
+      "gateId": "ooad_gate",
+      "passed": true,
+      "at": "2026-12-03T03:26:19.153Z"
+    }
+  ],
+  "ooad": {
+    "useCases": 5,
+    "traceabilityCoverage": 100,
+    "artifacts": 45
+  },
+  "cost": {
+    "projectId": "c1e90f0d-6813-430a-934d-11a9e6e027f5",
+    "generatedAt": "2026-12-03T03:27:18.614Z",
+    "currency": "USD",
+    "total": 0,
+    "totalTokens": 63447,
+    "calls": 16,
+    "fallbackCalls": 16,
+    "avgResponseTimeMs": 2899,
+    "budget": 12,
+    "budgetUsed": 0,
+    "byAgent": [
+      {
+        "key": "ARCHITECT",
+        "cost": 0,
+        "tokens": 22833,
+        "calls": 7,
+        "share": 0
+      },
+      {
+        "key": "BA",
+        "cost": 0,
+        "tokens": 3374,
+        "calls": 1,
+        "share": 0
+      },
+      {
+        "key": "CEO",
+        "cost": 0,
+        "tokens": 5155,
+        "calls": 2,
+        "share": 0
+      },
+      {
+        "key": "DEV",
+        "cost": 0,
+        "tokens": 9967,
+        "calls": 1,
+        "share": 0
+      },
+      {
+        "key": "MARKETING",
+        "cost": 0,
+        "tokens": 2447,
+        "calls": 1,
+        "share": 0
+      },
+      {
+        "key": "PM",
+        "cost": 0,
+        "tokens": 2739,
+        "calls": 1,
+        "share": 0
+      },
+      {
+        "key": "QA",
+        "cost": 0,
+        "tokens": 6513,
+        "calls": 1,
+        "share": 0
+      },
+      {
+        "key": "QC",
+        "cost": 0,
+        "tokens": 10419,
+        "calls": 2,
+        "share": 0
+      }
+    ],
+    "byModel": [
+      {
+        "key": "gemini-3.1-flash-lite",
+        "cost": 0,
+        "tokens": 24134,
+        "calls": 7,
+        "share": 0
+      },
+      {
+        "key": "gemini-3.5-flash-lite",
+        "cost": 0,
+        "tokens": 39313,
+        "calls": 9,
+        "share": 0
+      }
+    ],
+    "byDay": [
+      {
+        "date": "2026-12-03",
+        "cost": 0,
+        "calls": 16
+      }
+    ]
+  },
+  "performance": {
+    "projectId": "c1e90f0d-6813-430a-934d-11a9e6e027f5",
+    "generatedAt": "2026-12-03T03:27:18.613Z",
+    "totalSteps": 15,
+    "overallSuccessRate": 0.9286,
+    "byRole": [
+      {
+        "role": "ARCHITECT",
+        "executions": 2,
+        "completed": 1,
+        "failed": 1,
+        "successRate": 0.5,
+        "avgDurationMs": 6312,
+        "p95DurationMs": 9839,
+        "retries": 0
+      },
+      {
+        "role": "CEO",
+        "executions": 2,
+        "completed": 2,
+        "failed": 0,
+        "successRate": 1,
+        "avgDurationMs": 6190,
+        "p95DurationMs": 8707,
+        "retries": 0
+      },
+      {
+        "role": "(analysis_design)",
+        "executions": 1,
+        "completed": 1,
+        "failed": 0,
+        "successRate": 1,
+        "avgDurationMs": 17767,
+        "p95DurationMs": 17767,
+        "retries": 0
+      },
+      {
+        "role": "(approval)",
+        "executions": 1,
+        "completed": 0,
+        "failed": 0,
+        "successRate": null,
+        "avgDurationMs": 103,
+        "p95DurationMs": 103,
+        "retries": 0
+      },
+      {
+        "role": "(build)",
+        "executions": 1,
+        "completed": 1,
+        "failed": 0,
+        "successRate": 1,
+        "avgDurationMs": 30048,
+        "p95DurationMs": 30048,
+        "retries": 0
+      },
+      {
+        "role": "(ooad_gate)",
+        "executions": 1,
+        "completed": 1,
+        "failed": 0,
+        "successRate": 1,
+        "avgDurationMs": 458,
+        "p95DurationMs": 458,
+        "retries": 0
+      },
+      {
+        "role": "(qa_condition)",
+        "executions": 1,
+        "completed": 1,
+        "failed": 0,
+        "successRate": 1,
+        "avgDurationMs": 5,
+        "p95DurationMs": 5,
+        "retries": 0
+      },
+      {
+        "role": "BA",
+        "executions": 1,
+        "completed": 1,
+        "failed": 0,
+        "successRate": 1,
+        "avgDurationMs": 3508,
+        "p95DurationMs": 3508,
+        "retries": 0
+      },
+      {
+        "role": "DEV",
+        "executions": 1,
+        "completed": 1,
+        "failed": 0,
+        "successRate": 1,
+        "avgDurationMs": 6895,
+        "p95DurationMs": 6895,
+        "retries": 0
+      },
+      {
+        "role": "MARKETING",
+        "executions": 1,
+        "completed": 1,
+        "failed": 0,
+        "successRate": 1,
+        "avgDurationMs": 2277,
+        "p95DurationMs": 2277,
+        "retries": 0
+      },
+      {
+        "role": "PM",
+        "executions": 1,
+        "completed": 1,
+        "failed": 0,
+        "successRate": 1,
+        "avgDurationMs": 2986,
+        "p95DurationMs": 2986,
+        "retries": 0
+      },
+      {
+        "role": "QA",
+        "executions": 1,
+        "completed": 1,
+        "failed": 0,
+        "successRate": 1,
+        "avgDurationMs": 2654,
+        "p95DurationMs": 2654,
+        "retries": 0
+      },
+      {
+        "role": "QC",
+        "executions": 1,
+        "completed": 1,
+        "failed": 0,
+        "successRate": 1,
+        "avgDurationMs": 20269,
+        "p95DurationMs": 20269,
+        "retries": 0
+      }
+    ]
+  }
+}

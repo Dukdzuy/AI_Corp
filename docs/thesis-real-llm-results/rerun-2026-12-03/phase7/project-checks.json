@@ -1,0 +1,190 @@
+[
+  {
+    "id": "0f7dc58e-5c0f-45b1-98d9-99b8df16c775",
+    "label": "Online_Bookstore",
+    "hasServer": true,
+    "hasSmoke": true,
+    "npmInstall": "ok",
+    "jestExit": 0,
+    "suites": "6/6",
+    "testsPassed": 16,
+    "testsFailed": 0,
+    "testsTotal": 16,
+    "smoke": "passed",
+    "failedSuites": [],
+    "serverStarts": true,
+    "health": {
+      "status": 200,
+      "body": "{\"status\":\"ok\",\"routes\":6}"
+    },
+    "api": {
+      "status": 200,
+      "body": "{\"project\":\"Generated Project\",\"routes\":[{\"method\":\"POST\",\"path\":\"/api/customer/handle-requirement-analysis\",\"controller\":\"customerController\",\"handler\":\"handleRequirementAnalysis\"},{\"method\":\"POST\",\"path\":\"/api/customer/handle-system-design\",\"controller\":\"customerController\",\"handler\":\"handleSystemDesign\"},{\"method\":\"POST\",\"path\":\"/api/customer/handle-system-implementation\",\"controller\":\"customerController\",\"handler\":\"handleSystemImplementation\"},{\"method\":\"POST\",\"path\":\"/api/customer/handle-system-testing\",\"controller\":\"customerController\",\"handler\":\"handleSystemTesting\"},{\"method\":\"POST\",\"path\":\"/api/customer/handle-project-status-reporting\",\"controller\":\"customerController\",\"handler\":\"handleProjectStatusReporting\"},{\"method\":\"POST\",\"path\":\"/api/order/get-order\",\"controller\":\"orderController\",\"handler\":\"getOrder\"}]}"
+    },
+    "routeCount": 6,
+    "post": {
+      "path": "/api/customer/handle-requirement-analysis",
+      "status": 200,
+      "body": "{\"status\":\"SUCCESS\",\"useCase\":\"UC-001\",\"message\":\"Requirement analysis completed successfully.\",\"data\":{}}"
+    },
+    "home": 200
+  },
+  {
+    "id": "51efd449-3646-4b0c-bc45-948f517bacec",
+    "label": "Legacy_Billing",
+    "hasServer": true,
+    "hasSmoke": true,
+    "npmInstall": "ok",
+    "jestExit": 1,
+    "suites": "2/6",
+    "testsPassed": 9,
+    "testsFailed": 7,
+    "testsTotal": 16,
+    "smoke": "passed",
+    "failedSuites": [
+      {
+        "file": "UC-005.spec.ts",
+        "message": "…\u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mrepository\u001b[33m.\u001b[39mfindById(id)\u001b[33m;\u001b[39m\n     \u001b[90m  9 |\u001b[39m     \u001b[36mif\u001b[39m (\u001b[33m!\u001b[39mreq) {\n    \u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 10 |\u001b[39m       \u001b[36mthrow\u001b[39m \u001b[36mnew\u001b[39m \u001b[33mError\u001b[39m(\u001b[32m`Requirement with id ${id} not found`\u001b[39m)\u001b[33m;\u001b[39m\n     \u001b[90m    |\u001b[39m             \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n     \u001b[90m 11 |\u001b[39m     }\n     \u001b[90m 12 |\u001b[39m     \u001b[36mreturn\u001b[39m req\u001b[33m;\u001b[39m\n     \u001b[90m 13 |\u001b[39m   }\u001b[0m\n\n      at RequirementService.getById (src/application/services/RequirementService.ts:10:13)\n      at RequirementService.manageProjectDelivery (src/application/services/RequirementService.ts:44:25)\n      at Object.<anonymous> (tests/UC-005.spec.ts:14:20)\n"
+      },
+      {
+        "file": "UC-003.spec.ts",
+        "message": "…eport build failure on syntax errors (Exception Flow)'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m () \u001b[33m=>\u001b[39m {\n     \u001b[90m 19 |\u001b[39m     \u001b[36mconst\u001b[39m result \u001b[33m=\u001b[39m \u001b[36mawait\u001b[39m service\u001b[33m.\u001b[39mimplementSystemComponents({ id\u001b[33m:\u001b[39m \u001b[32m'C1'\u001b[39m\u001b[33m,\u001b[39m sourceCode\u001b[33m:\u001b[39m \u001b[32m'!!!'\u001b[39m\u001b[33m,\u001b[39m repositoryUrl\u001b[33m:\u001b[39m \u001b[32m'git://...'\u001b[39m })\u001b[33m;\u001b[39m\n    \u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 20 |\u001b[39m     expect(result\u001b[33m.\u001b[39msuccess)\u001b[33m.\u001b[39mtoBe(\u001b[36mfalse\u001b[39m)\u001b[33m;\u001b[39m\n     \u001b[90m    |\u001b[39m                            \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n     \u001b[90m 21 |\u001b[39m   })\u001b[33m;\u001b[39m\n     \u001b[90m 22 |\u001b[39m })\u001b[33m;\u001b[39m\u001b[0m\n\n      at Object.<anonymous> (tests/UC-003.spec.ts:20:28)\n"
+      },
+      {
+        "file": "UC-004.spec.ts",
+        "message": "… \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mrepository\u001b[33m.\u001b[39mfindById(id)\u001b[33m;\u001b[39m\n     \u001b[90m  9 |\u001b[39m     \u001b[36mif\u001b[39m (\u001b[33m!\u001b[39mreq) {\n    \u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 10 |\u001b[39m       \u001b[36mthrow\u001b[39m \u001b[36mnew\u001b[39m \u001b[33mError\u001b[39m(\u001b[32m`Requirement with id ${id} not found`\u001b[39m)\u001b[33m;\u001b[39m\n     \u001b[90m    |\u001b[39m             \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n     \u001b[90m 11 |\u001b[39m     }\n     \u001b[90m 12 |\u001b[39m     \u001b[36mreturn\u001b[39m req\u001b[33m;\u001b[39m\n     \u001b[90m 13 |\u001b[39m   }\u001b[0m\n\n      at RequirementService.getById (src/application/services/RequirementService.ts:10:13)\n      at RequirementService.executeSystemTesting (src/application/services/RequirementService.ts:38:25)\n      at Object.<anonymous> (tests/UC-004.spec.ts:14:20)\n"
+      },
+      {
+        "file": "UC-002.spec.ts",
+        "message": "…6mthis\u001b[39m\u001b[33m.\u001b[39mrepository\u001b[33m.\u001b[39mfindById(id)\u001b[33m;\u001b[39m\n     \u001b[90m  9 |\u001b[39m     \u001b[36mif\u001b[39m (\u001b[33m!\u001b[39mreq) {\n    \u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 10 |\u001b[39m       \u001b[36mthrow\u001b[39m \u001b[36mnew\u001b[39m \u001b[33mError\u001b[39m(\u001b[32m`Requirement with id ${id} not found`\u001b[39m)\u001b[33m;\u001b[39m\n     \u001b[90m    |\u001b[39m             \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n     \u001b[90m 11 |\u001b[39m     }\n     \u001b[90m 12 |\u001b[39m     \u001b[36mreturn\u001b[39m req\u001b[33m;\u001b[39m\n     \u001b[90m 13 |\u001b[39m   }\u001b[0m\n\n      at RequirementService.getById (src/application/services/RequirementService.ts:10:13)\n      at RequirementService.designSystemArchitecture (src/application/services/RequirementService.ts:30:25)\n      at Object.<anonymous> (tests/UC-002.spec.ts:14:20)\n"
+      }
+    ],
+    "serverStarts": true,
+    "health": {
+      "status": 200,
+      "body": "{\"status\":\"ok\",\"routes\":5}"
+    },
+    "api": {
+      "status": 200,
+      "body": "{\"project\":\"Generated Project\",\"routes\":[{\"method\":\"POST\",\"path\":\"/api/requirement/handle-analyze-system-requirements\",\"controller\":\"requirementController\",\"handler\":\"handleAnalyzeSystemRequirements\"},{\"method\":\"POST\",\"path\":\"/api/requirement/handle-design-system-architecture\",\"controller\":\"requirementController\",\"handler\":\"handleDesignSystemArchitecture\"},{\"method\":\"POST\",\"path\":\"/api/requirement/handle-execute-system-testing\",\"controller\":\"requirementController\",\"handler\":\"handleExecuteSystemTesting\"},{\"method\":\"POST\",\"path\":\"/api/requirement/handle-manage-project-delivery\",\"controller\":\"requirementController\",\"handler\":\"handleManageProjectDelivery\"},{\"method\":\"POST\",\"path\":\"/api/component/handle-implement-system-components\",\"controller\":\"componentController\",\"handler\":\"handleImplementSystemComponents\"}]}"
+    },
+    "routeCount": 5,
+    "post": {
+      "path": "/api/requirement/handle-analyze-system-requirements",
+      "status": 400,
+      "body": "{\"error\":\"System scope is undefined causing analysis to halt\"}"
+    },
+    "home": 200
+  },
+  {
+    "id": "4f54f0f3-7304-4e59-8dad-6235f181ee10",
+    "label": "Unsafe_Portal",
+    "hasServer": true,
+    "hasSmoke": true,
+    "npmInstall": "ok",
+    "jestExit": 0,
+    "suites": "6/6",
+    "testsPassed": 16,
+    "testsFailed": 0,
+    "testsTotal": 16,
+    "smoke": "passed",
+    "failedSuites": [],
+    "serverStarts": true,
+    "health": {
+      "status": 200,
+      "body": "{\"status\":\"ok\",\"routes\":5}"
+    },
+    "api": {
+      "status": 200,
+      "body": "{\"project\":\"Generated Project\",\"routes\":[{\"method\":\"POST\",\"path\":\"/api/partner/handle-analyze-system-requirements\",\"controller\":\"partnerController\",\"handler\":\"handleAnalyzeSystemRequirements\"},{\"method\":\"POST\",\"path\":\"/api/partner/handle-design-system-architecture\",\"controller\":\"partnerController\",\"handler\":\"handleDesignSystemArchitecture\"},{\"method\":\"POST\",\"path\":\"/api/partner/handle-implement-system-components\",\"controller\":\"partnerController\",\"handler\":\"handleImplementSystemComponents\"},{\"method\":\"POST\",\"path\":\"/api/partner/handle-execute-system-testing\",\"controller\":\"partnerController\",\"handler\":\"handleExecuteSystemTesting\"},{\"method\":\"POST\",\"path\":\"/api/partner/handle-validate-project-delivery\",\"controller\":\"partnerController\",\"handler\":\"handleValidateProjectDelivery\"}]}"
+    },
+    "routeCount": 5,
+    "post": {
+      "path": "/api/partner/handle-analyze-system-requirements",
+      "status": 400,
+      "body": "{\"error\":\"Not implemented: UC-001 Analyze System Requirements\"}"
+    },
+    "home": 200
+  },
+  {
+    "id": "7b6f5c11-e26c-497a-979f-3d45b7ea2151",
+    "label": "Library_Loans_(design)",
+    "hasServer": true,
+    "hasSmoke": true,
+    "npmInstall": "ok",
+    "jestExit": 0,
+    "suites": "1/1",
+    "testsPassed": 1,
+    "testsFailed": 0,
+    "testsTotal": 1,
+    "smoke": "passed",
+    "failedSuites": [],
+    "serverStarts": true,
+    "health": {
+      "status": 200,
+      "body": "{\"status\":\"ok\",\"routes\":5}"
+    },
+    "api": {
+      "status": 200,
+      "body": "{\"project\":\"Generated Project\",\"routes\":[{\"method\":\"POST\",\"path\":\"/api/member/handle-analyze-system-requirements\",\"controller\":\"memberController\",\"handler\":\"handleAnalyzeSystemRequirements\"},{\"method\":\"POST\",\"path\":\"/api/member/handle-design-system-architecture\",\"controller\":\"memberController\",\"handler\":\"handleDesignSystemArchitecture\"},{\"method\":\"POST\",\"path\":\"/api/member/handle-implement-system-components\",\"controller\":\"memberController\",\"handler\":\"handleImplementSystemComponents\"},{\"method\":\"POST\",\"path\":\"/api/member/handle-execute-system-testing\",\"controller\":\"memberController\",\"handler\":\"handleExecuteSystemTesting\"},{\"method\":\"POST\",\"path\":\"/api/member/handle-deliver-final-system\",\"controller\":\"memberController\",\"handler\":\"handleDeliverFinalSystem\"}]}"
+    },
+    "routeCount": 5,
+    "post": {
+      "path": "/api/member/handle-analyze-system-requirements",
+      "status": 400,
+      "body": "{\"error\":\"Not implemented: UC-001 Analyze System Requirements\"}"
+    },
+    "home": 200
+  },
+  {
+    "id": "cbecf08f-9b2a-4598-be1a-3054311ad2f7",
+    "label": "Clinic_Booking",
+    "hasServer": true,
+    "hasSmoke": true,
+    "npmInstall": "ok",
+    "jestExit": 1,
+    "suites": "1/6",
+    "testsPassed": 11,
+    "testsFailed": 5,
+    "testsTotal": 16,
+    "smoke": "passed",
+    "failedSuites": [
+      {
+        "file": "UC-001.spec.ts",
+        "message": "…stakeholder scope revision requests (Alternative Flow)'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m () \u001b[33m=>\u001b[39m { \u001b[90m/* ... */\u001b[39m })\u001b[33m;\u001b[39m\n    \u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 6 |\u001b[39m   it(\u001b[32m'should throw error when requirements are contradictory (Exception Flow)'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m () \u001b[33m=>\u001b[39m { \u001b[36mawait\u001b[39m expect(service\u001b[33m.\u001b[39manalyzeSystemRequirements({}))\u001b[33m.\u001b[39mrejects\u001b[33m.\u001b[39mtoThrow()\u001b[33m;\u001b[39m })\u001b[33m;\u001b[39m\n     \u001b[90m   |\u001b[39m                                                                                                                    \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n     \u001b[90m 7 |\u001b[39m })\u001b[33m;\u001b[39m\u001b[0m\n\n      at Object.<anonymous> (tests/UC-001.spec.ts:6:116)\n"
+      },
+      {
+        "file": "UC-002.spec.ts",
+        "message": "…ld optimize design for performance constraints (Alternative Flow)'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m () \u001b[33m=>\u001b[39m { \u001b[90m/* ... */\u001b[39m })\u001b[33m;\u001b[39m\n    \u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 6 |\u001b[39m   it(\u001b[32m'should fail when technology stack is incompatible (Exception Flow)'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m () \u001b[33m=>\u001b[39m { \u001b[36mawait\u001b[39m expect(service\u001b[33m.\u001b[39mdesignSystemArchitecture({}))\u001b[33m.\u001b[39mrejects\u001b[33m.\u001b[39mtoThrow()\u001b[33m;\u001b[39m })\u001b[33m;\u001b[39m\n     \u001b[90m   |\u001b[39m                                                                                                               \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n     \u001b[90m 7 |\u001b[39m })\u001b[33m;\u001b[39m\u001b[0m\n\n      at Object.<anonymous> (tests/UC-002.spec.ts:6:111)\n"
+      },
+      {
+        "file": "UC-004.spec.ts",
+        "message": "…hould perform performance load simulation (Alternative Flow)'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m () \u001b[33m=>\u001b[39m { \u001b[90m/* ... */\u001b[39m })\u001b[33m;\u001b[39m\n    \u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 6 |\u001b[39m   it(\u001b[32m'should block release when critical bugs are identified (Exception Flow)'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m () \u001b[33m=>\u001b[39m { \u001b[36mawait\u001b[39m expect(service\u001b[33m.\u001b[39mverifySystemQuality({}))\u001b[33m.\u001b[39mrejects\u001b[33m.\u001b[39mtoThrow()\u001b[33m;\u001b[39m })\u001b[33m;\u001b[39m\n     \u001b[90m   |\u001b[39m                                                                                                                    \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n     \u001b[90m 7 |\u001b[39m })\u001b[33m;\u001b[39m\u001b[0m\n\n      at Object.<anonymous> (tests/UC-004.spec.ts:6:116)\n"
+      },
+      {
+        "file": "UC-005.spec.ts",
+        "message": "…t fails (Alternative Flow)'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m () \u001b[33m=>\u001b[39m { \u001b[90m/* ... */\u001b[39m })\u001b[33m;\u001b[39m\n    \u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 6 |\u001b[39m   it(\u001b[32m'should report error when environment configuration prevents deployment (Exception Flow)'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m () \u001b[33m=>\u001b[39m { \u001b[36mawait\u001b[39m expect(service\u001b[33m.\u001b[39mmanageProjectDelivery({}))\u001b[33m.\u001b[39mrejects\u001b[33m.\u001b[39mtoThrow()\u001b[33m;\u001b[39m })\u001b[33m;\u001b[39m\n     \u001b[90m   |\u001b[39m                                                                                                                                    \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n     \u001b[90m 7 |\u001b[39m })\u001b[33m;\u001b[39m\u001b[0m\n\n      at Object.<anonymous> (tests/UC-005.spec.ts:6:132)\n"
+      },
+      {
+        "file": "UC-003.spec.ts",
+        "message": "…   it(\u001b[32m'should perform refactoring based on code review (Alternative Flow)'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m () \u001b[33m=>\u001b[39m { \u001b[90m/* ... */\u001b[39m })\u001b[33m;\u001b[39m\n    \u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 6 |\u001b[39m   it(\u001b[32m'should fail build on integration conflicts (Exception Flow)'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m () \u001b[33m=>\u001b[39m { \u001b[36mawait\u001b[39m expect(service\u001b[33m.\u001b[39mimplementSystemComponents({}))\u001b[33m.\u001b[39mrejects\u001b[33m.\u001b[39mtoThrow()\u001b[33m;\u001b[39m })\u001b[33m;\u001b[39m\n     \u001b[90m   |\u001b[39m                                                                                                        \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n     \u001b[90m 7 |\u001b[39m })\u001b[33m;\u001b[39m\u001b[0m\n\n      at Object.<anonymous> (tests/UC-003.spec.ts:6:104)\n"
+      }
+    ],
+    "serverStarts": true,
+    "health": {
+      "status": 200,
+      "body": "{\"status\":\"ok\",\"routes\":5}"
+    },
+    "api": {
+      "status": 200,
+      "body": "{\"project\":\"Generated Project\",\"routes\":[{\"method\":\"POST\",\"path\":\"/api/doctor/handle-analyze-system-requirements\",\"controller\":\"doctorController\",\"handler\":\"handleAnalyzeSystemRequirements\"},{\"method\":\"POST\",\"path\":\"/api/doctor/handle-design-system-architecture\",\"controller\":\"doctorController\",\"handler\":\"handleDesignSystemArchitecture\"},{\"method\":\"POST\",\"path\":\"/api/doctor/handle-implement-system-components\",\"controller\":\"doctorController\",\"handler\":\"handleImplementSystemComponents\"},{\"method\":\"POST\",\"path\":\"/api/doctor/handle-verify-system-quality\",\"controller\":\"doctorController\",\"handler\":\"handleVerifySystemQuality\"},{\"method\":\"POST\",\"path\":\"/api/doctor/handle-manage-project-delivery\",\"controller\":\"doctorController\",\"handler\":\"handleManageProjectDelivery\"}]}"
+    },
+    "routeCount": 5,
+    "post": {
+      "path": "/api/doctor/handle-analyze-system-requirements",
+      "status": 400,
+      "body": "{\"error\":\"System scope is required for analysis\"}"
+    },
+    "home": 200
+  }
+]

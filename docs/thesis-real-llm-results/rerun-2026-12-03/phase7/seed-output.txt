@@ -1,0 +1,16 @@
+OK    Online Bookstore         completed          
+FAIL  Legacy Billing           failed             
+OK    Unsafe Portal            completed          
+OK    Library Loans (design)   completed          
+FAIL  Clinic Booking           failed             
+
+Accounts (password for both: demo-2026)
+  board_member  board@aicorp.demo
+  viewer        viewer@aicorp.demo
+
+Projects
+  Online Bookstore         completed          Full OOAD workflow: use cases, domain model, UML, layered code, acceptance tests, traceability, marketing
+  Legacy Billing           failed             Code quality: the first code breaks the layering and uses eval, DEV refines it once before QA
+  Unsafe Portal            completed          QA rejects the code (eval in the domain), the workflow loops back to DEV, the second attempt passes
+  Library Loans (design)   completed          Analysis and design only: use cases, domain model and diagrams passed through the OOAD gate
+  Clinic Booking           failed             Waits for the board member's approval: approve it live, then the CEO closes the project

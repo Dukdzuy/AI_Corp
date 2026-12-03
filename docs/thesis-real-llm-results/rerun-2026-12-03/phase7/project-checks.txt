@@ -1,0 +1,25 @@
+
+=== Online_Bookstore (0f7dc58e-5c0f-45b1-98d9-99b8df16c775)
+npm install: ok
+jest: 16/16 passed, 0 failed, suites 6/6, smoke passed
+server: yes, /health 200 {"status":"ok","routes":6}, routes 6, POST /api/customer/handle-requirement-analysis -> 200 {"status":"SUCCESS","useCase":"UC-001","message":"Requirement analysis completed successfully.","data":{}}
+
+=== Legacy_Billing (51efd449-3646-4b0c-bc45-948f517bacec)
+npm install: ok
+jest: 9/16 passed, 7 failed, suites 2/6, smoke passed
+server: yes, /health 200 {"status":"ok","routes":5}, routes 5, POST /api/requirement/handle-analyze-system-requirements -> 400 {"error":"System scope is undefined causing analysis to halt"}
+
+=== Unsafe_Portal (4f54f0f3-7304-4e59-8dad-6235f181ee10)
+npm install: ok
+jest: 16/16 passed, 0 failed, suites 6/6, smoke passed
+server: yes, /health 200 {"status":"ok","routes":5}, routes 5, POST /api/partner/handle-analyze-system-requirements -> 400 {"error":"Not implemented: UC-001 Analyze System Requirements"}
+
+=== Library_Loans_(design) (7b6f5c11-e26c-497a-979f-3d45b7ea2151)
+npm install: ok
+jest: 1/1 passed, 0 failed, suites 1/1, smoke passed
+server: yes, /health 200 {"status":"ok","routes":5}, routes 5, POST /api/member/handle-analyze-system-requirements -> 400 {"error":"Not implemented: UC-001 Analyze System Requirements"}
+
+=== Clinic_Booking (cbecf08f-9b2a-4598-be1a-3054311ad2f7)
+npm install: ok
+jest: 11/16 passed, 5 failed, suites 1/6, smoke passed
+server: yes, /health 200 {"status":"ok","routes":5}, routes 5, POST /api/doctor/handle-analyze-system-requirements -> 400 {"error":"System scope is required for analysis"}

@@ -1,0 +1,5 @@
+
+=== Thu_vien_so_API (c1e90f0d-6813-430a-934d-11a9e6e027f5)
+npm install: ok
+jest: 21/21 passed, 0 failed, suites 6/6, smoke passed
+server: yes, /health 200 {"status":"ok","routes":5}, routes 5, POST /api/digital-resource/handle-search-digital-resource -> 400 {"error":"Not implemented: UC-001 Search Digital Resource"}

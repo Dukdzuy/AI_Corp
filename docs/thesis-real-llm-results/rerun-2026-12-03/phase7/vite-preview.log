@@ -1,0 +1,17 @@
+npm notice run @ai-corp/web@0.1.0 npx
+npm notice run vite preview --config vite.preview.config.mjs
+  [32m➜[39m  [1mLocal[22m:   [36mhttp://127.0.0.1:[1m8080[22m/[39m
+(node:9160) [DEP0060] DeprecationWarning: The `util._extend` API is deprecated. Please use Object.assign() instead.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+[2m10:20:08 AM[22m [31m[1m[vite][22m[39m [31mhttp proxy error at /api/health:[39m
+Error: connect ECONNREFUSED 127.0.0.1:3000
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+[2m10:20:10 AM[22m [31m[1m[vite][22m[39m [31mhttp proxy error at /api/health:[39m
+Error: connect ECONNREFUSED 127.0.0.1:3000
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+[2m10:20:12 AM[22m [31m[1m[vite][22m[39m [31mhttp proxy error at /api/health:[39m
+Error: connect ECONNREFUSED 127.0.0.1:3000
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+[2m10:20:14 AM[22m [31m[1m[vite][22m[39m [31mhttp proxy error at /api/health:[39m
+Error: connect ECONNREFUSED 127.0.0.1:3000
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)

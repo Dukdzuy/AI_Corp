@@ -1,0 +1,100 @@
+[
+  {
+    "id": "06043d86-9b0c-4774-b9bd-c48c2ddf473e",
+    "label": "Thu_vien_so_API",
+    "stubServices": 0,
+    "npmInstall": "ok",
+    "jestExit": 1,
+    "suites": "1/2",
+    "testsPassed": 5,
+    "testsFailed": 1,
+    "testsTotal": 6,
+    "smoke": "passed",
+    "failedTests": [
+      "usecases.spec.ts: UC-005: Báo cáo thống kê mượn trả: Error: expect(received).toBe(expected) // Object.is equality"
+    ],
+    "failedSuites": [],
+    "ucTests": 5,
+    "ucTestsEmpty": 0,
+    "serverStarts": true,
+    "health": {
+      "status": 200,
+      "body": "{\"status\":\"ok\",\"routes\":5}"
+    },
+    "api": {
+      "status": 200,
+      "body": "{\"project\":\"Thư viện số (API)\",\"routes\":[{\"method\":\"POST\",\"path\":\"/api/student/handle-tim-kiem-tai-lieu-so\",\"controller\":\"studentController\",\"handler\":\"handleTimKiemTaiLieuSo\"},{\"method\":\"POST\",\"path\":\"/api/student/handle-muon-tai-lieu-so\",\"controller\":\"studentController\",\"handler\":\"handleMuonTaiLieuSo\"},{\"method\":\"POST\",\"path\":\"/api/student/handle-tra-tai-lieu-so\",\"controller\":\"studentController\",\"handler\":\"handleTraTaiLieuSo\"},{\"method\":\"POST\",\"path\":\"/api/student/handle-quan-ly-danh-muc-tai-lieu\",\"controller\":\"studentController\",\"handler\":\"handleQuanLyDanhMucTaiLieu\"},{\"method\":\"POST\",\"path\":\"/api/student/handle-bao-cao-thong-ke-muon-tra\",\"controller\":\"studentController\",\"handler\":\"handleBaoCaoThongKeMuonTra\"}]}"
+    },
+    "home": 200,
+    "routes": [
+      {
+        "path": "/api/student/handle-tim-kiem-tai-lieu-so",
+        "body": {
+          "keyword": "sample-keyword",
+          "category": "sample-category",
+          "author": "sample-author",
+          "toLowerCase": "sample-toLowerCase"
+        },
+        "status": 200,
+        "real": true,
+        "nullBody": false,
+        "response": "{\"success\":true,\"data\":[]}"
+      },
+      {
+        "path": "/api/student/handle-muon-tai-lieu-so",
+        "body": {
+          "studentId": "id-1",
+          "documentId": "id-1"
+        },
+        "status": 400,
+        "real": false,
+        "nullBody": false,
+        "response": "{\"error\":\"Student not found\"}"
+      },
+      {
+        "path": "/api/student/handle-tra-tai-lieu-so",
+        "body": {
+          "studentId": "id-1",
+          "documentId": "id-1"
+        },
+        "status": 400,
+        "real": false,
+        "nullBody": false,
+        "response": "{\"error\":\"Active loan transaction not found for this student and document\"}"
+      },
+      {
+        "path": "/api/student/handle-quan-ly-danh-muc-tai-lieu",
+        "body": {
+          "action": "2026-12-06T03:52:55.149Z",
+          "id": "id-1",
+          "documentId": "id-1",
+          "title": "Sample title",
+          "author": "sample-author",
+          "category": "sample-category",
+          "status": "PENDING"
+        },
+        "status": 400,
+        "real": false,
+        "nullBody": false,
+        "response": "{\"error\":\"Invalid action\"}"
+      },
+      {
+        "path": "/api/student/handle-bao-cao-thong-ke-muon-tra",
+        "body": {
+          "startDate": "2026-12-06T03:52:55.153Z",
+          "endDate": "2026-12-06T03:52:55.153Z"
+        },
+        "status": 200,
+        "real": true,
+        "nullBody": false,
+        "response": "{\"success\":true,\"report\":{\"startDate\":\"2026-12-06T03:52:55.153Z\",\"endDate\":\"2026-12-06T03:52:55.153Z\",\"totalLoans\":0,\"totalActive\":0,\"totalReturned\":0}}"
+      }
+    ],
+    "routesReal": 2,
+    "routesRealNonNull": 2,
+    "routesTotal": 5,
+    "ucRoutesReal": 2,
+    "ucRoutesTotal": 5,
+    "notImplemented": 0
+  }
+]

@@ -1,0 +1,112 @@
+[
+  {
+    "id": "bb51b7c2-4b6d-4568-b312-3085b9a713b4",
+    "label": "Thu_vien_so_API",
+    "stubServices": 0,
+    "npmInstall": "ok",
+    "jestExit": 1,
+    "suites": "2/7",
+    "testsPassed": 10,
+    "testsFailed": 8,
+    "testsTotal": 18,
+    "smoke": "passed",
+    "failedTests": [
+      "UC-003.spec.ts: Main Flow: should return book and update status: Error: Không tìm thấy thông tin mượn sách",
+      "UC-002.spec.ts: Exception Flow: should throw error when limit reached: Error: expect(received).rejects.toThrow()",
+      "UC-004.spec.ts: Main Flow: should add a new book: TypeError: service.quNLDanhMCSCh is not a function",
+      "UC-004.spec.ts: Exception Flow: should throw error for invalid data: TypeError: service.quNLDanhMCSCh is not a function",
+      "UC-004.spec.ts: Alternative Flow: should delete a book: TypeError: service.quNLDanhMCSCh is not a function",
+      "UC-005.spec.ts: Main Flow: should generate report data: TypeError: service.bOCOThNgKMNTr is not a function",
+      "UC-005.spec.ts: Exception Flow: should throw error if librarian not authenticated: TypeError: service.bOCOThNgKMNTr is not a function",
+      "digital-library.spec.ts: UC-002: Học sinh vượt hạn mức mượn tối đa: Error: expect(received).rejects.toThrow()"
+    ],
+    "failedSuites": [],
+    "ucTests": 17,
+    "ucTestsEmpty": 0,
+    "serverStarts": true,
+    "health": {
+      "status": 200,
+      "body": "{\"status\":\"ok\",\"routes\":5}"
+    },
+    "api": {
+      "status": 200,
+      "body": "{\"project\":\"Thư viện số (API)\",\"routes\":[{\"method\":\"POST\",\"path\":\"/api/student/handle-tmki-mtili-us\",\"controller\":\"studentController\",\"handler\":\"handleTMKiMTILiUS\"},{\"method\":\"POST\",\"path\":\"/api/student/handle-mnsch-kthu-ts\",\"controller\":\"studentController\",\"handler\":\"handleMNSChKThuTS\"},{\"method\":\"POST\",\"path\":\"/api/student/handle-tr-sch-kthu-ts\",\"controller\":\"studentController\",\"handler\":\"handleTrSChKThuTS\"},{\"method\":\"POST\",\"path\":\"/api/student/handle-qu-nldanh-mcsch\",\"controller\":\"studentController\",\"handler\":\"handleQuNLDanhMCSCh\"},{\"method\":\"POST\",\"path\":\"/api/student/handle-bocoth-ng-kmntr\",\"controller\":\"studentController\",\"handler\":\"handleBOCOThNgKMNTr\"}]}"
+    },
+    "home": 200,
+    "routes": [
+      {
+        "path": "/api/student/handle-tmki-mtili-us",
+        "body": {
+          "keyword": "sample-keyword",
+          "author": "sample-author",
+          "category": "sample-category",
+          "publicationYear": 2,
+          "language": 2
+        },
+        "status": 200,
+        "real": true,
+        "nullBody": false,
+        "response": "[]"
+      },
+      {
+        "path": "/api/student/handle-mnsch-kthu-ts",
+        "body": {
+          "studentId": "id-1",
+          "digitalBookId": "id-1"
+        },
+        "status": 200,
+        "real": true,
+        "nullBody": false,
+        "response": "{\"loan\":{\"id\":\"loan_avjmbsz\",\"loanId\":\"loan_avjmbsz\",\"borrowDate\":\"2026-12-03T03:44:15.809Z\",\"dueDate\":\"2026-12-17T03:44:15.809Z\",\"status\":\"BORROWED\",\"studentId\":\"id-1\",\"digitalBookId\":\"id-1\"},\"readingLink\":\"https://library.school.edu/read/id-1?token=loan_avjmbsz\"}"
+      },
+      {
+        "path": "/api/student/handle-tr-sch-kthu-ts",
+        "body": {
+          "loanId": "loan_avjmbsz"
+        },
+        "status": 200,
+        "real": true,
+        "nullBody": false,
+        "response": "{\"message\":\"Trả sách thành công và đã giải phóng tài nguyên\",\"bookId\":\"id-1\"}"
+      },
+      {
+        "path": "/api/student/handle-qu-nldanh-mcsch",
+        "body": {
+          "librarianId": "loan_avjmbsz",
+          "action": "2026-12-06T03:44:15.814Z",
+          "bookDetails": "sample-bookDetails",
+          "title": "Sample title",
+          "author": "sample-author",
+          "isbn": "sample-isbn",
+          "category": "sample-category",
+          "availableQuantity": 2,
+          "filePath": "sample-filePath",
+          "description": "Requested by the customer"
+        },
+        "status": 400,
+        "real": false,
+        "nullBody": false,
+        "response": "{\"error\":\"Thủ thư chưa đăng nhập hoặc không có quyền quản trị\"}"
+      },
+      {
+        "path": "/api/student/handle-bocoth-ng-kmntr",
+        "body": {
+          "librarianId": "loan_avjmbsz",
+          "reportType": "sample-reportType",
+          "startDate": "2026-12-06T03:44:15.818Z",
+          "endDate": "2026-12-06T03:44:15.818Z"
+        },
+        "status": 400,
+        "real": false,
+        "nullBody": false,
+        "response": "{\"error\":\"Thủ thư chưa đăng nhập\"}"
+      }
+    ],
+    "routesReal": 3,
+    "routesRealNonNull": 3,
+    "routesTotal": 5,
+    "ucRoutesReal": 3,
+    "ucRoutesTotal": 5,
+    "notImplemented": 0
+  }
+]

@@ -1,0 +1,479 @@
+{
+  "period": {
+    "start": "2026-11-03T03:39:28.793Z",
+    "end": "2026-12-03T03:39:28.794Z",
+    "previousStart": "2026-10-04T03:39:28.792Z"
+  },
+  "generatedAt": "2026-12-03T03:39:28.793Z",
+  "roles": [
+    {
+      "agentRole": "ARCHITECT",
+      "executionCount": 5,
+      "completed": 5,
+      "failed": 0,
+      "successRate": 1,
+      "avgDurationMs": 8976,
+      "p95DurationMs": 9951,
+      "retries": 0,
+      "totalCost": 0,
+      "costPerExecution": 0,
+      "costPerSuccess": 0,
+      "quality": {
+        "value": 1,
+        "basis": "OOAD gate passed",
+        "samples": 5
+      },
+      "previous": {
+        "agentRole": "ARCHITECT",
+        "executionCount": 0,
+        "completed": 0,
+        "failed": 0,
+        "successRate": null,
+        "avgDurationMs": 0,
+        "p95DurationMs": 0,
+        "retries": 0,
+        "totalCost": 0,
+        "costPerExecution": null,
+        "costPerSuccess": null,
+        "quality": {
+          "value": null,
+          "basis": "OOAD gate passed",
+          "samples": 0
+        }
+      },
+      "trend": {
+        "successRateDelta": null,
+        "avgDurationChange": null,
+        "costPerExecutionChange": null,
+        "qualityDelta": null
+      },
+      "rank": 1,
+      "recentOutcomes": [
+        "completed",
+        "completed",
+        "completed",
+        "completed",
+        "completed"
+      ]
+    },
+    {
+      "agentRole": "BA",
+      "executionCount": 5,
+      "completed": 5,
+      "failed": 0,
+      "successRate": 1,
+      "avgDurationMs": 3426,
+      "p95DurationMs": 4522,
+      "retries": 0,
+      "totalCost": 0,
+      "costPerExecution": 0,
+      "costPerSuccess": 0,
+      "quality": {
+        "value": 1,
+        "basis": "succeeded without retry",
+        "samples": 5
+      },
+      "previous": {
+        "agentRole": "BA",
+        "executionCount": 0,
+        "completed": 0,
+        "failed": 0,
+        "successRate": null,
+        "avgDurationMs": 0,
+        "p95DurationMs": 0,
+        "retries": 0,
+        "totalCost": 0,
+        "costPerExecution": null,
+        "costPerSuccess": null,
+        "quality": {
+          "value": null,
+          "basis": "succeeded without retry",
+          "samples": 0
+        }
+      },
+      "trend": {
+        "successRateDelta": null,
+        "avgDurationChange": null,
+        "costPerExecutionChange": null,
+        "qualityDelta": null
+      },
+      "rank": 2,
+      "recentOutcomes": [
+        "completed",
+        "completed",
+        "completed",
+        "completed",
+        "completed"
+      ]
+    },
+    {
+      "agentRole": "CEO",
+      "executionCount": 10,
+      "completed": 10,
+      "failed": 0,
+      "successRate": 1,
+      "avgDurationMs": 2367,
+      "p95DurationMs": 3745,
+      "retries": 0,
+      "totalCost": 0,
+      "costPerExecution": 0,
+      "costPerSuccess": 0,
+      "quality": {
+        "value": 1,
+        "basis": "succeeded without retry",
+        "samples": 10
+      },
+      "previous": {
+        "agentRole": "CEO",
+        "executionCount": 0,
+        "completed": 0,
+        "failed": 0,
+        "successRate": null,
+        "avgDurationMs": 0,
+        "p95DurationMs": 0,
+        "retries": 0,
+        "totalCost": 0,
+        "costPerExecution": null,
+        "costPerSuccess": null,
+        "quality": {
+          "value": null,
+          "basis": "succeeded without retry",
+          "samples": 0
+        }
+      },
+      "trend": {
+        "successRateDelta": null,
+        "avgDurationChange": null,
+        "costPerExecutionChange": null,
+        "qualityDelta": null
+      },
+      "rank": 3,
+      "recentOutcomes": [
+        "completed",
+        "completed",
+        "completed",
+        "completed",
+        "completed",
+        "completed",
+        "completed",
+        "completed",
+        "completed",
+        "completed"
+      ]
+    },
+    {
+      "agentRole": "MARKETING",
+      "executionCount": 4,
+      "completed": 4,
+      "failed": 0,
+      "successRate": 1,
+      "avgDurationMs": 1553,
+      "p95DurationMs": 1892,
+      "retries": 0,
+      "totalCost": 0,
+      "costPerExecution": 0,
+      "costPerSuccess": 0,
+      "quality": {
+        "value": 1,
+        "basis": "succeeded without retry",
+        "samples": 4
+      },
+      "previous": {
+        "agentRole": "MARKETING",
+        "executionCount": 0,
+        "completed": 0,
+        "failed": 0,
+        "successRate": null,
+        "avgDurationMs": 0,
+        "p95DurationMs": 0,
+        "retries": 0,
+        "totalCost": 0,
+        "costPerExecution": null,
+        "costPerSuccess": null,
+        "quality": {
+          "value": null,
+          "basis": "succeeded without retry",
+          "samples": 0
+        }
+      },
+      "trend": {
+        "successRateDelta": null,
+        "avgDurationChange": null,
+        "costPerExecutionChange": null,
+        "qualityDelta": null
+      },
+      "rank": 4,
+      "recentOutcomes": [
+        "completed",
+        "completed",
+        "completed",
+        "completed"
+      ]
+    },
+    {
+      "agentRole": "PM",
+      "executionCount": 4,
+      "completed": 4,
+      "failed": 0,
+      "successRate": 1,
+      "avgDurationMs": 2329,
+      "p95DurationMs": 2644,
+      "retries": 0,
+      "totalCost": 0,
+      "costPerExecution": 0,
+      "costPerSuccess": 0,
+      "quality": {
+        "value": 1,
+        "basis": "succeeded without retry",
+        "samples": 4
+      },
+      "previous": {
+        "agentRole": "PM",
+        "executionCount": 0,
+        "completed": 0,
+        "failed": 0,
+        "successRate": null,
+        "avgDurationMs": 0,
+        "p95DurationMs": 0,
+        "retries": 0,
+        "totalCost": 0,
+        "costPerExecution": null,
+        "costPerSuccess": null,
+        "quality": {
+          "value": null,
+          "basis": "succeeded without retry",
+          "samples": 0
+        }
+      },
+      "trend": {
+        "successRateDelta": null,
+        "avgDurationChange": null,
+        "costPerExecutionChange": null,
+        "qualityDelta": null
+      },
+      "rank": 5,
+      "recentOutcomes": [
+        "completed",
+        "completed",
+        "completed",
+        "completed"
+      ]
+    },
+    {
+      "agentRole": "QA",
+      "executionCount": 5,
+      "completed": 5,
+      "failed": 0,
+      "successRate": 1,
+      "avgDurationMs": 2812,
+      "p95DurationMs": 4779,
+      "retries": 0,
+      "totalCost": 0,
+      "costPerExecution": 0,
+      "costPerSuccess": 0,
+      "quality": {
+        "value": 1,
+        "basis": "succeeded without retry",
+        "samples": 5
+      },
+      "previous": {
+        "agentRole": "QA",
+        "executionCount": 0,
+        "completed": 0,
+        "failed": 0,
+        "successRate": null,
+        "avgDurationMs": 0,
+        "p95DurationMs": 0,
+        "retries": 0,
+        "totalCost": 0,
+        "costPerExecution": null,
+        "costPerSuccess": null,
+        "quality": {
+          "value": null,
+          "basis": "succeeded without retry",
+          "samples": 0
+        }
+      },
+      "trend": {
+        "successRateDelta": null,
+        "avgDurationChange": null,
+        "costPerExecutionChange": null,
+        "qualityDelta": null
+      },
+      "rank": 6,
+      "recentOutcomes": [
+        "completed",
+        "completed",
+        "completed",
+        "completed",
+        "completed"
+      ]
+    },
+    {
+      "agentRole": "DEV",
+      "executionCount": 5,
+      "completed": 5,
+      "failed": 0,
+      "successRate": 1,
+      "avgDurationMs": 12393,
+      "p95DurationMs": 17608,
+      "retries": 0,
+      "totalCost": 0,
+      "costPerExecution": 0,
+      "costPerSuccess": 0,
+      "quality": {
+        "value": 0.8,
+        "basis": "QA reviews approved",
+        "samples": 5
+      },
+      "previous": {
+        "agentRole": "DEV",
+        "executionCount": 0,
+        "completed": 0,
+        "failed": 0,
+        "successRate": null,
+        "avgDurationMs": 0,
+        "p95DurationMs": 0,
+        "retries": 0,
+        "totalCost": 0,
+        "costPerExecution": null,
+        "costPerSuccess": null,
+        "quality": {
+          "value": null,
+          "basis": "QA reviews approved",
+          "samples": 0
+        }
+      },
+      "trend": {
+        "successRateDelta": null,
+        "avgDurationChange": null,
+        "costPerExecutionChange": null,
+        "qualityDelta": null
+      },
+      "rank": 7,
+      "recentOutcomes": [
+        "completed",
+        "completed",
+        "completed",
+        "completed",
+        "completed"
+      ]
+    },
+    {
+      "agentRole": "QC",
+      "executionCount": 5,
+      "completed": 5,
+      "failed": 0,
+      "successRate": 1,
+      "avgDurationMs": 5357,
+      "p95DurationMs": 7845,
+      "retries": 0,
+      "totalCost": 0,
+      "costPerExecution": 0,
+      "costPerSuccess": 0,
+      "quality": {
+        "value": 0.8,
+        "basis": "QC verifications passed",
+        "samples": 5
+      },
+      "previous": {
+        "agentRole": "QC",
+        "executionCount": 0,
+        "completed": 0,
+        "failed": 0,
+        "successRate": null,
+        "avgDurationMs": 0,
+        "p95DurationMs": 0,
+        "retries": 0,
+        "totalCost": 0,
+        "costPerExecution": null,
+        "costPerSuccess": null,
+        "quality": {
+          "value": null,
+          "basis": "QC verifications passed",
+          "samples": 0
+        }
+      },
+      "trend": {
+        "successRateDelta": null,
+        "avgDurationChange": null,
+        "costPerExecutionChange": null,
+        "qualityDelta": null
+      },
+      "rank": 8,
+      "recentOutcomes": [
+        "completed",
+        "completed",
+        "completed",
+        "completed",
+        "completed"
+      ]
+    }
+  ],
+  "daily": [
+    {
+      "date": "2026-12-03",
+      "role": "ARCHITECT",
+      "executions": 5,
+      "successRate": 1
+    },
+    {
+      "date": "2026-12-03",
+      "role": "BA",
+      "executions": 5,
+      "successRate": 1
+    },
+    {
+      "date": "2026-12-03",
+      "role": "CEO",
+      "executions": 10,
+      "successRate": 1
+    },
+    {
+      "date": "2026-12-03",
+      "role": "DEV",
+      "executions": 5,
+      "successRate": 1
+    },
+    {
+      "date": "2026-12-03",
+      "role": "MARKETING",
+      "executions": 4,
+      "successRate": 1
+    },
+    {
+      "date": "2026-12-03",
+      "role": "PM",
+      "executions": 4,
+      "successRate": 1
+    },
+    {
+      "date": "2026-12-03",
+      "role": "QA",
+      "executions": 5,
+      "successRate": 1
+    },
+    {
+      "date": "2026-12-03",
+      "role": "QC",
+      "executions": 5,
+      "successRate": 1
+    }
+  ],
+  "heatmap": [
+    {
+      "weekday": 4,
+      "hour": 3,
+      "count": 43
+    }
+  ],
+  "qaPrediction": {
+    "samples": 5,
+    "truePass": 4,
+    "trueFail": 0,
+    "falsePass": 1,
+    "falseFail": 0,
+    "accuracy": 0.8
+  },
+  "anomalies": []
+}

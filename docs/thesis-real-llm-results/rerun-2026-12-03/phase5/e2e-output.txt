@@ -1,0 +1,47 @@
+PASS  health is public
+PASS  projects need a token
+PASS  admin has every permission  — 13 permissions
+PASS  admin makes Bob a viewer
+PASS  role change applies to the existing token
+PASS  viewer cannot create a project
+PASS  viewer can list projects
+PASS  viewer cannot read the audit log
+PASS  board member cannot manage users
+PASS  last admin cannot be demoted
+PASS  webhook secret returned once
+PASS  test delivery succeeds
+PASS  API key issued (token shown once)
+PASS  viewer cannot grant beyond role
+PASS  key with a scope beyond the role is refused
+PASS  API key rejected outside /api/v1
+PASS  API key limited to its scopes
+PASS  wrong API key rejected
+PASS  project created through /api/v1 with the key  — /api/v1/projects/c1e90f0d-6813-430a-934d-11a9e6e027f5/status
+PASS  status endpoint follows the run  — paused at approval, 5 steps, coverage 100
+PASS  another board member cannot answer Alice's approval
+PASS  viewer cannot approve
+PASS  run completes after approval
+PASS  another board member cannot edit the project
+PASS  update audited with before/after  — [{"to":12,"from":5,"field":"budget"}]
+PASS  export through the API key  — status 200
+PASS  API key rate limited (429 + Retry-After)  — limit 20
+PASS  login rate limited (10 per minute per IP + email)  — 10 failed logins first
+PASS  export json  — thu-vien-so-api-2026-12-03.json, 9288 bytes
+PASS  export csv  — thu-vien-so-api-2026-12-03-tasks.csv, 1631 bytes
+PASS  export pdf  — thu-vien-so-api-2026-12-03.pdf, 40655 bytes
+PASS  viewer reads the cost report  — $0 over 16 calls, 8 agents
+PASS  performance report  — ARCHITECT 2x 50%, CEO 2x 100%, (analysis_design) 1x 100%
+PASS  weekly report written once per week  — 2026-W49: reports/weekly-2026-W49.md
+PASS  weekly report readable in Artifacts
+PASS  audit has user, system and agent actions  — access.denied, agent.error, agent.task_completed, api_key.create, approval.approve, approval.requested, auth.login, auth.register, project.create, project.export, project.update, quality.gate.evaluated, report.generated, report.weekly_run, user.role_change, webhook.create, workflow.completed, workflow.started
+PASS  failed logins detected as an anomaly  — 10 failed logins for account carol@aicorp.com within 15 min | 10 failed logins for ip ::1 within 15 min
+PASS  audit CSV export  — 8 rows
+PASS  webhooks delivered for the run  — webhook.test, project.created, workflow.started, quality.gate.evaluated, approval.requested, workflow.completed, report.generated
+PASS  every delivery correctly signed  — 9 deliveries
+PASS  deliveries recorded  — 9 rows
+PASS  OpenAPI documents /api/v1  — 13 paths
+PASS  revoked key rejected
+PASS  deactivated user loses access at once
+
+44/44 checks passed; projectId c1e90f0d-6813-430a-934d-11a9e6e027f5
+exit 0

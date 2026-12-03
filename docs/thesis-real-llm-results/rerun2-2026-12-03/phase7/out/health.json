@@ -1,0 +1,22 @@
+{
+  "status": "healthy",
+  "timestamp": "2026-12-03T03:39:22.237Z",
+  "uptimeSeconds": 224,
+  "checks": [
+    {
+      "name": "database",
+      "status": "healthy",
+      "latencyMs": 4
+    },
+    {
+      "name": "redis",
+      "status": "healthy",
+      "latencyMs": 3
+    },
+    {
+      "name": "ninerouter",
+      "status": "healthy",
+      "latencyMs": 16
+    }
+  ]
+}

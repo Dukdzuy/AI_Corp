@@ -1,0 +1,826 @@
+[
+  {
+    "id": "cca51734-04a3-4102-aedb-c90ca453361f",
+    "label": "Online_Bookstore",
+    "stubServices": 0,
+    "npmInstall": "ok",
+    "jestExit": 0,
+    "suites": "2/2",
+    "testsPassed": 6,
+    "testsFailed": 0,
+    "testsTotal": 6,
+    "smoke": "passed",
+    "failedTests": [],
+    "failedSuites": [],
+    "ucTests": 5,
+    "ucTestsEmpty": 0,
+    "serverStarts": true,
+    "health": {
+      "status": 200,
+      "body": "{\"status\":\"ok\",\"routes\":21}"
+    },
+    "api": {
+      "status": 200,
+      "body": "…i/book-service/manage-catalogue\",\"controller\":\"bookService\",\"handler\":\"manageCatalogue\"},{\"method\":\"POST\",\"path\":\"/api/book-service/update-stock-levels\",\"controller\":\"bookService\",\"handler\":\"updateStockLevels\"},{\"method\":\"POST\",\"path\":\"/api/order-service/get-by-id\",\"controller\":\"orderService\",\"handler\":\"getById\"},{\"method\":\"POST\",\"path\":\"/api/order-service/place-order\",\"controller\":\"orderService\",\"handler\":\"placeOrder\"},{\"method\":\"POST\",\"path\":\"/api/order-service/cancel-order\",\"controller\":\"orderService\",\"handler\":\"cancelOrder\"},{\"method\":\"POST\",\"path\":\"/api/book-repository/find-by-id\",\"controller\":\"bookRepository\",\"handler\":\"findById\"},{\"method\":\"POST\",\"path\":\"/api/book-repository/find-by-isbn\",\"controller\":\"bookRepository\",\"handler\":\"findByIsbn\"},{\"method\":\"POST\",\"path\":\"/api/book-repository/find-all\",\"controller\":\"bookRepository\",\"handler\":\"findAll\"},{\"method\":\"POST\",\"path\":\"/api/book-repository/save\",\"controller\":\"bookRepository\",\"handler\":\"save\"},{\"method\":\"POST\",\"path\":\"/api/book-repository/delete\",\"controller\":\"bookRepository\",\"handler\":\"delete\"},{\"method\":\"POST\",\"path\":\"/api/order-repository/find-by-id\",\"controller\":\"orderRepository\",\"handler\":\"findById\"},{\"method\":\"POST\",\"path\":\"/api/order-repository/find-all\",\"controller\":\"orderRepository\",\"handler\":\"findAll\"},{\"method\":\"POST\",\"path\":\"/api/order-repository/save\",\"controller\":\"orderRepository\",\"handler\":\"save\"},{\"method\":\"POST\",\"path\":\"/api/order-repository/delete\",\"controller\":\"orderRepository\",\"handler\":\"delete\"}]}"
+    },
+    "home": 200,
+    "routes": [
+      {
+        "path": "/api/order/handle-place-order",
+        "body": {
+          "customerId": "id-1",
+          "items": [
+            {
+              "id": "id-1",
+              "quantity": 1
+            }
+          ],
+          "quantity": 2
+        },
+        "status": 400,
+        "real": false,
+        "nullBody": false,
+        "response": "{\"error\":\"Cannot read properties of undefined (reading 'street')\"}"
+      },
+      {
+        "path": "/api/book/handle-browse-catalogue",
+        "body": {
+          "category": "sample-category",
+          "searchTerm": "sample-searchTerm"
+        },
+        "status": 400,
+        "real": false,
+        "nullBody": false,
+        "response": "{\"error\":\"No books found for criteria\"}"
+      },
+      {
+        "path": "/api/book/handle-manage-catalogue",
+        "body": {
+          "id": "id-1",
+          "isbn": "sample-isbn",
+          "title": "Sample title",
+          "description": "Requested by the customer",
+          "category": "sample-category",
+          "price": 100,
+          "currency": "sample-currency",
+          "stockQuantity": 2
+        },
+        "status": 200,
+        "real": true,
+        "nullBody": false,
+        "response": "{\"success\":true,\"bookId\":\"id-1\",\"message\":\"Catalogue updated successfully\"}"
+      },
+      {
+        "path": "/api/book/handle-update-stock-levels",
+        "body": {
+          "bookId": "id-1",
+          "quantity": 2
+        },
+        "status": 200,
+        "real": true,
+        "nullBody": false,
+        "response": "{\"success\":true,\"bookId\":\"id-1\",\"newStockQuantity\":2,\"message\":\"Stock quantity updated\"}"
+      },
+      {
+        "path": "/api/order/handle-cancel-order",
+        "body": {
+          "orderId": "id-1"
+        },
+        "status": 400,
+        "real": false,
+        "nullBody": false,
+        "response": "{\"error\":\"Order exists in system check failed: Order not found\"}"
+      },
+      {
+        "path": "/api/order-service/place-order",
+        "body": {
+          "customerId": "id-1",
+          "items": [
+            {
+              "id": "id-1",
+              "quantity": 1
+            }
+          ],
+          "quantity": 2,
+          "shippingAddress": "sample-shippingAddress"
+        },
+        "status": 400,
+        "real": false,
+        "nullBody": false,
+        "response": "{\"error\":\"All address fields are required\"}"
+      },
+      {
+        "path": "/api/book-repository/save",
+        "body": {
+          "id": "id-1",
+          "isbn": "sample-isbn",
+          "title": "Sample title",
+          "description": "Requested by the customer",
+          "category": "sample-category",
+          "price": 100,
+          "stockQuantity": 2
+        },
+        "status": 200,
+        "real": true,
+        "nullBody": true,
+        "response": "null"
+      },
+      {
+        "path": "/api/order-repository/save",
+        "body": {
+          "id": "id-1",
+          "isbn": "sample-isbn",
+          "title": "Sample title",
+          "description": "Requested by the customer",
+          "category": "sample-category",
+          "price": 100,
+          "stockQuantity": 2
+        },
+        "status": 200,
+        "real": true,
+        "nullBody": true,
+        "response": "null"
+      },
+      {
+        "path": "/api/book-service/get-by-id",
+        "body": {
+          "id": "id-1"
+        },
+        "status": 400,
+        "real": false,
+        "nullBody": false,
+        "response": "{\"error\":\"Book with id [object Object] not found\"}"
+      },
+      {
+        "path": "/api/book-service/browse-catalogue",
+        "body": {
+          "category": "sample-category",
+          "searchTerm": "sample-searchTerm"
+        },
+        "status": 400,
+        "real": false,
+        "nullBody": false,
+        "response": "{\"error\":\"b.getCategory is not a function\"}"
+      },
+      {
+        "path": "/api/order-service/get-by-id",
+        "body": {
+          "id": "id-1"
+        },
+        "status": 400,
+        "real": false,
+        "nullBody": false,
+        "response": "{\"error\":\"Order with id [object Object] not found\"}"
+      },
+      {
+        "path": "/api/book-repository/find-by-id",
+        "body": {},
+        "status": 200,
+        "real": true,
+        "nullBody": true,
+        "response": "null"
+      },
+      {
+        "path": "/api/book-repository/find-by-isbn",
+        "body": {
+          "isbn": "sample-isbn"
+        },
+        "status": 400,
+        "real": false,
+        "nullBody": false,
+        "response": "{\"error\":\"book.getIsbn is not a function\"}"
+      },
+      {
+        "path": "/api/book-repository/find-all",
+        "body": {},
+        "status": 200,
+        "real": true,
+        "nullBody": false,
+        "response": "[{\"id\":\"id-1\",\"isbn\":\"sample-isbn\",\"title\":\"Sample title\",\"description\":\"Requested by the customer\",\"category\":\"sample-category\",\"price\":100,\"stockQuantity\":2}]"
+      },
+      {
+        "path": "/api/order-repository/find-by-id",
+        "body": {},
+        "status": 200,
+        "real": true,
+        "nullBody": true,
+        "response": "null"
+      },
+      {
+        "path": "/api/order-repository/find-all",
+        "body": {},
+        "status": 200,
+        "real": true,
+        "nullBody": false,
+        "response": "[{\"id\":\"id-1\",\"isbn\":\"sample-isbn\",\"title\":\"Sample title\",\"description\":\"Requested by the customer\",\"category\":\"sample-category\",\"price\":100,\"stockQuantity\":2}]"
+      },
+      {
+        "path": "/api/book-service/manage-catalogue",
+        "body": {
+          "id": "id-1",
+          "isbn": "sample-isbn",
+          "title": "Sample title",
+          "description": "Requested by the customer",
+          "category": "sample-category",
+          "price": 100,
+          "currency": "sample-currency",
+          "stockQuantity": 2
+        },
+        "status": 400,
+        "real": false,
+        "nullBody": false,
+        "response": "{\"error\":\"book.getIsbn is not a function\"}"
+      },
+      {
+        "path": "/api/book-service/update-stock-levels",
+        "body": {
+          "bookId": "id-1",
+          "quantity": 2
+        },
+        "status": 400,
+        "real": false,
+        "nullBody": false,
+        "response": "{\"error\":\"book.updateStock is not a function\"}"
+      },
+      {
+        "path": "/api/order-service/cancel-order",
+        "body": {
+          "orderId": "id-1"
+        },
+        "status": 400,
+        "real": false,
+        "nullBody": false,
+        "response": "{\"error\":\"order.getStatus is not a function\"}"
+      },
+      {
+        "path": "/api/book-repository/delete",
+        "body": {
+          "id": "id-1"
+        },
+        "status": 200,
+        "real": true,
+        "nullBody": true,
+        "response": "null"
+      },
+      {
+        "path": "/api/order-repository/delete",
+        "body": {
+          "id": "id-1"
+        },
+        "status": 200,
+        "real": true,
+        "nullBody": true,
+        "response": "null"
+      }
+    ],
+    "routesReal": 10,
+    "routesRealNonNull": 4,
+    "routesTotal": 21,
+    "ucRoutesReal": 2,
+    "ucRoutesTotal": 5,
+    "notImplemented": 0
+  },
+  {
+    "id": "1de76679-1667-47ee-a1ec-6ba6ab6b6d57",
+    "label": "Legacy_Billing",
+    "stubServices": 0,
+    "npmInstall": "ok",
+    "jestExit": 0,
+    "suites": "3/3",
+    "testsPassed": 11,
+    "testsFailed": 0,
+    "testsTotal": 11,
+    "smoke": "passed",
+    "failedTests": [],
+    "failedSuites": [],
+    "ucTests": 10,
+    "ucTestsEmpty": 0,
+    "serverStarts": true,
+    "health": {
+      "status": 200,
+      "body": "{\"status\":\"ok\",\"routes\":15}"
+    },
+    "api": {
+      "status": 200,
+      "body": "…ent\"},{\"method\":\"POST\",\"path\":\"/api/invoice/handle-generate-overdue-invoice-report\",\"controller\":\"invoiceController\",\"handler\":\"handleGenerateOverdueInvoiceReport\"},{\"method\":\"POST\",\"path\":\"/api/invoice/handle-search-invoice-history\",\"controller\":\"invoiceController\",\"handler\":\"handleSearchInvoiceHistory\"},{\"method\":\"POST\",\"path\":\"/api/order/create-order\",\"controller\":\"orderController\",\"handler\":\"createOrder\"},{\"method\":\"POST\",\"path\":\"/api/payment/handle-record-payment\",\"controller\":\"paymentController\",\"handler\":\"handleRecordPayment\"},{\"method\":\"POST\",\"path\":\"/api/invoice-service/get-by-id\",\"controller\":\"invoiceService\",\"handler\":\"getById\"},{\"method\":\"POST\",\"path\":\"/api/invoice-service/issue-invoice\",\"controller\":\"invoiceService\",\"handler\":\"issueInvoice\"},{\"method\":\"POST\",\"path\":\"/api/invoice-service/cancel-invoice\",\"controller\":\"invoiceService\",\"handler\":\"cancelInvoice\"},{\"method\":\"POST\",\"path\":\"/api/invoice-service/record-payment\",\"controller\":\"invoiceService\",\"handler\":\"recordPayment\"},{\"method\":\"POST\",\"path\":\"/api/invoice-service/generate-overdue-invoice-report\",\"controller\":\"invoiceService\",\"handler\":\"generateOverdueInvoiceReport\"},{\"method\":\"POST\",\"path\":\"/api/invoice-service/search-invoice-history\",\"controller\":\"invoiceService\",\"handler\":\"searchInvoiceHistory\"},{\"method\":\"POST\",\"path\":\"/api/order-service/get-by-id\",\"controller\":\"orderService\",\"handler\":\"getById\"},{\"method\":\"POST\",\"path\":\"/api/order-service/save-order\",\"controller\":\"orderService\",\"handler\":\"saveOrder\"}]}"
+    },
+    "home": 200,
+    "routes": [
+      {
+        "path": "/api/invoice/handle-record-payment",
+        "body": {
+          "invoiceId": "id-1",
+          "amount": 100,
+          "currency": "sample-currency",
+          "paymentDate": "2026-12-06T03:43:24.108Z",
+          "paymentMethod": "sample-paymentMethod"
+        },
+        "status": 400,
+        "real": false,
+        "nullBody": false,
+        "response": "{\"error\":\"Invoice not found\"}"
+      },
+      {
+        "path": "/api/payment/handle-record-payment",
+        "body": {
+          "invoiceId": "id-1",
+          "amount": 100,
+          "currency": "sample-currency",
+          "paymentDate": "2026-12-06T03:43:24.123Z",
+          "paymentMethod": "sample-paymentMethod"
+        },
+        "status": 200,
+        "real": true,
+        "nullBody": false,
+        "response": "{\"success\":true}"
+      },
+      {
+        "path": "/api/invoice/handle-issue-invoice",
+        "body": {
+          "orderId": "id-1",
+          "billingAddress": "sample-billingAddress",
+          "city": "sample-city",
+          "zipCode": "sample-zipCode",
+          "country": 2
+        },
+        "status": 400,
+        "real": false,
+        "nullBody": false,
+        "response": "{\"error\":\"Order not found\"}"
+      },
+      {
+        "path": "/api/invoice/handle-generate-overdue-invoice-report",
+        "body": {
+          "currentDate": "2026-12-06T03:43:24.129Z"
+        },
+        "status": 200,
+        "real": true,
+        "nullBody": false,
+        "response": "{\"reportDate\":\"2026-12-06T03:43:24.129Z\",\"count\":0,\"overdueInvoices\":[]}"
+      },
+      {
+        "path": "/api/invoice/handle-search-invoice-history",
+        "body": {
+          "status": "PENDING",
+          "startDate": "2026-12-06T03:43:24.132Z",
+          "endDate": "2026-12-06T03:43:24.132Z",
+          "orderId": "id-1"
+        },
+        "status": 200,
+        "real": true,
+        "nullBody": false,
+        "response": "{\"count\":0,\"invoices\":[]}"
+      },
+      {
+        "path": "/api/invoice/handle-cancel-invoice",
+        "body": {
+          "invoiceId": "id-1",
+          "reason": "Requested by the customer"
+        },
+        "status": 400,
+        "real": false,
+        "nullBody": false,
+        "response": "{\"error\":\"Invoice not found\"}"
+      },
+      {
+        "path": "/api/order/create-order",
+        "body": {
+          "id": "id-1",
+          "orderId": "id-1",
+          "status": "PENDING",
+          "customerTaxInfo": "sample-customerTaxInfo",
+          "lineItems": "sample-lineItems"
+        },
+        "status": 200,
+        "real": true,
+        "nullBody": false,
+        "response": "{\"success\":true,\"orderId\":\"id-1\",\"id\":\"id-1\"}"
+      },
+      {
+        "path": "/api/invoice-service/record-payment",
+        "body": {
+          "invoiceId": "id-1",
+          "amount": 100,
+          "currency": "sample-currency",
+          "paymentDate": "2026-12-06T03:43:24.138Z",
+          "paymentMethod": "sample-paymentMethod"
+        },
+        "status": 400,
+        "real": false,
+        "nullBody": false,
+        "response": "{\"error\":\"Invoice not found\"}"
+      },
+      {
+        "path": "/api/invoice-service/issue-invoice",
+        "body": {
+          "orderId": "id-1",
+          "billingAddress": "sample-billingAddress",
+          "city": "sample-city",
+          "zipCode": "sample-zipCode",
+          "country": 2
+        },
+        "status": 400,
+        "real": false,
+        "nullBody": false,
+        "response": "{\"error\":\"order.lineItems.reduce is not a function\"}"
+      },
+      {
+        "path": "/api/order-service/save-order",
+        "body": {
+          "id": "id-1",
+          "orderId": "id-1",
+          "status": "PENDING",
+          "customerTaxInfo": "sample-customerTaxInfo",
+          "lineItems": [
+            {
+              "id": "id-1",
+              "quantity": 1
+            }
+          ]
+        },
+        "status": 200,
+        "real": true,
+        "nullBody": true,
+        "response": "null"
+      },
+      {
+        "path": "/api/invoice-service/get-by-id",
+        "body": {
+          "json": "sample-json"
+        },
+        "status": 200,
+        "real": true,
+        "nullBody": true,
+        "response": "null"
+      },
+      {
+        "path": "/api/invoice-service/generate-overdue-invoice-report",
+        "body": {
+          "currentDate": "2026-12-06T03:43:24.144Z"
+        },
+        "status": 200,
+        "real": true,
+        "nullBody": false,
+        "response": "{\"reportDate\":\"2026-12-06T03:43:24.144Z\",\"count\":0,\"overdueInvoices\":[]}"
+      },
+      {
+        "path": "/api/invoice-service/search-invoice-history",
+        "body": {
+          "status": "PENDING",
+          "startDate": "2026-12-06T03:43:24.144Z",
+          "endDate": "2026-12-06T03:43:24.144Z",
+          "orderId": "id-1"
+        },
+        "status": 200,
+        "real": true,
+        "nullBody": false,
+        "response": "{\"count\":0,\"invoices\":[]}"
+      },
+      {
+        "path": "/api/order-service/get-by-id",
+        "body": {
+          "json": "sample-json"
+        },
+        "status": 200,
+        "real": true,
+        "nullBody": true,
+        "response": "null"
+      },
+      {
+        "path": "/api/invoice-service/cancel-invoice",
+        "body": {
+          "invoiceId": "id-1",
+          "reason": "Requested by the customer"
+        },
+        "status": 400,
+        "real": false,
+        "nullBody": false,
+        "response": "{\"error\":\"Invoice not found\"}"
+      }
+    ],
+    "routesReal": 9,
+    "routesRealNonNull": 6,
+    "routesTotal": 15,
+    "ucRoutesReal": 3,
+    "ucRoutesTotal": 6,
+    "notImplemented": 0
+  },
+  {
+    "id": "c16761ec-2a84-4b1d-a62d-99ca5d89c643",
+    "label": "Unsafe_Portal",
+    "stubServices": 0,
+    "npmInstall": "ok",
+    "jestExit": 0,
+    "suites": "2/2",
+    "testsPassed": 7,
+    "testsFailed": 0,
+    "testsTotal": 7,
+    "smoke": "passed",
+    "failedTests": [],
+    "failedSuites": [],
+    "ucTests": 6,
+    "ucTestsEmpty": 0,
+    "serverStarts": true,
+    "health": {
+      "status": 200,
+      "body": "{\"status\":\"ok\",\"routes\":5}"
+    },
+    "api": {
+      "status": 200,
+      "body": "{\"project\":\"Unsafe Portal\",\"routes\":[{\"method\":\"POST\",\"path\":\"/api/purchase-order/handle-submit-purchase-order\",\"controller\":\"purchaseOrderController\",\"handler\":\"handleSubmitPurchaseOrder\"},{\"method\":\"POST\",\"path\":\"/api/purchase-order/handle-cancel-purchase-order\",\"controller\":\"purchaseOrderController\",\"handler\":\"handleCancelPurchaseOrder\"},{\"method\":\"POST\",\"path\":\"/api/purchase-order/handle-approve-purchase-order\",\"controller\":\"purchaseOrderController\",\"handler\":\"handleApprovePurchaseOrder\"},{\"method\":\"POST\",\"path\":\"/api/partner/handle-track-order-status\",\"controller\":\"partnerController\",\"handler\":\"handleTrackOrderStatus\"},{\"method\":\"POST\",\"path\":\"/api/partner/handle-manage-partner-accounts\",\"controller\":\"partnerController\",\"handler\":\"handleManagePartnerAccounts\"}]}"
+    },
+    "home": 200,
+    "routes": [
+      {
+        "path": "/api/purchase-order/handle-submit-purchase-order",
+        "body": {
+          "id": "id-1",
+          "orderId": "id-1",
+          "partnerId": "id-1",
+          "items": [
+            {
+              "id": "id-1",
+              "quantity": 1
+            }
+          ],
+          "quantity": 2,
+          "unitPrice": 100,
+          "inventoryId": "id-1"
+        },
+        "status": 200,
+        "real": true,
+        "nullBody": false,
+        "response": "{\"id\":\"id-1\",\"status\":\"Pending Approval\"}"
+      },
+      {
+        "path": "/api/partner/handle-track-order-status",
+        "body": {
+          "partnerId": "id-1",
+          "orderId": "id-1"
+        },
+        "status": 200,
+        "real": true,
+        "nullBody": false,
+        "response": "{\"id\":\"id-1\",\"orderId\":\"id-1\",\"status\":\"Pending Approval\",\"createdAt\":\"2026-12-03T03:43:34.856Z\",\"lines\":[{\"quantity\":1}]}"
+      },
+      {
+        "path": "/api/purchase-order/handle-cancel-purchase-order",
+        "body": {
+          "id": "id-1",
+          "reason": "Requested by the customer"
+        },
+        "status": 200,
+        "real": true,
+        "nullBody": false,
+        "response": "{\"id\":\"id-1\",\"status\":\"Cancelled\",\"cancellationReason\":\"Requested by the customer\"}"
+      },
+      {
+        "path": "/api/purchase-order/handle-approve-purchase-order",
+        "body": {
+          "id": "id-1",
+          "managerId": "id-1",
+          "comments": "Requested by the customer"
+        },
+        "status": 400,
+        "real": false,
+        "nullBody": false,
+        "response": "{\"error\":\"Order is not in Pending Approval state\"}"
+      },
+      {
+        "path": "/api/partner/handle-manage-partner-accounts",
+        "body": {
+          "id": "id-1",
+          "partnerId": "id-1",
+          "name": "Sample name",
+          "email": "alice@example.com",
+          "isActive": true,
+          "action": "2026-12-06T03:43:34.864Z"
+        },
+        "status": 400,
+        "real": false,
+        "nullBody": false,
+        "response": "{\"error\":\"Account ID not found\"}"
+      }
+    ],
+    "routesReal": 3,
+    "routesRealNonNull": 3,
+    "routesTotal": 5,
+    "ucRoutesReal": 3,
+    "ucRoutesTotal": 5,
+    "notImplemented": 0
+  },
+  {
+    "id": "4b8f4ed5-f2bf-4553-bcc0-cbb27e8303f7",
+    "label": "Library_Loans_(design)",
+    "stubServices": 5,
+    "npmInstall": "ok",
+    "jestExit": 0,
+    "suites": "1/1",
+    "testsPassed": 1,
+    "testsFailed": 0,
+    "testsTotal": 1,
+    "smoke": "passed",
+    "failedTests": [],
+    "failedSuites": [],
+    "ucTests": 0,
+    "ucTestsEmpty": 0,
+    "serverStarts": true,
+    "health": {
+      "status": 200,
+      "body": "{\"status\":\"ok\",\"routes\":5}"
+    },
+    "api": {
+      "status": 200,
+      "body": "{\"project\":\"Library Loans (design)\",\"routes\":[{\"method\":\"POST\",\"path\":\"/api/member/handle-pay-late-fees\",\"controller\":\"memberController\",\"handler\":\"handlePayLateFees\"},{\"method\":\"POST\",\"path\":\"/api/member/handle-manage-member-accounts\",\"controller\":\"memberController\",\"handler\":\"handleManageMemberAccounts\"},{\"method\":\"POST\",\"path\":\"/api/book/handle-borrow-book\",\"controller\":\"bookController\",\"handler\":\"handleBorrowBook\"},{\"method\":\"POST\",\"path\":\"/api/book/handle-return-book\",\"controller\":\"bookController\",\"handler\":\"handleReturnBook\"},{\"method\":\"POST\",\"path\":\"/api/book/handle-reserve-book-on-loan\",\"controller\":\"bookController\",\"handler\":\"handleReserveBookOnLoan\"}]}"
+    },
+    "home": 200,
+    "routes": [
+      {
+        "path": "/api/book/handle-borrow-book",
+        "body": {},
+        "status": 400,
+        "real": false,
+        "nullBody": false,
+        "response": "{\"error\":\"Not implemented: UC-001 Borrow Book\"}"
+      },
+      {
+        "path": "/api/book/handle-return-book",
+        "body": {},
+        "status": 400,
+        "real": false,
+        "nullBody": false,
+        "response": "{\"error\":\"Not implemented: UC-002 Return Book\"}"
+      },
+      {
+        "path": "/api/book/handle-reserve-book-on-loan",
+        "body": {},
+        "status": 400,
+        "real": false,
+        "nullBody": false,
+        "response": "{\"error\":\"Not implemented: UC-003 Reserve Book on Loan\"}"
+      },
+      {
+        "path": "/api/member/handle-pay-late-fees",
+        "body": {},
+        "status": 400,
+        "real": false,
+        "nullBody": false,
+        "response": "{\"error\":\"Not implemented: UC-004 Pay Late Fees\"}"
+      },
+      {
+        "path": "/api/member/handle-manage-member-accounts",
+        "body": {},
+        "status": 400,
+        "real": false,
+        "nullBody": false,
+        "response": "{\"error\":\"Not implemented: UC-005 Manage Member Accounts\"}"
+      }
+    ],
+    "routesReal": 0,
+    "routesRealNonNull": 0,
+    "routesTotal": 5,
+    "ucRoutesReal": 0,
+    "ucRoutesTotal": 5,
+    "notImplemented": 5
+  },
+  {
+    "id": "d627f74e-3d94-42ec-9f42-63db7fd83e15",
+    "label": "Clinic_Booking",
+    "stubServices": 0,
+    "npmInstall": "ok",
+    "jestExit": 0,
+    "suites": "2/2",
+    "testsPassed": 2,
+    "testsFailed": 0,
+    "testsTotal": 2,
+    "smoke": "passed",
+    "failedTests": [],
+    "failedSuites": [],
+    "ucTests": 1,
+    "ucTestsEmpty": 0,
+    "serverStarts": true,
+    "health": {
+      "status": 200,
+      "body": "{\"status\":\"ok\",\"routes\":9}"
+    },
+    "api": {
+      "status": 200,
+      "body": "{\"project\":\"Clinic Booking\",\"routes\":[{\"method\":\"POST\",\"path\":\"/api/appointment/handle-book-appointment\",\"controller\":\"appointmentController\",\"handler\":\"handleBookAppointment\"},{\"method\":\"POST\",\"path\":\"/api/appointment/handle-cancel-appointment\",\"controller\":\"appointmentController\",\"handler\":\"handleCancelAppointment\"},{\"method\":\"POST\",\"path\":\"/api/appointment/handle-confirm-arrival\",\"controller\":\"appointmentController\",\"handler\":\"handleConfirmArrival\"},{\"method\":\"POST\",\"path\":\"/api/appointment/handle-reschedule-appointment\",\"controller\":\"appointmentController\",\"handler\":\"handleRescheduleAppointment\"},{\"method\":\"POST\",\"path\":\"/api/doctor/handle-create-doctor\",\"controller\":\"doctorController\",\"handler\":\"handleCreateDoctor\"},{\"method\":\"POST\",\"path\":\"/api/doctor/handle-get-doctor\",\"controller\":\"doctorController\",\"handler\":\"handleGetDoctor\"},{\"method\":\"POST\",\"path\":\"/api/patient/handle-register-patient\",\"controller\":\"patientController\",\"handler\":\"handleRegisterPatient\"},{\"method\":\"POST\",\"path\":\"/api/patient/handle-get-patient\",\"controller\":\"patientController\",\"handler\":\"handleGetPatient\"},{\"method\":\"POST\",\"path\":\"/api/schedule/handle-publish-weekly-schedule\",\"controller\":\"scheduleController\",\"handler\":\"handlePublishWeeklySchedule\"}]}"
+    },
+    "home": 200,
+    "routes": [
+      {
+        "path": "/api/doctor/handle-create-doctor",
+        "body": {
+          "id": "id-1",
+          "name": "Sample name",
+          "credentials": "sample-credentials"
+        },
+        "status": 200,
+        "real": true,
+        "nullBody": false,
+        "response": "{\"id\":\"id-1\",\"name\":\"Sample name\",\"credentials\":\"sample-credentials\",\"schedules\":[]}"
+      },
+      {
+        "path": "/api/patient/handle-register-patient",
+        "body": {
+          "id": "id-1",
+          "name": "Sample name",
+          "email": "alice@example.com"
+        },
+        "status": 200,
+        "real": true,
+        "nullBody": false,
+        "response": "{\"id\":\"id-1\",\"name\":\"Sample name\",\"email\":\"alice@example.com\"}"
+      },
+      {
+        "path": "/api/schedule/handle-publish-weekly-schedule",
+        "body": {
+          "doctorId": "id-1",
+          "scheduleId": "id-1",
+          "startDate": "2026-12-06T03:43:54.322Z",
+          "endDate": "2026-12-06T03:43:54.322Z",
+          "timeSlots": "2026-12-06T03:43:54.322Z",
+          "endTime": "2026-12-06T03:43:54.322Z"
+        },
+        "status": 200,
+        "real": true,
+        "nullBody": false,
+        "response": "{\"success\":true,\"scheduleId\":\"id-1\",\"doctorId\":\"id-1\",\"slotsCount\":24}"
+      },
+      {
+        "path": "/api/appointment/handle-book-appointment",
+        "body": {
+          "patientId": "id-1",
+          "doctorId": "id-1",
+          "scheduleId": "id-1",
+          "slotStartTime": "2026-12-06T03:43:54.325Z"
+        },
+        "status": 400,
+        "real": false,
+        "nullBody": false,
+        "response": "{\"error\":\"Invalid time value\"}"
+      },
+      {
+        "path": "/api/appointment/handle-reschedule-appointment",
+        "body": {
+          "appointmentId": "id-1",
+          "patientId": "id-1",
+          "newScheduleId": "id-1",
+          "newSlotStartTime": "2026-12-06T03:43:54.329Z"
+        },
+        "status": 400,
+        "real": false,
+        "nullBody": false,
+        "response": "{\"error\":\"Appointment not found\"}"
+      },
+      {
+        "path": "/api/doctor/handle-get-doctor",
+        "body": {
+          "id": "id-1"
+        },
+        "status": 200,
+        "real": true,
+        "nullBody": false,
+        "response": "…lue\":\"Available\"}},{\"startTime\":null,\"endTime\":null,\"status\":{\"value\":\"Available\"}},{\"startTime\":null,\"endTime\":null,\"status\":{\"value\":\"Available\"}},{\"startTime\":null,\"endTime\":null,\"status\":{\"value\":\"Available\"}},{\"startTime\":null,\"endTime\":null,\"status\":{\"value\":\"Available\"}}],\"doctorId\":\"id-1\"}]}"
+      },
+      {
+        "path": "/api/patient/handle-get-patient",
+        "body": {
+          "id": "id-1"
+        },
+        "status": 200,
+        "real": true,
+        "nullBody": false,
+        "response": "{\"id\":\"id-1\",\"name\":\"Sample name\",\"email\":\"alice@example.com\"}"
+      },
+      {
+        "path": "/api/appointment/handle-cancel-appointment",
+        "body": {
+          "appointmentId": "id-1",
+          "patientId": "id-1"
+        },
+        "status": 400,
+        "real": false,
+        "nullBody": false,
+        "response": "{\"error\":\"Appointment not found\"}"
+      },
+      {
+        "path": "/api/appointment/handle-confirm-arrival",
+        "body": {
+          "appointmentId": "id-1"
+        },
+        "status": 400,
+        "real": false,
+        "nullBody": false,
+        "response": "{\"error\":\"Appointment not found\"}"
+      }
+    ],
+    "routesReal": 5,
+    "routesRealNonNull": 5,
+    "routesTotal": 9,
+    "ucRoutesReal": 5,
+    "ucRoutesTotal": 9,
+    "notImplemented": 0
+  }
+]
