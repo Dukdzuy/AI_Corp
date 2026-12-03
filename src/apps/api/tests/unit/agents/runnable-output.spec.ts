@@ -9,6 +9,8 @@ import { JestReportMapper } from '../../../src/modules/agents/services/jest-repo
 import { TestImportCheck } from '../../../src/modules/agents/services/test-import-check';
 import { DevActionStrategy } from '../../../src/modules/agents/strategies/DevActionStrategy';
 import { QcActionStrategy } from '../../../src/modules/agents/strategies/QcActionStrategy';
+import { ProjectTestRunner } from '../../../src/modules/agents/services/project-test-runner.service';
+import { SandboxExecutor } from '../../../src/modules/tools/sandbox.executor';
 import { architecture, domainModel, patterns, useCaseData } from './ooad-fixtures';
 
 /**
@@ -41,6 +43,22 @@ describe('Runnable generated project: skeleton', () => {
     expect(pkg.dependencies.express).toBeDefined();
     expect(pkg.devDependencies['ts-node']).toBeDefined();
   });
+
+  it('passes its smoke test when QC runs it with the local fallback (API node_modules)', async () => {
+    const workspace = new ProjectWorkspace(workspaceDir);
+    await service.writeFiles('runnable', await service.renderSkeleton(designInput));
+    const sandbox = new SandboxExecutor();
+    (sandbox as any).dockerAvailable = false;
+
+    const summary = await new ProjectTestRunner(sandbox, workspace).run('runnable', useCaseData.useCases, {
+      allowLocal: true,
+      localNodeModules: path.join(__dirname, '../../../node_modules'),
+    });
+
+    expect(summary.executed).toBe(true);
+    expect(summary.smoke).toEqual({ passed: 1, failed: 0, failures: [] });
+    expect(QcActionStrategy.serverStarts(summary)).toBe(true);
+  }, 120000);
 
   it('keeps characters that would break the generated HTML or template literals out of the name', () => {
     expect(displayName('Shop `x` <b>${y}</b>')).toBe('Shop x b{y}/b');
