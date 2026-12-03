@@ -45,6 +45,8 @@ export interface TestExecutionSummary {
   byUseCase: Record<string, UseCaseExecution>;
   /** Failing tests that mention no known use case */
   unmappedFailures: string[];
+  /** Results of the generated smoke test (tests/smoke.spec.ts: the HTTP server starts) */
+  smoke?: { passed: number; failed: number; failures: string[] };
   /** Why the tests were not executed, when executed is false */
   reason?: string;
   exitCode?: number;
@@ -52,6 +54,7 @@ export interface TestExecutionSummary {
 }
 
 const UC_ID = /UC-\d{3}/g;
+const SMOKE_FILE = 'smoke.spec.ts';
 
 /**
  * JestReportMapper
@@ -73,6 +76,8 @@ export class JestReportMapper {
     const unmappedFailures: string[] = [];
     let passed = 0;
     let failed = 0;
+    const smoke = { passed: 0, failed: 0, failures: [] as string[] };
+    const smokeEntry = () => smoke;
 
     const entry = (id: string): UseCaseExecution =>
       (byUseCase[id] ||= { useCaseId: id, passed: 0, failed: 0, failingTests: [] });
@@ -81,9 +86,15 @@ export class JestReportMapper {
       const fileIds = this.idsIn(path.basename(file.name), useCases);
       const assertions = (file.assertionResults || []).filter(a => a.status === 'passed' || a.status === 'failed');
 
+      const isSmokeFile = path.basename(file.name) === SMOKE_FILE;
       if (assertions.length === 0 && file.status === 'failed') {
         const testName = `${path.basename(file.name)}: ${this.firstLine(file.message) || 'test file failed to run'}`;
         failed += 1;
+        if (isSmokeFile) {
+          smokeEntry().failed += 1;
+          smokeEntry().failures.push(testName);
+          continue;
+        }
         if (fileIds.length === 0) unmappedFailures.push(testName);
         for (const id of fileIds) {
           entry(id).failed += 1;
@@ -94,6 +105,17 @@ export class JestReportMapper {
 
       for (const assertion of assertions) {
         const testName = assertion.fullName || [...(assertion.ancestorTitles || []), assertion.title].join(' ');
+        if (isSmokeFile || testName.startsWith('SMOKE:')) {
+          if (assertion.status === 'passed') {
+            passed += 1;
+            smokeEntry().passed += 1;
+          } else {
+            failed += 1;
+            smokeEntry().failed += 1;
+            smokeEntry().failures.push(`${testName}: ${this.firstLine(assertion.failureMessages?.[0]) || 'failed'}`);
+          }
+          continue;
+        }
         const titleIds = this.idsIn(testName, useCases);
         const ids = titleIds.length > 0 ? titleIds : fileIds;
         const isPass = assertion.status === 'passed';
@@ -114,7 +136,7 @@ export class JestReportMapper {
       }
     }
 
-    return { executed: true, passed, failed, total: passed + failed, byUseCase, unmappedFailures };
+    return { executed: true, passed, failed, total: passed + failed, byUseCase, unmappedFailures, ...(smoke.passed + smoke.failed > 0 ? { smoke } : {}) };
   }
 
   /** Use case ids in a text: explicit UC-xxx ids, else use case names (case-insensitive) */

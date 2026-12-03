@@ -11,6 +11,8 @@ import { PrismaService } from '../../../prisma/prisma.service';
 import { ProjectWorkspace } from '../../workspace/project-workspace.service';
 import { SourceFile, TraceabilityService, TraceUseCase } from '../services/traceability.service';
 import { ProjectTestRunner } from '../services/project-test-runner.service';
+import { TestImportCheck } from '../services/test-import-check';
+import { PROTECTED_SKELETON_PATHS } from '../services/ooad-view-model';
 
 /**
  * QC (Quality Control) action: product-side verification of the generated project.
@@ -69,6 +71,8 @@ export class QcActionStrategy implements IActionStrategy<QcOutput> {
     // 4. Traceability over the final set of files and the executed results
     const files = testsWritten.length > 0 ? await this.loadFiles(projectId) : sourceFiles;
     const report = this.traceability.build(useCases, entities, files, execution);
+    const smokeLine = QcActionStrategy.smokeSummary(execution);
+    if (smokeLine) report.markdown += `\n## HTTP server\n\n${smokeLine}\n`;
     await this.workspace.writeFile(projectId, 'docs/traceability-matrix.md', report.markdown);
 
     // 5. Persist coverage for the OOAD metrics dashboard
@@ -85,6 +89,7 @@ export class QcActionStrategy implements IActionStrategy<QcOutput> {
         failingUseCases: report.failingUseCases,
         testsPassed: execution.passed,
         testsFailed: execution.failed,
+        serverStarts: QcActionStrategy.serverStarts(execution),
         notExecutedReason: execution.executed ? undefined : execution.reason,
         generatedAt: new Date().toISOString(),
       },
@@ -94,9 +99,12 @@ export class QcActionStrategy implements IActionStrategy<QcOutput> {
       data: { ooadMetadata: updatedMetadata as Prisma.InputJsonValue },
     });
 
-    const qcPassed = TraceabilityService.qcPassed(report);
+    const serverStarts = QcActionStrategy.serverStarts(execution);
+    const qcPassed = TraceabilityService.qcPassed(report) && serverStarts !== false;
     if (!qcPassed) {
-      const reason = report.coveragePercent < TraceabilityService.COVERAGE_THRESHOLD
+      const reason = serverStarts === false
+        ? `The HTTP server of the generated project does not start: ${execution.smoke?.failures[0] || 'smoke test failed'}`
+        : report.coveragePercent < TraceabilityService.COVERAGE_THRESHOLD
         ? `Use case test coverage is ${report.coveragePercent}% (below ${TraceabilityService.COVERAGE_THRESHOLD}%)`
         : `High-priority use cases have failing tests: ${report.failingUseCases.join(', ')}`;
       this.websocketGateway.sendToProject(projectId, {
@@ -156,6 +164,24 @@ export class QcActionStrategy implements IActionStrategy<QcOutput> {
         failingTests: report.failingTests,
       },
     };
+  }
+
+  /**
+   * Whether the generated HTTP server started in the smoke test: true or false when the
+   * smoke test ran, null when it did not (tests not executed, or a project generated before
+   * the smoke test existed), in which case QC does not judge the server.
+   */
+  static serverStarts(execution: { executed: boolean; smoke?: { passed: number; failed: number } }): boolean | null {
+    if (!execution.executed || !execution.smoke) return null;
+    return execution.smoke.failed === 0 && execution.smoke.passed > 0;
+  }
+
+  static smokeSummary(execution: { executed: boolean; smoke?: { passed: number; failed: number; failures: string[] } }): string {
+    const starts = QcActionStrategy.serverStarts(execution);
+    if (starts === null) return '';
+    return starts
+      ? `Smoke test passed: the server starts and answers /health and /api (start it with \`npm install && npm start\`).`
+      : `Smoke test FAILED: ${execution.smoke!.failures.join('; ')}`;
   }
 
   private async loadUseCases(projectId: string, metadata: any): Promise<TraceUseCase[]> {
@@ -224,17 +250,74 @@ RULES:
     });
 
     const written: string[] = [];
+    const tests: { path: string; content: string }[] = [];
     const pattern = /<CODE\s+filepath=["']([^"']+)["']>\s*\n([\s\S]*?)\n\s*<\/CODE>/gi;
     let match: RegExpExecArray | null;
     while ((match = pattern.exec(result.content || '')) !== null) {
       const relativePath = this.workspace.normalize(projectId, match[1]);
-      if (!relativePath || !this.traceability.isTestFile(relativePath)) {
-        this.logger.warn(`QC skipped non-test or unsafe path: ${match[1]}`);
+      if (!relativePath || !this.traceability.isTestFile(relativePath) || PROTECTED_SKELETON_PATHS.includes(relativePath)) {
+        this.logger.warn(`QC skipped non-test, protected or unsafe path: ${match[1]}`);
         continue;
       }
       written.push(await this.workspace.writeFile(projectId, relativePath, match[2]));
+      tests.push({ path: relativePath, content: match[2] });
     }
+    await this.repairImports(projectId, tests, { provider, model, systemPrompt });
     this.logger.log(`QC wrote ${written.length} acceptance test file(s) for project ${projectId}`);
     return written;
+  }
+
+  /**
+   * One repair round for tests that import files that do not exist (e.g. ../mocks/MockRepo):
+   * the LLM gets the missing imports and the real file list and rewrites only those test files.
+   */
+  private async repairImports(
+    projectId: string,
+    tests: { path: string; content: string }[],
+    llm: { provider: any; model: string; systemPrompt: string }
+  ): Promise<void> {
+    if (!tests.length) return;
+    const projectFiles = await this.workspace.listFiles(projectId);
+    const missing = TestImportCheck.missing(tests, projectFiles);
+    if (!missing.length) return;
+    const broken = [...new Set(missing.map(m => m.testFile))];
+    this.logger.warn(`QC tests import ${missing.length} missing file(s): ${missing.map(m => `${m.testFile} -> ${m.specifier}`).join(', ')}`);
+
+    const prompt = `These Jest test files import files that do not exist in the project:
+${missing.map(m => `- ${m.testFile} imports '${m.specifier}'`).join('\n')}
+
+Files that DO exist (paths from the project root):
+${projectFiles.filter(f => f.startsWith('src/')).join('\n')}
+
+Rewrite each listed test file so that it imports only existing files, with paths relative to tests/
+(e.g. ../src/infrastructure/persistence/InMemoryOrderRepository). Do not invent mocks: use the in-memory
+repositories, or a small fake class defined inside the test file. Keep the describe('UC-xxx: ...') names.
+
+${tests.filter(t => broken.includes(t.path)).map(t => `<CODE filepath="${t.path}">\n${t.content}\n</CODE>`).join('\n\n')}
+
+Answer with the complete corrected files in the same <CODE filepath="..."> format.`;
+    try {
+      const result = await llm.provider.chat({
+        messages: [
+          { role: 'system', content: llm.systemPrompt },
+          { role: 'user', content: prompt },
+        ],
+        model: llm.model,
+        maxTokens: 3000,
+      });
+      const pattern = /<CODE\s+filepath=["']([^"']+)["']>\s*\n([\s\S]*?)\n\s*<\/CODE>/gi;
+      let match: RegExpExecArray | null;
+      let repaired = 0;
+      while ((match = pattern.exec(result.content || '')) !== null) {
+        const relativePath = this.workspace.normalize(projectId, match[1]);
+        if (relativePath && broken.includes(relativePath)) {
+          await this.workspace.writeFile(projectId, relativePath, match[2]);
+          repaired += 1;
+        }
+      }
+      this.logger.log(`QC repaired the imports of ${repaired}/${broken.length} test file(s)`);
+    } catch (err: any) {
+      this.logger.warn(`QC import repair skipped: ${err.message}`);
+    }
   }
 }

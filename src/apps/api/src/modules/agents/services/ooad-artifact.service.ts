@@ -13,6 +13,7 @@ import {
   buildClassDiagramView,
   buildSequenceView,
   buildSkeletonFiles,
+  PROTECTED_SKELETON_PATHS,
   buildUseCaseView,
 } from './ooad-view-model';
 
@@ -158,6 +159,10 @@ export class OOADArtifactService {
         '5. Apply the design patterns listed above and follow SOLID principles',
         '6. Use the skeleton file paths when you rewrite a file; add new files to the matching layer folder',
         '7. Name tests after the use case they cover, e.g. describe(\'UC-001: ...\')',
+        '8. The stack is fixed: TypeScript on Node.js; only express is installed, so add no other npm packages',
+        '9. createApp() in src/composition-root.ts returns an object of controllers, e.g. { orderController: new OrderController(orderService) }',
+        '10. Each public controller method takes ONE plain input object and returns a plain result (no Express req/res in controllers); src/server.ts exposes it as POST /api/<controller>/<method>',
+        `11. Never write these generated files, they are protected and your version is discarded: ${PROTECTED_SKELETON_PATHS.join(', ')}`,
       ].join('\n'),
     ].join('\n\n');
   }
