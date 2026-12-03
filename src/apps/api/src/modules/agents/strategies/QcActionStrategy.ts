@@ -70,7 +70,7 @@ export class QcActionStrategy implements IActionStrategy<QcOutput> {
 
     // 4. Traceability over the final set of files and the executed results
     const files = testsWritten.length > 0 ? await this.loadFiles(projectId) : sourceFiles;
-    const report = this.traceability.build(useCases, entities, files, execution);
+    const report = this.traceability.build(useCases, entities, files, execution, QcActionStrategy.codeFindings(files));
     const smokeLine = QcActionStrategy.smokeSummary(execution);
     if (smokeLine) report.markdown += `\n## HTTP server\n\n${smokeLine}\n`;
     await this.workspace.writeFile(projectId, 'docs/traceability-matrix.md', report.markdown);
@@ -164,6 +164,24 @@ export class QcActionStrategy implements IActionStrategy<QcOutput> {
         failingTests: report.failingTests,
       },
     };
+  }
+
+  /**
+   * Use cases whose passing tests prove nothing: a test that asserts nothing, or a use case
+   * method that still throws the skeleton's "Not implemented". Both make the use case Failing.
+   */
+  static codeFindings(files: SourceFile[]): Record<string, string[]> {
+    const findings: Record<string, string[]> = {};
+    const add = (id: string, finding: string) => (findings[id] ||= []).push(finding);
+    for (const id of TestImportCheck.unimplementedUseCases(files)) {
+      add(id, 'the use case method still throws "Not implemented"');
+    }
+    const tests = files.filter(f => /\.(spec|test)\.[jt]sx?$/.test(f.path) && !PROTECTED_SKELETON_PATHS.includes(f.path));
+    for (const empty of TestImportCheck.emptyTests(tests)) {
+      const test = tests.find(t => t.path === empty.testFile)!;
+      for (const id of TestImportCheck.useCasesOf(test)) add(id, `test "${empty.title}" asserts nothing (no expect)`);
+    }
+    return findings;
   }
 
   /**
@@ -262,16 +280,16 @@ RULES:
       written.push(await this.workspace.writeFile(projectId, relativePath, match[2]));
       tests.push({ path: relativePath, content: match[2] });
     }
-    await this.repairImports(projectId, tests, { provider, model, systemPrompt });
+    await this.repairTests(projectId, tests, { provider, model, systemPrompt });
     this.logger.log(`QC wrote ${written.length} acceptance test file(s) for project ${projectId}`);
     return written;
   }
 
   /**
-   * One repair round for tests that import files that do not exist (e.g. ../mocks/MockRepo):
-   * the LLM gets the missing imports and the real file list and rewrites only those test files.
+   * One repair round for tests that import files that do not exist (e.g. ../mocks/MockRepo) or
+   * assert nothing: the LLM gets the problems and the real file list and rewrites only those files.
    */
-  private async repairImports(
+  private async repairTests(
     projectId: string,
     tests: { path: string; content: string }[],
     llm: { provider: any; model: string; systemPrompt: string }
@@ -279,13 +297,13 @@ RULES:
     if (!tests.length) return;
     const projectFiles = await this.workspace.listFiles(projectId);
     const missing = TestImportCheck.missing(tests, projectFiles);
-    if (!missing.length) return;
-    const broken = [...new Set(missing.map(m => m.testFile))];
-    this.logger.warn(`QC tests import ${missing.length} missing file(s): ${missing.map(m => `${m.testFile} -> ${m.specifier}`).join(', ')}`);
+    const empty = TestImportCheck.emptyTests(tests);
+    if (!missing.length && !empty.length) return;
+    const broken = [...new Set([...missing.map(m => m.testFile), ...empty.map(e => e.testFile)])];
+    this.logger.warn(`QC tests: ${missing.length} missing import(s), ${empty.length} test(s) without assertions`);
 
-    const prompt = `These Jest test files import files that do not exist in the project:
-${missing.map(m => `- ${m.testFile} imports '${m.specifier}'`).join('\n')}
-
+    const prompt = `Fix these generated Jest test files.
+${missing.length ? `\nThey import files that do not exist in the project:\n${missing.map(m => `- ${m.testFile} imports '${m.specifier}'`).join('\n')}\n` : ''}${empty.length ? `\nThese tests assert nothing; every it() must call the code under test and check the result with expect():\n${empty.map(e => `- ${e.testFile}: "${e.title}"`).join('\n')}\n` : ''}
 Files that DO exist (paths from the project root):
 ${projectFiles.filter(f => f.startsWith('src/')).join('\n')}
 
@@ -315,7 +333,7 @@ Answer with the complete corrected files in the same <CODE filepath="..."> forma
           repaired += 1;
         }
       }
-      this.logger.log(`QC repaired the imports of ${repaired}/${broken.length} test file(s)`);
+      this.logger.log(`QC repaired ${repaired}/${broken.length} test file(s)`);
     } catch (err: any) {
       this.logger.warn(`QC import repair skipped: ${err.message}`);
     }

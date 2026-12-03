@@ -11,6 +11,8 @@ import { DevActionStrategy } from '../../../src/modules/agents/strategies/DevAct
 import { QcActionStrategy } from '../../../src/modules/agents/strategies/QcActionStrategy';
 import { ProjectTestRunner } from '../../../src/modules/agents/services/project-test-runner.service';
 import { SandboxExecutor } from '../../../src/modules/tools/sandbox.executor';
+import { TraceabilityService } from '../../../src/modules/agents/services/traceability.service';
+import { AgentTaskStrategy } from '../../../src/modules/workflow/strategies/agent-task.strategy';
 import { architecture, domainModel, patterns, useCaseData } from './ooad-fixtures';
 
 /**
@@ -155,5 +157,60 @@ describe('Smoke test results', () => {
     expect(QcActionStrategy.serverStarts(JestReportMapper.notExecuted('no sandbox'))).toBeNull();
     expect(QcActionStrategy.serverStarts(mapper.map({ testResults: [] }, useCases))).toBeNull();
     expect(QcActionStrategy.smokeSummary(JestReportMapper.notExecuted('no sandbox'))).toBe('');
+  });
+});
+
+describe('Findings of the second real-LLM run', () => {
+  it('gives agents the project description stored in the run variables', () => {
+    const ctx = AgentTaskStrategy.projectContext({ goal: 'g' }, { projectName: 'Clinic Booking', projectDescription: 'Patients book appointments' });
+    expect(ctx).toEqual(expect.objectContaining({ goal: 'g', name: 'Clinic Booking', description: 'Patients book appointments' }));
+    expect(AgentTaskStrategy.projectContext({ description: 'kept' }, { projectDescription: 'other' }).description).toBe('kept');
+  });
+
+  it('detects a DEV answer cut off inside a file', () => {
+    expect(DevActionStrategy.isTruncated('<CODE filepath="a.ts">\nx\n</CODE>\n<CODE filepath="b.ts">\nhalf')).toBe(true);
+    expect(DevActionStrategy.isTruncated('<CODE filepath="a.ts">\nx\n</CODE>')).toBe(false);
+    delete process.env.DEV_MAX_TOKENS;
+    expect(DevActionStrategy.maxTokens()).toBe(8000);
+  });
+
+  it('finds tests that assert nothing and use cases left unimplemented', () => {
+    const test = {
+      path: 'tests/UC-001.spec.ts',
+      content: [
+        "describe('UC-001: Borrow Book', () => {",
+        "  it('main flow', async () => { /* Main Flow */ });",
+        "  it('rejects a missing book', async () => { await expect(service.borrow('x')).rejects.toThrow(); });",
+        '});',
+      ].join('\n'),
+    };
+    expect(TestImportCheck.emptyTests([test])).toEqual([{ testFile: 'tests/UC-001.spec.ts', title: 'main flow' }]);
+    expect(TestImportCheck.unimplementedUseCases([
+      { path: 'src/application/services/BookService.ts', content: "throw new Error('Not implemented: UC-002 Return Book');" },
+      { path: 'docs/notes.md', content: 'Not implemented: UC-009' },
+    ])).toEqual(['UC-002']);
+
+    const findings = QcActionStrategy.codeFindings([
+      test,
+      { path: 'src/application/services/BookService.ts', content: "throw new Error('Not implemented: UC-001 Borrow Book');" },
+    ]);
+    expect(findings['UC-001']).toEqual([
+      'the use case method still throws "Not implemented"',
+      'test "main flow" asserts nothing (no expect)',
+    ]);
+  });
+
+  it('marks a use case with passing but empty tests as Failing', () => {
+    const useCases = [{ id: 'UC-001', name: 'Borrow Book', priority: 'High' }];
+    const files = [{ path: 'tests/UC-001.spec.ts', content: "describe('UC-001: Borrow Book', () => { it('main flow', () => {}); });" }];
+    const execution = { executed: true, passed: 1, failed: 0, total: 1, unmappedFailures: [],
+      byUseCase: { 'UC-001': { useCaseId: 'UC-001', passed: 1, failed: 0, failingTests: [] } } };
+    const service = new TraceabilityService();
+
+    expect(service.build(useCases, [], files, execution).rows[0].coverage).toBe('Passing');
+    const report = service.build(useCases, [], files, execution, { 'UC-001': ['test "main flow" asserts nothing (no expect)'] });
+    expect(report.rows[0].coverage).toBe('Failing');
+    expect(report.coveragePercent).toBe(0);
+    expect(TraceabilityService.qcPassed(report)).toBe(false);
   });
 });

@@ -254,7 +254,7 @@ describe('Action strategies', () => {
     it('writes acceptance tests for untested use cases and reports coverage', async () => {
       const tests = useCaseData.useCases
         .slice(0, 4)
-        .map(uc => `<CODE filepath="tests/${uc.id}.spec.ts">\ndescribe('${uc.id}: ${uc.name}', () => { it('main flow', () => {}); });\n</CODE>`)
+        .map(uc => `<CODE filepath="tests/${uc.id}.spec.ts">\ndescribe('${uc.id}: ${uc.name}', () => { it('main flow', () => { expect(1).toBe(1); }); });\n</CODE>`)
         .join('\n');
       const h = harness([tests]);
       h.setMetadata(design);
@@ -277,7 +277,7 @@ describe('Action strategies', () => {
       const h = harness();
       h.setMetadata(design);
       for (const uc of useCaseData.useCases) {
-        await workspace.writeFile(projectId, `tests/${uc.id}.spec.ts`, `describe('${uc.id}: ${uc.name}', () => { it('main flow', () => {}); });`);
+        await workspace.writeFile(projectId, `tests/${uc.id}.spec.ts`, `describe('${uc.id}: ${uc.name}', () => { it('main flow', () => { expect(1).toBe(1); }); });`);
       }
       const byUseCase = Object.fromEntries(useCaseData.useCases.map(uc => [uc.id, { useCaseId: uc.id, passed: 1, failed: 0, failingTests: [] as string[] }]));
       byUseCase['UC-001'] = { useCaseId: 'UC-001', passed: 0, failed: 1, failingTests: ['UC-001: Place Order main flow: expected 1, received 0'] };

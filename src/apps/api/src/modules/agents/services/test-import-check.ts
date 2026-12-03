@@ -6,6 +6,13 @@ export interface MissingImport {
   specifier: string;
 }
 
+/** A test case that asserts nothing */
+export interface EmptyTest {
+  testFile: string;
+  title: string;
+}
+
+const ASSERTION = /\bexpect\s*\(|\bassert\w*\s*[.(]|\.toThrow|\.rejects|\.resolves/;
 const IMPORT_PATTERN = /(?:import\s[^'"]*?from\s*|import\s*\(\s*|require\s*\(\s*|jest\.mock\s*\(\s*)['"](\.{1,2}\/[^'"]+)['"]/g;
 const EXTENSIONS = ['', '.ts', '.tsx', '.js', '.json', '/index.ts', '/index.js'];
 
@@ -41,5 +48,39 @@ export class TestImportCheck {
       }
     }
     return missing;
+  }
+
+  /**
+   * it()/test() blocks without any assertion. Jest counts them as passed, so in the thesis
+   * rerun "20/20 passed" meant nothing: QC wrote main-flow tests whose body was only a comment.
+   */
+  static emptyTests(tests: { path: string; content: string }[]): EmptyTest[] {
+    const found: EmptyTest[] = [];
+    const start = /\b(?:it|test)\s*\(\s*(['"`])(.*?)\1/g;
+    for (const test of tests) {
+      const matches = [...test.content.matchAll(start)];
+      matches.forEach((match, i) => {
+        const end = i + 1 < matches.length ? matches[i + 1].index! : test.content.length;
+        const body = test.content.slice(match.index!, end);
+        if (!ASSERTION.test(body)) found.push({ testFile: test.path, title: match[2] });
+      });
+    }
+    return found;
+  }
+
+  /** Use cases whose generated method still throws the skeleton's "Not implemented: UC-xxx" */
+  static unimplementedUseCases(sourceFiles: { path: string; content: string }[]): string[] {
+    const ids = new Set<string>();
+    for (const file of sourceFiles) {
+      if (!file.path.startsWith('src/')) continue;
+      for (const match of file.content.matchAll(/Not implemented:\s*(UC-\d{3})/g)) ids.add(match[1]);
+    }
+    return [...ids].sort();
+  }
+
+  /** Use case ids a test file belongs to: from its name, else from the titles inside it */
+  static useCasesOf(test: { path: string; content: string }): string[] {
+    const fromName = path.posix.basename(test.path).match(/UC-\d{3}/g);
+    return [...new Set(fromName || test.content.match(/UC-\d{3}/g) || [])];
   }
 }

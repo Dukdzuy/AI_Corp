@@ -55,13 +55,15 @@ export class AgentTaskStrategy implements NodeExecutionStrategy {
         task: (metadata.promptTemplate as string) || node.taskType || 'Please proceed with the assigned task.',
         taskType: node.taskType,
         workflowRunId: run.id,
-        projectContext: workflowCtx,
+        // The project's name and description live in the run variables (startWorkflow); agents read
+        // them from projectContext, so copy them there (the BA used to get an empty description)
+        projectContext: AgentTaskStrategy.projectContext(workflowCtx, vars),
         relevantMemories: [],
         availableTools: [],
         goal: workflowCtx.goal || '',
         milestone: workflowCtx.milestone || '',
         code: workflowCtx.code || '',
-        projectSummary: workflowCtx.projectSummary || workflowCtx.goal || '',
+        projectSummary: workflowCtx.projectSummary || vars.projectDescription || workflowCtx.goal || '',
         ...vars,
         // Set for turns of an agent_collaboration node: the pattern sends its own ACL messages
         collaboration: metadata.collaboration,
@@ -134,6 +136,15 @@ export class AgentTaskStrategy implements NodeExecutionStrategy {
   /**
    * The fields an agent produced: the strategy's output object, or a legacy { action, output } result
    */
+  /** projectContext for the agent: the run context plus the project's name and description */
+  static projectContext(workflowCtx: Record<string, unknown>, vars: Record<string, unknown>): Record<string, unknown> {
+    return {
+      ...workflowCtx,
+      ...(workflowCtx.name === undefined && vars.projectName !== undefined ? { name: vars.projectName } : {}),
+      ...(workflowCtx.description === undefined && vars.projectDescription !== undefined ? { description: vars.projectDescription } : {}),
+    };
+  }
+
   static unwrapActionOutput(action: any): Record<string, any> | null {
     if (!action || typeof action !== 'object') return null;
     if (typeof action.success === 'boolean') {
