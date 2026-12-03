@@ -1,0 +1,12 @@
+file:///D:/AI_CORP/AI-CORP/docs/thesis-real-llm-results/phase6/e2e.realllm.mjs:31
+const ok = (r, label) => { if (r.status >= 300) throw new Error(`${label} -> ${r.status} ${JSON.stringify(r.data)}`); return r.data; };
+                                                      ^
+
+Error: project -> 500 {"statusCode":500,"message":"Internal server error"}
+    at ok (file:///D:/AI_CORP/AI-CORP/docs/thesis-real-llm-results/phase6/e2e.realllm.mjs:31:55)
+    at runProject (file:///D:/AI_CORP/AI-CORP/docs/thesis-real-llm-results/phase6/e2e.realllm.mjs:56:15)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async file:///D:/AI_CORP/AI-CORP/docs/thesis-real-llm-results/phase6/e2e.realllm.mjs:70:13
+
+Node.js v24.22.1
+exit 1

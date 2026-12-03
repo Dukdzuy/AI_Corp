@@ -1,0 +1,3 @@
+      Shop 1: failed
+      Shop 2: failed
+      Shop 3: failed

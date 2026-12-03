@@ -1,0 +1,27 @@
+{
+  "projectId": "57c07fca-9e46-4e78-96c1-7ca039921325",
+  "projectName": "Online Bookstore",
+  "useCaseCount": 5,
+  "entityCount": 5,
+  "patternCount": 4,
+  "gatePassRate": 100,
+  "lastGateScore": 100,
+  "testCoverage": 0,
+  "traceability": {
+    "executed": true,
+    "passingCount": 0,
+    "failingCount": 5,
+    "totalCount": 5,
+    "missingUseCases": [],
+    "failingUseCases": [
+      "UC-001",
+      "UC-002",
+      "UC-003",
+      "UC-004",
+      "UC-005"
+    ],
+    "testsPassed": 0,
+    "testsFailed": 5,
+    "generatedAt": "2026-11-30T14:42:39.588Z"
+  }
+}

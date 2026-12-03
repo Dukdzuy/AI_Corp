@@ -1,0 +1,278 @@
+{
+  "score": 100,
+  "files": [
+    {
+      "path": "src/application/services/ShoppingCartService.ts",
+      "score": 95,
+      "loc": 16,
+      "maxComplexity": 2,
+      "maintainabilityIndex": 55.3,
+      "findings": [
+        {
+          "kind": "traceability",
+          "rule": "use-case-reference",
+          "line": 1,
+          "message": "application service without a // UC-xxx reference"
+        }
+      ]
+    },
+    {
+      "path": "src/application/services/SupportTicketService.ts",
+      "score": 95,
+      "loc": 16,
+      "maxComplexity": 2,
+      "maintainabilityIndex": 55.3,
+      "findings": [
+        {
+          "kind": "traceability",
+          "rule": "use-case-reference",
+          "line": 1,
+          "message": "application service without a // UC-xxx reference"
+        }
+      ]
+    },
+    {
+      "path": "src/application/services/CustomerService.ts",
+      "score": 100,
+      "loc": 26,
+      "maxComplexity": 2,
+      "maintainabilityIndex": 50.4,
+      "findings": []
+    },
+    {
+      "path": "src/application/services/OrderService.ts",
+      "score": 100,
+      "loc": 21,
+      "maxComplexity": 2,
+      "maintainabilityIndex": 52.6,
+      "findings": []
+    },
+    {
+      "path": "src/application/services/ProductService.ts",
+      "score": 100,
+      "loc": 26,
+      "maxComplexity": 2,
+      "maintainabilityIndex": 50.4,
+      "findings": []
+    },
+    {
+      "path": "src/composition-root.ts",
+      "score": 100,
+      "loc": 38,
+      "maxComplexity": 1,
+      "maintainabilityIndex": 43.3,
+      "findings": []
+    },
+    {
+      "path": "src/domain/entities/Customer.ts",
+      "score": 100,
+      "loc": 28,
+      "maxComplexity": 3,
+      "maintainabilityIndex": 46.9,
+      "findings": []
+    },
+    {
+      "path": "src/domain/entities/Order.ts",
+      "score": 100,
+      "loc": 70,
+      "maxComplexity": 4,
+      "maintainabilityIndex": 35.8,
+      "findings": []
+    },
+    {
+      "path": "src/domain/entities/Product.ts",
+      "score": 100,
+      "loc": 41,
+      "maxComplexity": 2,
+      "maintainabilityIndex": 41.9,
+      "findings": []
+    },
+    {
+      "path": "src/domain/entities/ShoppingCart.ts",
+      "score": 100,
+      "loc": 29,
+      "maxComplexity": 1,
+      "maintainabilityIndex": 48.1,
+      "findings": []
+    },
+    {
+      "path": "src/domain/entities/SupportTicket.ts",
+      "score": 100,
+      "loc": 33,
+      "maxComplexity": 1,
+      "maintainabilityIndex": 46.4,
+      "findings": []
+    },
+    {
+      "path": "src/domain/repositories/ICustomerRepository.ts",
+      "score": 100,
+      "loc": 7,
+      "maxComplexity": 0,
+      "maintainabilityIndex": 64.2,
+      "findings": []
+    },
+    {
+      "path": "src/domain/repositories/IOrderRepository.ts",
+      "score": 100,
+      "loc": 7,
+      "maxComplexity": 0,
+      "maintainabilityIndex": 64.2,
+      "findings": []
+    },
+    {
+      "path": "src/domain/repositories/IProductRepository.ts",
+      "score": 100,
+      "loc": 7,
+      "maxComplexity": 0,
+      "maintainabilityIndex": 64.2,
+      "findings": []
+    },
+    {
+      "path": "src/domain/repositories/IShoppingCartRepository.ts",
+      "score": 100,
+      "loc": 11,
+      "maxComplexity": 0,
+      "maintainabilityIndex": 59.9,
+      "findings": []
+    },
+    {
+      "path": "src/domain/repositories/ISupportTicketRepository.ts",
+      "score": 100,
+      "loc": 11,
+      "maxComplexity": 0,
+      "maintainabilityIndex": 59.9,
+      "findings": []
+    },
+    {
+      "path": "src/domain/value-objects/CartItem.ts",
+      "score": 100,
+      "loc": 10,
+      "maxComplexity": 2,
+      "maintainabilityIndex": 62.4,
+      "findings": []
+    },
+    {
+      "path": "src/domain/value-objects/Money.ts",
+      "score": 100,
+      "loc": 16,
+      "maxComplexity": 2,
+      "maintainabilityIndex": 53.7,
+      "findings": []
+    },
+    {
+      "path": "src/domain/value-objects/OrderItem.ts",
+      "score": 100,
+      "loc": 16,
+      "maxComplexity": 2,
+      "maintainabilityIndex": 55.2,
+      "findings": []
+    },
+    {
+      "path": "src/domain/value-objects/PaymentDetails.ts",
+      "score": 100,
+      "loc": 8,
+      "maxComplexity": 1,
+      "maintainabilityIndex": 65.3,
+      "findings": []
+    },
+    {
+      "path": "src/domain/value-objects/ShippingDetails.ts",
+      "score": 100,
+      "loc": 8,
+      "maxComplexity": 1,
+      "maintainabilityIndex": 65.3,
+      "findings": []
+    },
+    {
+      "path": "src/infrastructure/persistence/InMemoryCustomerRepository.ts",
+      "score": 100,
+      "loc": 21,
+      "maxComplexity": 2,
+      "maintainabilityIndex": 50.3,
+      "findings": []
+    },
+    {
+      "path": "src/infrastructure/persistence/InMemoryOrderRepository.ts",
+      "score": 100,
+      "loc": 21,
+      "maxComplexity": 2,
+      "maintainabilityIndex": 50.3,
+      "findings": []
+    },
+    {
+      "path": "src/infrastructure/persistence/InMemoryProductRepository.ts",
+      "score": 100,
+      "loc": 21,
+      "maxComplexity": 2,
+      "maintainabilityIndex": 50.3,
+      "findings": []
+    },
+    {
+      "path": "src/infrastructure/persistence/InMemoryShoppingCartRepository.ts",
+      "score": 100,
+      "loc": 21,
+      "maxComplexity": 2,
+      "maintainabilityIndex": 50.3,
+      "findings": []
+    },
+    {
+      "path": "src/infrastructure/persistence/InMemorySupportTicketRepository.ts",
+      "score": 100,
+      "loc": 21,
+      "maxComplexity": 2,
+      "maintainabilityIndex": 50.3,
+      "findings": []
+    },
+    {
+      "path": "src/presentation/controllers/CustomerController.ts",
+      "score": 100,
+      "loc": 18,
+      "maxComplexity": 1,
+      "maintainabilityIndex": 54.5,
+      "findings": []
+    },
+    {
+      "path": "src/presentation/controllers/OrderController.ts",
+      "score": 100,
+      "loc": 13,
+      "maxComplexity": 1,
+      "maintainabilityIndex": 59,
+      "findings": []
+    },
+    {
+      "path": "src/presentation/controllers/ProductController.ts",
+      "score": 100,
+      "loc": 18,
+      "maxComplexity": 1,
+      "maintainabilityIndex": 54.5,
+      "findings": []
+    },
+    {
+      "path": "src/presentation/controllers/ShoppingCartController.ts",
+      "score": 100,
+      "loc": 8,
+      "maxComplexity": 1,
+      "maintainabilityIndex": 66.5,
+      "findings": []
+    },
+    {
+      "path": "src/presentation/controllers/SupportTicketController.ts",
+      "score": 100,
+      "loc": 8,
+      "maxComplexity": 1,
+      "maintainabilityIndex": 66.5,
+      "findings": []
+    }
+  ],
+  "totals": {
+    "syntax": 0,
+    "complexity": 0,
+    "maintainability": 0,
+    "security": 0,
+    "layering": 0,
+    "traceability": 2
+  },
+  "predictedQaVerdict": "pass",
+  "reasons": [],
+  "threshold": 70
+}

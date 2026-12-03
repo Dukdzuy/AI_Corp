@@ -1,0 +1,3 @@
+(scripted LLM not reachable at http://127.0.0.1:1; restart it before seeding a fresh database)
+OK    Online Bookstore         completed          
+OK    Legacy Billing           completed          

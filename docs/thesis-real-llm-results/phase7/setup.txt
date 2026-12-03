@@ -1,0 +1,15 @@
+All migrations have been successfully applied.
+No difference detected.
+
+db:check exit 0
+Admin: admin@aicorp.com
+ ARCHITECT | gemini/gemini-3.5-flash-lite
+ BA        | gemini/gemini-3.1-flash-lite-preview
+ CEO       | gemini/gemini-3.1-flash-lite-preview
+ DEV       | gemini/gemini-3.5-flash-lite
+ MARKETING | gemini/gemini-3.1-flash-lite-preview
+ PM        | gemini/gemini-3.1-flash-lite-preview
+ QA        | gemini/gemini-3.5-flash-lite
+ QC        | gemini/gemini-3.1-flash-lite-preview
+(8 rows)
+

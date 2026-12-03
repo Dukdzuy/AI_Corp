@@ -1,0 +1,714 @@
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[NestFactory] [39m[32mStarting Nest application...[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[TemplateService] [39m[32mUsing default template path: D:\AI_CORP\AI-CORP\apps\api\dist\modules\agents\templates\ooad[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAppModule dependencies initialized[39m[38;5;3m +10ms[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mPrismaModule dependencies initialized[39m[38;5;3m +5ms[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mWebSocketModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mToolsModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mWorkspaceModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mPassportModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mConfigHostModule dependencies initialized[39m[38;5;3m +3ms[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mInfrastructureModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mHealthModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mCostModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mUsersModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mConfigModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mConfigModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mOoadMetricsModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mCodeQualityModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mProjectArtifactsModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[EmbeddingService] [39m[32mEmbeddingService initialized with OpenAI provider (model: text-embedding-3-small)[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAnalyticsModule dependencies initialized[39m[38;5;3m +2ms[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAccessModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mJwtModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMemoryModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mReportingModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAuditModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mEventsModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mEstimationModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mLLMModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAuthModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAgentsModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mOrchestratorModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mLearningModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[WorkflowEngine] [39m[32mRegistered workflow definition: default-project-workflow@2.0.0[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[WorkflowEngine] [39m[32mRegistered workflow definition: pair-project-workflow@2.1.0[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[WorkflowDefinitionService] [39m[32mRegistered workflow definitions; new projects use default-project-workflow[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mWorkflowModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mApprovalsModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mIntegrationsModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mProjectsModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[WorkflowEngine] [39m[32mWorkflowEngine initialized with BullMQ[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[SandboxExecutor] [39m[32mDocker daemon available for sandbox execution[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[WorkflowEngine] [39m[32mRecovering 0 running workflows[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[AppWebSocketGateway] [39m[32mWebSocket Gateway Initialized[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[WebSocketsController] [39m[32mAppWebSocketGateway subscribed to the "subscribe_project" message[39m[38;5;3m +1ms[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[WebSocketsController] [39m[32mAppWebSocketGateway subscribed to the "unsubscribe_project" message[39m[38;5;3m +0ms[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[WebSocketsController] [39m[32mAppWebSocketGateway subscribed to the "human:approval_response" message[39m[38;5;3m +0ms[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mModelsController {/api/models}:[39m[38;5;3m +1ms[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/models, GET} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/models/available, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/models/:role, PATCH} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mLlmProvidersController {/api/llm-providers}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/llm-providers, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/llm-providers/kinds, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/llm-providers, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/llm-providers/:id, PATCH} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/llm-providers/:id, DELETE} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/llm-providers/:id/test, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/llm-providers/:id/remote-models, GET} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/llm-providers/:id/models, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/llm-providers/:id/models/:modelId, PATCH} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/llm-providers/:id/models/:modelId, DELETE} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mProjectsController {/api/projects}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/projects, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/projects, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/projects/:id, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/projects/:id, PATCH} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/projects/:id/workflow/start, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/projects/:id, DELETE} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mTasksController {/api}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/tasks, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/projects/:projectId/tasks, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/tasks/:id, PATCH} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mMilestonesController {/api}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/projects/:projectId/milestones, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/projects/:projectId/milestones, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/milestones/:id, PATCH} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mWorkflowsController {/api/workflows}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/workflows/templates, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/workflows/templates/:templateId/preview, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/workflows/definitions, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/workflows/definitions/:definitionId, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/workflows/runs/:runId, GET} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/workflows/runs/:runId/snapshots, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/workflows/runs/:runId/rollback, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/workflows/runs/:runId/pause, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/workflows/runs/:runId/resume, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mCodeQualityController {/api/projects/:id/code-quality}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/projects/:id/code-quality, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mEstimationController {/api}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/projects/:id/estimate, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/analytics/estimation, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mApprovalsController {/api/approvals}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/approvals, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/approvals/:id/approve, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/approvals/:id/reject, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mAuthController {/api/auth}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/auth/register, POST} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/auth/login, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/auth/me, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mHealthController {/api/health}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/health, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/health/live, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mCostController {/api/cost}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/cost/summary, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mOoadMetricsController {/api/ooad-metrics}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/ooad-metrics/dashboard, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/ooad-metrics/project/:id, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/ooad-metrics/leaderboard, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mProjectArtifactsController {/api/projects}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/projects/:id/files, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/projects/:id/files/*, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/projects/:id/archive, GET} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/projects/:id/quality-gates, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mLearningController {/api/agents}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/agents/:role/learning, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mAuditController {/api/audit}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/audit, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/audit/export, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/audit/anomalies, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mUsersController {/api/users}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/users, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/users/roles, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/users/:id/role, PATCH} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/users/:id/active, PATCH} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mReportsController {/api}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/reports/projects/:id/cost, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/reports/performance, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/reports/weekly/run, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/projects/:id/export, GET} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mIntegrationsController {/api/integrations}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/integrations/events, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/integrations/api-keys, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/integrations/api-keys, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/integrations/api-keys/:id, DELETE} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/integrations/webhooks, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/integrations/webhooks, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/integrations/webhooks/:id, DELETE} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/integrations/webhooks/:id/test, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/integrations/webhooks/:id/deliveries, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mIntegrationV1Controller {/api/v1}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/projects, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/projects, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/projects/:id/status, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/projects/:id/reports/cost, GET} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/projects/:id/export, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/webhooks, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/webhooks, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/webhooks/:id, DELETE} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mAnalyticsController {/api/analytics}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/analytics/agents, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[PrismaService] [39m[32mDatabase connected[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[NineRouterHealthService] [39m[32mInitializing NineRouterHealthService[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[ConfiguredProviderRegistry] [39m[32mImported 9Router (http://127.0.0.1:20129/v1) as a configured provider; 8 agent(s) linked[39m
+[95m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [95m  DEBUG[39m [38;5;3m[NineRouterProvider] [39m[95mInitializing NineRouterProvider with baseURL: http://127.0.0.1:20129/v1[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[ConfiguredProviderRegistry] [39m[32mLoaded 1 configured LLM provider(s)[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mSubscribed handler to event type: workflow.started[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mSubscribed handler to event type: project.budget.exceeded[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mSubscribed handler to event type: agent.task.completed[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mSubscribed handler to event type: workflow.paused[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mSubscribed handler to event type: project.created[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mSubscribed handler to event type: project.created[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mSubscribed handler to event type: task.assigned[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mSubscribed handler to event type: task.assigned[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mSubscribed handler to event type: task.completed[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mSubscribed handler to event type: task.completed[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mSubscribed handler to event type: workflow.started[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mSubscribed handler to event type: workflow.started[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mSubscribed handler to event type: workflow.completed[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mSubscribed handler to event type: workflow.completed[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mSubscribed handler to event type: approval.requested[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mSubscribed handler to event type: approval.requested[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mSubscribed handler to event type: project.budget.exceeded[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mSubscribed handler to event type: project.budget.exceeded[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mSubscribed handler to event type: agent.task.completed[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mSubscribed handler to event type: agent.task.completed[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mSubscribed handler to event type: workflow.paused[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mSubscribed handler to event type: workflow.paused[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mSubscribed handler to event type: workflow.started[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mSubscribed handler to event type: workflow.completed[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mSubscribed handler to event type: workflow.failed[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mSubscribed handler to event type: workflow.paused[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mSubscribed handler to event type: approval.requested[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mSubscribed handler to event type: project.budget.exceeded[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mSubscribed handler to event type: quality.gate.evaluated[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mSubscribed handler to event type: task.completed[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mSubscribed handler to event type: agent.error[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mSubscribed handler to event type: task.status.changed[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mSubscribed handler to event type: agent.anomaly[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mSubscribed handler to event type: report.generated[39m
+EventsModule initialized: DomainEvents facade wired, handlers subscribed
+Total event types registered: 9
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mSubscribed handler to event type: agent.task.completed[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mSubscribed handler to event type: quality.gate.evaluated[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mSubscribed handler to event type: project.created[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mSubscribed handler to event type: workflow.started[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mSubscribed handler to event type: workflow.completed[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mSubscribed handler to event type: workflow.failed[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mSubscribed handler to event type: approval.requested[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mSubscribed handler to event type: quality.gate.evaluated[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mSubscribed handler to event type: project.budget.exceeded[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mSubscribed handler to event type: report.generated[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mSubscribed handler to event type: agent.anomaly[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mSubscribed handler to event type: workflow.completed[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mSubscribed handler to event type: workflow.failed[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[EnvValidator] [39m[32mEnvironment validated: 6 variables loaded[39m
+[33m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [33m   WARN[39m [38;5;3m[EnvValidator] [39m[33mPLACEHOLDER SECRETS DETECTED: ANTHROPIC_API_KEY - change before production![39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:13:55 PM [32m    LOG[39m [38;5;3m[NestApplication] [39m[32mNest application successfully started[39m[38;5;3m +1ms[39m
+API Server running on port 3000
+[32m[Nest] 18060  - [39m11/30/2026, 4:14:45 PM [32m    LOG[39m [38;5;3m[PrismaProjectRepository] [39m[32mCreated project 2e3dc231-409a-46a3-866e-4cd2e53d1cde[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:14:45 PM [32m    LOG[39m [38;5;3m[ProjectApplicationService] [39m[32mCreated project 2e3dc231-409a-46a3-866e-4cd2e53d1cde[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:14:45 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mPublishing event: project.created (eventId: d7693f60-c83a-425c-80cf-d84887f944f1)[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:14:45 PM [32m    LOG[39m [38;5;3m[NotificationHandler] [39m[32m📊 [NOTIFICATION] Project Created: "Shop 1" (ID: 2e3dc231-409a-46a3-866e-4cd2e53d1cde) by user bdfdf4bc-e1ba-45b3-8e5f-da8023d18e15[39m
+[95m[Nest] 18060  - [39m11/30/2026, 4:14:45 PM [95m  DEBUG[39m [38;5;3m[MetricsHandler] [39m[95m📈 [METRICS] Projects Created: 1[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:14:45 PM [32m    LOG[39m [38;5;3m[WorkflowEngine] [39m[32mRegistered workflow definition: ooad-analysis-design@1.0.0+8015ac27[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:14:45 PM [32m    LOG[39m [38;5;3m[WorkflowEngine] [39m[32mRegistered workflow definition: ooad-build-verify@1.0.0+5d9c7296[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:14:45 PM [32m    LOG[39m [38;5;3m[WorkflowEngine] [39m[32mRegistered workflow definition: ooad-software-project@1.0.0+91e42196[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:14:45 PM [32m    LOG[39m [38;5;3m[WorkflowEngine] [39m[32mStarted workflow run e17feff1-444c-4963-91a2-d52c6f0e3eec for project 2e3dc231-409a-46a3-866e-4cd2e53d1cde[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:14:45 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mPublishing event: workflow.started (eventId: 09f565f3-12a2-4d1e-9538-7895307c643b)[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:14:45 PM [32m    LOG[39m [38;5;3m[NotificationHandler] [39m[32m🚀 [NOTIFICATION] Workflow Started: ooad-software-project (Run ID: e17feff1-444c-4963-91a2-d52c6f0e3eec, Project: 2e3dc231-409a-46a3-866e-4cd2e53d1cde)[39m
+[95m[Nest] 18060  - [39m11/30/2026, 4:14:45 PM [95m  DEBUG[39m [38;5;3m[MetricsHandler] [39m[95m📈 [METRICS] Workflows Started: 1[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:14:45 PM [32m    LOG[39m [38;5;3m[ProjectApplicationService] [39m[32mStarted workflow ooad-software-project@1.0.0+91e42196 for project 2e3dc231-409a-46a3-866e-4cd2e53d1cde[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:14:45 PM [32m    LOG[39m [38;5;3m[WorkflowEngine] [39m[32mProcessing workflow node: run=e17feff1-444c-4963-91a2-d52c6f0e3eec, node=start[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:14:45 PM [32m    LOG[39m [38;5;3m[WorkflowEngine] [39m[32mExecuting node start of type agent_task[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:14:45 PM [32m    LOG[39m [38;5;3m[AgentOrchestratorService] [39m[32mInvoking agent [CEO] for project 2e3dc231-409a-46a3-866e-4cd2e53d1cde[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:14:45 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mPublishing event: task.assigned (eventId: 7b0b2627-0770-4a7a-bc0d-075c24d799a9)[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:14:45 PM [32m    LOG[39m [38;5;3m[NotificationHandler] [39m[32m📝 [NOTIFICATION] Task Assigned: "Analyze the project goal and create a high-level milestone plan. Define 2-4 major milestones with clear deliverables." to agent CEO (Project: 2e3dc231-409a-46a3-866e-4cd2e53d1cde)[39m
+[95m[Nest] 18060  - [39m11/30/2026, 4:14:45 PM [95m  DEBUG[39m [38;5;3m[MetricsHandler] [39m[95m📈 [METRICS] Tasks Assigned: 1 (Agent: CEO)[39m
+[95m[Nest] 18060  - [39m11/30/2026, 4:14:45 PM [95m  DEBUG[39m [38;5;3m[CeoAgent] [39m[95mAgent CEO state: IDLE → THINKING (Starting thought process)[39m
+[31m[Nest] 18060  - [39m11/30/2026, 4:14:45 PM [31m  ERROR[39m [38;5;3m[EmbeddingService] [39m[31mFailed to generate embedding: 401 Incorrect API key provided: your_ope*******_key. You can find your API key at https://platform.openai.com/account/api-keys.[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:14:45 PM [32m    LOG[39m [38;5;3m[MemoryService] [39m[32m{"event":"memory_search","agentRole":"CEO","namespace":"strategy","query":"Build an online shop where customers order, cancel","resultCount":0,"threshold":0.7}[39m
+[95m[Nest] 18060  - [39m11/30/2026, 4:14:45 PM [95m  DEBUG[39m [38;5;3m[CeoAgent] [39m[95mAgent CEO state: THINKING → ACTING (Executing action based on thought)[39m
+[95m[Nest] 18060  - [39m11/30/2026, 4:14:45 PM [95m  DEBUG[39m [38;5;3m[NineRouterProvider] [39m[95mSending chat request to 9Router: model=gemini/gemini-3.5-flash-lite, messageCount=2[39m
+[95m[Nest] 18060  - [39m11/30/2026, 4:14:47 PM [95m  DEBUG[39m [38;5;3m[NineRouterProvider] [39m[95mReceived response from 9Router: actual_model=gemini-3.5-flash-lite, usage={"prompt_tokens":2192,"completion_tokens":205,"total_tokens":2397}[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:14:47 PM [32m    LOG[39m [38;5;3m[NineRouterProvider] [39m[32mChat completed: model=gemini-3.5-flash-lite, provider=9Router, tokens=2397, rtkSaved=undefined[39m
+[95m[Nest] 18060  - [39m11/30/2026, 4:14:47 PM [95m  DEBUG[39m [38;5;3m[ApiUsageService] [39m[95mLogged API usage for CEO: 2397 tokens, Cost: $0.000000[39m
+[31m[Nest] 18060  - [39m11/30/2026, 4:14:47 PM [31m  ERROR[39m [38;5;3m[EmbeddingService] [39m[31mFailed to generate embedding: 401 Incorrect API key provided: your_ope*******_key. You can find your API key at https://platform.openai.com/account/api-keys.[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:14:47 PM [32m    LOG[39m [38;5;3m[MemoryService] [39m[32m{"event":"memory_save","agentRole":"CEO","namespace":"strategy","importance":8,"contentLength":87,"embeddingTimeMs":168,"memoryId":"54c73295-0298-4bfd-9bd9-88dea13dd20b"}[39m
+[95m[Nest] 18060  - [39m11/30/2026, 4:14:47 PM [95m  DEBUG[39m [38;5;3m[CeoAgent] [39m[95mAgent CEO state: ACTING → COMPLETED (Task completed successfully)[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:14:47 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mPublishing event: task.completed (eventId: ebc900ae-a4b1-4d39-9400-b82a47e01921)[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:14:47 PM [32m    LOG[39m [38;5;3m[NotificationHandler] [39m[32m✅ [NOTIFICATION] Task Completed: "Analyze the project goal and create a high-level milestone plan. Define 2-4 major milestones with clear deliverables." by CEO (Project: 2e3dc231-409a-46a3-866e-4cd2e53d1cde) in 2189ms[39m
+[95m[Nest] 18060  - [39m11/30/2026, 4:14:47 PM [95m  DEBUG[39m [38;5;3m[MetricsHandler] [39m[95m📈 [METRICS] Tasks Completed: 1 | Avg Execution: 2189ms[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:14:47 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mPublishing event: agent.task.completed (eventId: 9ccaf385-bf93-476b-b3ed-94afb393e13f)[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:14:47 PM [32m    LOG[39m [38;5;3m[AgentCompletedTaskHandler] [39m[32mAgent CEO completed task start for project 2e3dc231-409a-46a3-866e-4cd2e53d1cde[39m
+[95m[Nest] 18060  - [39m11/30/2026, 4:14:47 PM [95m  DEBUG[39m [38;5;3m[NotificationHandler] [39m[95mNo notification logic for event type: agent.task.completed[39m
+[95m[Nest] 18060  - [39m11/30/2026, 4:14:47 PM [95m  DEBUG[39m [38;5;3m[MetricsHandler] [39m[95mNo metrics tracking for event type: agent.task.completed[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:14:47 PM [32m    LOG[39m [38;5;3m[AgentCompletedTaskHandler] [39m[32mAgent task completion event sent to project 2e3dc231-409a-46a3-866e-4cd2e53d1cde[39m
+[95m[Nest] 18060  - [39m11/30/2026, 4:14:47 PM [95m  DEBUG[39m [38;5;3m[CeoAgent] [39m[95mAgent CEO state: COMPLETED → IDLE (Agent ready for next task)[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:14:47 PM [32m    LOG[39m [38;5;3m[WorkflowEngine] [39m[32mCreated milestones from CEO output for project 2e3dc231-409a-46a3-866e-4cd2e53d1cde[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:14:47 PM [32m    LOG[39m [38;5;3m[WorkflowEngine] [39m[32m{"event":"workflow_step","workflowRunId":"e17feff1-444c-4963-91a2-d52c6f0e3eec","projectId":"2e3dc231-409a-46a3-866e-4cd2e53d1cde","nodeId":"start","nodeType":"agent_task","agentRole":"CEO","status":"completed","durationMs":2219}[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:14:47 PM [32m    LOG[39m [38;5;3m[WorkflowEngine] [39m[32mTransitioned run e17feff1-444c-4963-91a2-d52c6f0e3eec to node analysis_design[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:14:47 PM [32m    LOG[39m [38;5;3m[WorkflowEngine] [39m[32mProcessing workflow node: run=e17feff1-444c-4963-91a2-d52c6f0e3eec, node=analysis_design[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:14:47 PM [32m    LOG[39m [38;5;3m[WorkflowEngine] [39m[32mWorkflow job e17feff1-444c-4963-91a2-d52c6f0e3eec-start completed successfully[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:14:47 PM [32m    LOG[39m [38;5;3m[WorkflowEngine] [39m[32mExecuting node analysis_design of type sub_workflow[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:14:47 PM [32m    LOG[39m [38;5;3m[WorkflowEngine] [39m[32mSub-workflow ooad-analysis-design@1.0.0+8015ac27 started as run c636b8f4-330c-47b5-b33f-47b59eb5c93d (node analysis_design of run e17feff1-444c-4963-91a2-d52c6f0e3eec, depth 1)[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:14:47 PM [32m    LOG[39m [38;5;3m[WorkflowEngine] [39m[32mExecuting node analyze of type agent_task[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:14:47 PM [32m    LOG[39m [38;5;3m[AgentOrchestratorService] [39m[32mInvoking agent [BA] for project 2e3dc231-409a-46a3-866e-4cd2e53d1cde[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:14:47 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mPublishing event: task.assigned (eventId: 2794980c-f768-4809-8f37-0d5bbacac819)[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:14:47 PM [32m    LOG[39m [38;5;3m[NotificationHandler] [39m[32m📝 [NOTIFICATION] Task Assigned: "Analyze the requirements and produce structured use cases with a use case diagram." to agent BA (Project: 2e3dc231-409a-46a3-866e-4cd2e53d1cde)[39m
+[95m[Nest] 18060  - [39m11/30/2026, 4:14:47 PM [95m  DEBUG[39m [38;5;3m[MetricsHandler] [39m[95m📈 [METRICS] Tasks Assigned: 2 (Agent: BA)[39m
+[95m[Nest] 18060  - [39m11/30/2026, 4:14:47 PM [95m  DEBUG[39m [38;5;3m[BaAgent] [39m[95mAgent BA state: IDLE → THINKING (Starting thought process)[39m
+[31m[Nest] 18060  - [39m11/30/2026, 4:14:47 PM [31m  ERROR[39m [38;5;3m[EmbeddingService] [39m[31mFailed to generate embedding: 401 Incorrect API key provided: your_ope*******_key. You can find your API key at https://platform.openai.com/account/api-keys.[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:14:47 PM [32m    LOG[39m [38;5;3m[MemoryService] [39m[32m{"event":"memory_search","agentRole":"BA","namespace":"requirements_analysis","query":"{\"projectId\":\"2e3dc231-409a-46a3-866e-4cd2e53d1cde","resultCount":0,"threshold":0.7}[39m
+[95m[Nest] 18060  - [39m11/30/2026, 4:14:47 PM [95m  DEBUG[39m [38;5;3m[BaAgent] [39m[95mAgent BA state: THINKING → ACTING (Executing action based on thought)[39m
+[95m[Nest] 18060  - [39m11/30/2026, 4:14:47 PM [95m  DEBUG[39m [38;5;3m[NineRouterProvider] [39m[95mSending chat request to 9Router: model=gemini/gemini-3.5-flash-lite, messageCount=2[39m
+[95m[Nest] 18060  - [39m11/30/2026, 4:14:51 PM [95m  DEBUG[39m [38;5;3m[NineRouterProvider] [39m[95mReceived response from 9Router: actual_model=gemini-3.5-flash-lite, usage={"prompt_tokens":2391,"completion_tokens":1232,"total_tokens":3623}[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:14:51 PM [32m    LOG[39m [38;5;3m[NineRouterProvider] [39m[32mChat completed: model=gemini-3.5-flash-lite, provider=9Router, tokens=3623, rtkSaved=undefined[39m
+[95m[Nest] 18060  - [39m11/30/2026, 4:14:51 PM [95m  DEBUG[39m [38;5;3m[ApiUsageService] [39m[95mLogged API usage for BA: 3623 tokens, Cost: $0.000000[39m
+[95m[Nest] 18060  - [39m11/30/2026, 4:14:51 PM [95m  DEBUG[39m [38;5;3m[TemplateService] [39m[95mLoading template from D:\AI_CORP\AI-CORP\apps\api\dist\modules\agents\templates\ooad\use-case-template.md[39m
+[95m[Nest] 18060  - [39m11/30/2026, 4:14:51 PM [95m  DEBUG[39m [38;5;3m[TemplateService] [39m[95mLoading template from D:\AI_CORP\AI-CORP\apps\api\dist\modules\agents\templates\ooad\use-case-diagram.puml[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:14:51 PM [32m    LOG[39m [38;5;3m[OOADArtifactService] [39m[32mWrote 2 OOAD file(s) under projects/2e3dc231-409a-46a3-866e-4cd2e53d1cde[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:14:51 PM [32m    LOG[39m [38;5;3m[BAActionStrategy] [39m[32mBA wrote OOAD artifacts for project 2e3dc231-409a-46a3-866e-4cd2e53d1cde[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:14:51 PM [32m    LOG[39m [38;5;3m[BAActionStrategy] [39m[32mSaved OOAD metadata to project 2e3dc231-409a-46a3-866e-4cd2e53d1cde[39m
+[31m[Nest] 18060  - [39m11/30/2026, 4:14:51 PM [31m  ERROR[39m [38;5;3m[EmbeddingService] [39m[31mFailed to generate embedding: 401 Incorrect API key provided: your_ope*******_key. You can find your API key at https://platform.openai.com/account/api-keys.[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:14:51 PM [32m    LOG[39m [38;5;3m[MemoryService] [39m[32m{"event":"memory_save","agentRole":"BA","namespace":"requirements_analysis","importance":7,"contentLength":85,"embeddingTimeMs":200,"memoryId":"72f76931-d7c8-41fa-97a5-af774f945ec9"}[39m
+[95m[Nest] 18060  - [39m11/30/2026, 4:14:51 PM [95m  DEBUG[39m [38;5;3m[BaAgent] [39m[95mAgent BA state: ACTING → COMPLETED (Task completed successfully)[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:14:51 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mPublishing event: task.completed (eventId: 9bbdc683-55d3-43a5-9d1e-2cdaac34a1e3)[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:14:51 PM [32m    LOG[39m [38;5;3m[NotificationHandler] [39m[32m✅ [NOTIFICATION] Task Completed: "Analyze the requirements and produce structured use cases with a use case diagram." by BA (Project: 2e3dc231-409a-46a3-866e-4cd2e53d1cde) in 3761ms[39m
+[95m[Nest] 18060  - [39m11/30/2026, 4:14:51 PM [95m  DEBUG[39m [38;5;3m[MetricsHandler] [39m[95m📈 [METRICS] Tasks Completed: 2 | Avg Execution: 2975ms[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:14:51 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mPublishing event: agent.task.completed (eventId: 139b9c9e-3efe-4423-89d9-27c804228ce4)[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:14:51 PM [32m    LOG[39m [38;5;3m[AgentCompletedTaskHandler] [39m[32mAgent BA completed task analyze for project 2e3dc231-409a-46a3-866e-4cd2e53d1cde[39m
+[95m[Nest] 18060  - [39m11/30/2026, 4:14:51 PM [95m  DEBUG[39m [38;5;3m[NotificationHandler] [39m[95mNo notification logic for event type: agent.task.completed[39m
+[95m[Nest] 18060  - [39m11/30/2026, 4:14:51 PM [95m  DEBUG[39m [38;5;3m[MetricsHandler] [39m[95mNo metrics tracking for event type: agent.task.completed[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:14:51 PM [32m    LOG[39m [38;5;3m[AgentCompletedTaskHandler] [39m[32mAgent task completion event sent to project 2e3dc231-409a-46a3-866e-4cd2e53d1cde[39m
+[95m[Nest] 18060  - [39m11/30/2026, 4:14:51 PM [95m  DEBUG[39m [38;5;3m[BaAgent] [39m[95mAgent BA state: COMPLETED → IDLE (Agent ready for next task)[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:14:51 PM [32m    LOG[39m [38;5;3m[WorkflowEngine] [39m[32m{"event":"workflow_step","workflowRunId":"c636b8f4-330c-47b5-b33f-47b59eb5c93d","projectId":"2e3dc231-409a-46a3-866e-4cd2e53d1cde","nodeId":"analyze","nodeType":"agent_task","agentRole":"BA","status":"completed","durationMs":3777}[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:14:51 PM [32m    LOG[39m [38;5;3m[WorkflowEngine] [39m[32mExecuting node design of type agent_task[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:14:51 PM [32m    LOG[39m [38;5;3m[AgentOrchestratorService] [39m[32mInvoking agent [ARCHITECT] for project 2e3dc231-409a-46a3-866e-4cd2e53d1cde[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:14:51 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mPublishing event: task.assigned (eventId: b3f713c1-edef-40bf-ac9b-b5747d841bc7)[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:14:51 PM [32m    LOG[39m [38;5;3m[NotificationHandler] [39m[32m📝 [NOTIFICATION] Task Assigned: "Design the domain model, class and sequence diagrams, choose design patterns and generate the layered code skeleton." to agent ARCHITECT (Project: 2e3dc231-409a-46a3-866e-4cd2e53d1cde)[39m
+[95m[Nest] 18060  - [39m11/30/2026, 4:14:51 PM [95m  DEBUG[39m [38;5;3m[MetricsHandler] [39m[95m📈 [METRICS] Tasks Assigned: 3 (Agent: ARCHITECT)[39m
+[95m[Nest] 18060  - [39m11/30/2026, 4:14:51 PM [95m  DEBUG[39m [38;5;3m[ArchitectAgent] [39m[95mAgent ARCHITECT state: IDLE → THINKING (Starting thought process)[39m
+[31m[Nest] 18060  - [39m11/30/2026, 4:14:51 PM [31m  ERROR[39m [38;5;3m[EmbeddingService] [39m[31mFailed to generate embedding: 401 Incorrect API key provided: your_ope*******_key. You can find your API key at https://platform.openai.com/account/api-keys.[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:14:51 PM [32m    LOG[39m [38;5;3m[MemoryService] [39m[32m{"event":"memory_search","agentRole":"ARCHITECT","namespace":"architecture_patterns","query":"{\"projectId\":\"2e3dc231-409a-46a3-866e-4cd2e53d1cde","resultCount":0,"threshold":0.7}[39m
+[95m[Nest] 18060  - [39m11/30/2026, 4:14:51 PM [95m  DEBUG[39m [38;5;3m[ArchitectAgent] [39m[95mAgent ARCHITECT state: THINKING → ACTING (Executing action based on thought)[39m
+[95m[Nest] 18060  - [39m11/30/2026, 4:14:51 PM [95m  DEBUG[39m [38;5;3m[NineRouterProvider] [39m[95mSending chat request to 9Router: model=gemini/gemini-3-flash-preview, messageCount=2[39m
+[95m[Nest] 18060  - [39m11/30/2026, 4:14:58 PM [95m  DEBUG[39m [38;5;3m[NineRouterProvider] [39m[95mReceived response from 9Router: actual_model=gemini-3-flash-preview, usage={"prompt_tokens":4335,"completion_tokens":1008,"total_tokens":5343,"completion_tokens_details":{"reasoning_tokens":757}}[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:14:58 PM [32m    LOG[39m [38;5;3m[NineRouterProvider] [39m[32mChat completed: model=gemini-3-flash-preview, provider=9Router, tokens=5343, rtkSaved=undefined[39m
+[95m[Nest] 18060  - [39m11/30/2026, 4:14:58 PM [95m  DEBUG[39m [38;5;3m[ApiUsageService] [39m[95mLogged API usage for ARCHITECT: 5343 tokens, Cost: $0.000000[39m
+[95m[Nest] 18060  - [39m11/30/2026, 4:14:58 PM [95m  DEBUG[39m [38;5;3m[NineRouterProvider] [39m[95mSending chat request to 9Router: model=gemini/gemini-3-flash-preview, messageCount=2[39m
+[95m[Nest] 18060  - [39m11/30/2026, 4:15:04 PM [95m  DEBUG[39m [38;5;3m[NineRouterProvider] [39m[95mReceived response from 9Router: actual_model=gemini-3-flash-preview, usage={"prompt_tokens":3096,"completion_tokens":381,"total_tokens":3477,"completion_tokens_details":{"reasoning_tokens":859}}[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:15:04 PM [32m    LOG[39m [38;5;3m[NineRouterProvider] [39m[32mChat completed: model=gemini-3-flash-preview, provider=9Router, tokens=3477, rtkSaved=undefined[39m
+[95m[Nest] 18060  - [39m11/30/2026, 4:15:04 PM [95m  DEBUG[39m [38;5;3m[ApiUsageService] [39m[95mLogged API usage for ARCHITECT: 3477 tokens, Cost: $0.000000[39m
+[95m[Nest] 18060  - [39m11/30/2026, 4:15:04 PM [95m  DEBUG[39m [38;5;3m[NineRouterProvider] [39m[95mSending chat request to 9Router: model=gemini/gemini-3-flash-preview, messageCount=2[39m
+[95m[Nest] 18060  - [39m11/30/2026, 4:15:10 PM [95m  DEBUG[39m [38;5;3m[NineRouterProvider] [39m[95mReceived response from 9Router: actual_model=gemini-3-flash-preview, usage={"prompt_tokens":2947,"completion_tokens":434,"total_tokens":3381,"completion_tokens_details":{"reasoning_tokens":648}}[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:15:10 PM [32m    LOG[39m [38;5;3m[NineRouterProvider] [39m[32mChat completed: model=gemini-3-flash-preview, provider=9Router, tokens=3381, rtkSaved=undefined[39m
+[95m[Nest] 18060  - [39m11/30/2026, 4:15:10 PM [95m  DEBUG[39m [38;5;3m[ApiUsageService] [39m[95mLogged API usage for ARCHITECT: 3381 tokens, Cost: $0.000000[39m
+[95m[Nest] 18060  - [39m11/30/2026, 4:15:10 PM [95m  DEBUG[39m [38;5;3m[NineRouterProvider] [39m[95mSending chat request to 9Router: model=gemini/gemini-3-flash-preview, messageCount=2[39m
+[95m[Nest] 18060  - [39m11/30/2026, 4:15:17 PM [95m  DEBUG[39m [38;5;3m[NineRouterProvider] [39m[95mReceived response from 9Router: actual_model=gemini-3-flash-preview, usage={"prompt_tokens":3796,"completion_tokens":57,"total_tokens":3853,"completion_tokens_details":{"reasoning_tokens":1438}}[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:15:17 PM [32m    LOG[39m [38;5;3m[NineRouterProvider] [39m[32mChat completed: model=gemini-3-flash-preview, provider=9Router, tokens=3853, rtkSaved=undefined[39m
+[95m[Nest] 18060  - [39m11/30/2026, 4:15:17 PM [95m  DEBUG[39m [38;5;3m[ApiUsageService] [39m[95mLogged API usage for ARCHITECT: 3853 tokens, Cost: $0.000000[39m
+[33m[Nest] 18060  - [39m11/30/2026, 4:15:17 PM [33m   WARN[39m [38;5;3m[ArchitectActionStrategy] [39m[33mSequence diagram for UC-001 invalid, using layered default: Expected ',' or ']' after array element in JSON at position 154 (line 10 column 6)[39m
+[95m[Nest] 18060  - [39m11/30/2026, 4:15:17 PM [95m  DEBUG[39m [38;5;3m[NineRouterProvider] [39m[95mSending chat request to 9Router: model=gemini/gemini-3-flash-preview, messageCount=2[39m
+[95m[Nest] 18060  - [39m11/30/2026, 4:15:23 PM [95m  DEBUG[39m [38;5;3m[NineRouterProvider] [39m[95mReceived response from 9Router: actual_model=gemini-3-flash-preview, usage={"prompt_tokens":3419,"completion_tokens":436,"total_tokens":3855,"completion_tokens_details":{"reasoning_tokens":1060}}[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:15:23 PM [32m    LOG[39m [38;5;3m[NineRouterProvider] [39m[32mChat completed: model=gemini-3-flash-preview, provider=9Router, tokens=3855, rtkSaved=undefined[39m
+[95m[Nest] 18060  - [39m11/30/2026, 4:15:23 PM [95m  DEBUG[39m [38;5;3m[ApiUsageService] [39m[95mLogged API usage for ARCHITECT: 3855 tokens, Cost: $0.000000[39m
+[33m[Nest] 18060  - [39m11/30/2026, 4:15:23 PM [33m   WARN[39m [38;5;3m[ArchitectActionStrategy] [39m[33mSequence diagram for UC-002 invalid, using layered default: Expected ',' or ']' after array element in JSON at position 1303 (line 68 column 6)[39m
+[95m[Nest] 18060  - [39m11/30/2026, 4:15:23 PM [95m  DEBUG[39m [38;5;3m[NineRouterProvider] [39m[95mSending chat request to 9Router: model=gemini/gemini-3-flash-preview, messageCount=2[39m
+Error: read ECONNRESET
+    at TCP.onStreamRead (node:internal/stream_base_commons:221:20) {
+  errno: -4077,
+  code: 'ECONNRESET',
+  syscall: 'read'
+}
+Error: read ECONNRESET
+    at TCP.onStreamRead (node:internal/stream_base_commons:221:20) {
+  errno: -4077,
+  code: 'ECONNRESET',
+  syscall: 'read'
+}
+Error: read ECONNRESET
+    at TCP.onStreamRead (node:internal/stream_base_commons:221:20) {
+  errno: -4077,
+  code: 'ECONNRESET',
+  syscall: 'read'
+}
+[31m[Nest] 18060  - [39m11/30/2026, 4:15:27 PM [31m  ERROR[39m [38;5;3m[NineRouterProvider] [39m[31mFailed to call 9Router after 1 attempts: Connection error.[39m
+Error: Connection error.
+    at OpenAI.makeRequest (D:\AI_CORP\AI-CORP\node_modules\.pnpm\openai@4.104.0_zod@3.22.4\node_modules\openai\core.js:332:19)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async NineRouterProvider.chat (D:\AI_CORP\AI-CORP\apps\api\dist\modules\llm\nine-router-provider.js:64:34)
+    at async UsageTrackingLLMProvider.chat (D:\AI_CORP\AI-CORP\apps\api\dist\modules\llm\usage-tracking.provider.js:23:24)
+    at async ArchitectActionStrategy.generateSequenceDiagram (D:\AI_CORP\AI-CORP\apps\api\dist\modules\agents\strategies\ArchitectActionStrategy.js:382:28)
+    at async ArchitectActionStrategy.design (D:\AI_CORP\AI-CORP\apps\api\dist\modules\agents\strategies\ArchitectActionStrategy.js:127:29)
+    at async ArchitectAgent.execute (D:\AI_CORP\AI-CORP\apps\api\dist\modules\agents\base.agent.js:106:28)
+    at async AgentOrchestratorService.invokeAgent (D:\AI_CORP\AI-CORP\apps\api\dist\modules\orchestrator\agent-orchestrator.service.js:53:24)
+    at async AgentTaskStrategy.execute (D:\AI_CORP\AI-CORP\apps\api\dist\modules\workflow\strategies\agent-task.strategy.js:62:28)
+    at async WorkflowEngine.executeNode (D:\AI_CORP\AI-CORP\apps\api\dist\modules\workflow\workflow.engine.js:629:28)
+[33m[Nest] 18060  - [39m11/30/2026, 4:15:27 PM [33m   WARN[39m [38;5;3m[ArchitectActionStrategy] [39m[33mSequence diagram for UC-003 invalid, using layered default: Connection error.[39m
+[95m[Nest] 18060  - [39m11/30/2026, 4:15:27 PM [95m  DEBUG[39m [38;5;3m[TemplateService] [39m[95mLoading template from D:\AI_CORP\AI-CORP\apps\api\dist\modules\agents\templates\ooad\domain-model-template.puml[39m
+[95m[Nest] 18060  - [39m11/30/2026, 4:15:27 PM [95m  DEBUG[39m [38;5;3m[TemplateService] [39m[95mLoading template from D:\AI_CORP\AI-CORP\apps\api\dist\modules\agents\templates\ooad\class-diagram.puml[39m
+[95m[Nest] 18060  - [39m11/30/2026, 4:15:27 PM [95m  DEBUG[39m [38;5;3m[TemplateService] [39m[95mLoading template from D:\AI_CORP\AI-CORP\apps\api\dist\modules\agents\templates\ooad\architecture-patterns-template.md[39m
+[95m[Nest] 18060  - [39m11/30/2026, 4:15:27 PM [95m  DEBUG[39m [38;5;3m[TemplateService] [39m[95mLoading template from D:\AI_CORP\AI-CORP\apps\api\dist\modules\agents\templates\ooad\sequence-diagram.puml[39m
+[95m[Nest] 18060  - [39m11/30/2026, 4:15:27 PM [95m  DEBUG[39m [38;5;3m[TemplateService] [39m[95mLoading template from D:\AI_CORP\AI-CORP\apps\api\dist\modules\agents\templates\ooad\skeleton\value-object.ts.hbs[39m
+[95m[Nest] 18060  - [39m11/30/2026, 4:15:27 PM [95m  DEBUG[39m [38;5;3m[TemplateService] [39m[95mLoading template from D:\AI_CORP\AI-CORP\apps\api\dist\modules\agents\templates\ooad\skeleton\entity.ts.hbs[39m
+[95m[Nest] 18060  - [39m11/30/2026, 4:15:27 PM [95m  DEBUG[39m [38;5;3m[TemplateService] [39m[95mLoading template from D:\AI_CORP\AI-CORP\apps\api\dist\modules\agents\templates\ooad\skeleton\repository.interface.ts.hbs[39m
+[95m[Nest] 18060  - [39m11/30/2026, 4:15:27 PM [95m  DEBUG[39m [38;5;3m[TemplateService] [39m[95mLoading template from D:\AI_CORP\AI-CORP\apps\api\dist\modules\agents\templates\ooad\skeleton\service.ts.hbs[39m
+[95m[Nest] 18060  - [39m11/30/2026, 4:15:27 PM [95m  DEBUG[39m [38;5;3m[TemplateService] [39m[95mLoading template from D:\AI_CORP\AI-CORP\apps\api\dist\modules\agents\templates\ooad\skeleton\in-memory-repository.ts.hbs[39m
+[95m[Nest] 18060  - [39m11/30/2026, 4:15:27 PM [95m  DEBUG[39m [38;5;3m[TemplateService] [39m[95mLoading template from D:\AI_CORP\AI-CORP\apps\api\dist\modules\agents\templates\ooad\skeleton\controller.ts.hbs[39m
+[95m[Nest] 18060  - [39m11/30/2026, 4:15:27 PM [95m  DEBUG[39m [38;5;3m[TemplateService] [39m[95mLoading template from D:\AI_CORP\AI-CORP\apps\api\dist\modules\agents\templates\ooad\skeleton\composition-root.ts.hbs[39m
+[95m[Nest] 18060  - [39m11/30/2026, 4:15:27 PM [95m  DEBUG[39m [38;5;3m[TemplateService] [39m[95mLoading template from D:\AI_CORP\AI-CORP\apps\api\dist\modules\agents\templates\ooad\skeleton\ARCHITECTURE.md.hbs[39m
+[95m[Nest] 18060  - [39m11/30/2026, 4:15:27 PM [95m  DEBUG[39m [38;5;3m[TemplateService] [39m[95mLoading template from D:\AI_CORP\AI-CORP\apps\api\dist\modules\agents\templates\ooad\skeleton\package.json.hbs[39m
+[95m[Nest] 18060  - [39m11/30/2026, 4:15:27 PM [95m  DEBUG[39m [38;5;3m[TemplateService] [39m[95mLoading template from D:\AI_CORP\AI-CORP\apps\api\dist\modules\agents\templates\ooad\skeleton\tsconfig.json.hbs[39m
+[95m[Nest] 18060  - [39m11/30/2026, 4:15:27 PM [95m  DEBUG[39m [38;5;3m[TemplateService] [39m[95mLoading template from D:\AI_CORP\AI-CORP\apps\api\dist\modules\agents\templates\ooad\skeleton\jest.config.js.hbs[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:15:27 PM [32m    LOG[39m [38;5;3m[OOADArtifactService] [39m[32mWrote 33 OOAD file(s) under projects/2e3dc231-409a-46a3-866e-4cd2e53d1cde[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:15:27 PM [32m    LOG[39m [38;5;3m[ArchitectActionStrategy] [39m[32mArchitect wrote OOAD artifacts and code skeleton for project 2e3dc231-409a-46a3-866e-4cd2e53d1cde[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:15:27 PM [32m    LOG[39m [38;5;3m[ArchitectActionStrategy] [39m[32mSaved architecture OOAD metadata to project 2e3dc231-409a-46a3-866e-4cd2e53d1cde[39m
+[31m[Nest] 18060  - [39m11/30/2026, 4:15:28 PM [31m  ERROR[39m [38;5;3m[EmbeddingService] [39m[31mFailed to generate embedding: 401 Incorrect API key provided: your_ope*******_key. You can find your API key at https://platform.openai.com/account/api-keys.[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:15:28 PM [32m    LOG[39m [38;5;3m[MemoryService] [39m[32m{"event":"memory_save","agentRole":"ARCHITECT","namespace":"architecture_patterns","importance":9,"contentLength":45,"embeddingTimeMs":257,"memoryId":"c6b3b63d-168d-4a51-b955-10af75addc06"}[39m
+[95m[Nest] 18060  - [39m11/30/2026, 4:15:28 PM [95m  DEBUG[39m [38;5;3m[ArchitectAgent] [39m[95mAgent ARCHITECT state: ACTING → COMPLETED (Task completed successfully)[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:15:28 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mPublishing event: task.completed (eventId: c4f7a676-31f6-45fc-b57b-7ba65a0e7be5)[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:15:28 PM [32m    LOG[39m [38;5;3m[NotificationHandler] [39m[32m✅ [NOTIFICATION] Task Completed: "Design the domain model, class and sequence diagrams, choose design patterns and generate the layered code skeleton." by ARCHITECT (Project: 2e3dc231-409a-46a3-866e-4cd2e53d1cde) in 36760ms[39m
+[95m[Nest] 18060  - [39m11/30/2026, 4:15:28 PM [95m  DEBUG[39m [38;5;3m[MetricsHandler] [39m[95m📈 [METRICS] Tasks Completed: 3 | Avg Execution: 14237ms[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:15:28 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mPublishing event: agent.task.completed (eventId: e036bace-7d92-434f-b582-d977c1585a1e)[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:15:28 PM [32m    LOG[39m [38;5;3m[AgentCompletedTaskHandler] [39m[32mAgent ARCHITECT completed task design for project 2e3dc231-409a-46a3-866e-4cd2e53d1cde[39m
+[95m[Nest] 18060  - [39m11/30/2026, 4:15:28 PM [95m  DEBUG[39m [38;5;3m[NotificationHandler] [39m[95mNo notification logic for event type: agent.task.completed[39m
+[95m[Nest] 18060  - [39m11/30/2026, 4:15:28 PM [95m  DEBUG[39m [38;5;3m[MetricsHandler] [39m[95mNo metrics tracking for event type: agent.task.completed[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:15:28 PM [32m    LOG[39m [38;5;3m[AgentCompletedTaskHandler] [39m[32mAgent task completion event sent to project 2e3dc231-409a-46a3-866e-4cd2e53d1cde[39m
+[95m[Nest] 18060  - [39m11/30/2026, 4:15:28 PM [95m  DEBUG[39m [38;5;3m[ArchitectAgent] [39m[95mAgent ARCHITECT state: COMPLETED → IDLE (Agent ready for next task)[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:15:28 PM [32m    LOG[39m [38;5;3m[WorkflowEngine] [39m[32m{"event":"workflow_step","workflowRunId":"c636b8f4-330c-47b5-b33f-47b59eb5c93d","projectId":"2e3dc231-409a-46a3-866e-4cd2e53d1cde","nodeId":"design","nodeType":"agent_task","agentRole":"ARCHITECT","status":"completed","durationMs":36826}[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:15:28 PM [32m    LOG[39m [38;5;3m[WorkflowEngine] [39m[32mExecuting node ooad_gate of type quality_gate[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:15:28 PM [32m    LOG[39m [38;5;3m[QualityGateHandler] [39m[32mExecuting quality gate ooad_gate for project 2e3dc231-409a-46a3-866e-4cd2e53d1cde[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:15:28 PM [32m    LOG[39m [38;5;3m[QualityGateHandler] [39m[32mQuality gate ooad_gate for project 2e3dc231-409a-46a3-866e-4cd2e53d1cde: PASSED (score: 100%)[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:15:28 PM [32m    LOG[39m [38;5;3m[EventBus] [39m[32mPublishing event: quality.gate.evaluated (eventId: e9980728-83bd-414b-8a3f-214d2391db08)[39m
+[31m[Nest] 18060  - [39m11/30/2026, 4:15:28 PM [31m  ERROR[39m [38;5;3m[EmbeddingService] [39m[31mFailed to generate embedding: 401 Incorrect API key provided: your_ope*******_key. You can find your API key at https://platform.openai.com/account/api-keys.[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:15:28 PM [32m    LOG[39m [38;5;3m[MemoryService] [39m[32m{"event":"memory_save","agentRole":"BA","namespace":"execution_outcomes","importance":4,"contentLength":93,"embeddingTimeMs":162,"memoryId":"e48c87b4-f39d-4e98-892f-6f2697fda194"}[39m
+[31m[Nest] 18060  - [39m11/30/2026, 4:15:28 PM [31m  ERROR[39m [38;5;3m[EmbeddingService] [39m[31mFailed to generate embedding: 401 Incorrect API key provided: your_ope*******_key. You can find your API key at https://platform.openai.com/account/api-keys.[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:15:28 PM [32m    LOG[39m [38;5;3m[MemoryService] [39m[32m{"event":"memory_save","agentRole":"ARCHITECT","namespace":"execution_outcomes","importance":4,"contentLength":93,"embeddingTimeMs":164,"memoryId":"b1aa8316-1e8a-4a0f-a04c-fecac500668c"}[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:15:28 PM [32m    LOG[39m [38;5;3m[WorkflowEngine] [39m[32mQuality gate ooad_gate: passed (100%)[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:15:28 PM [32m    LOG[39m [38;5;3m[WorkflowEngine] [39m[32m{"event":"workflow_step","workflowRunId":"c636b8f4-330c-47b5-b33f-47b59eb5c93d","projectId":"2e3dc231-409a-46a3-866e-4cd2e53d1cde","nodeId":"ooad_gate","nodeType":"quality_gate","status":"completed","durationMs":359}[39m
+Error: connect ECONNREFUSED 127.0.0.1:6380
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16) {
+  errno: -4078,
+  code: 'ECONNREFUSED',
+  syscall: 'connect',
+  address: '127.0.0.1',
+  port: 6380
+}
+Error: connect ECONNREFUSED 127.0.0.1:6380
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16) {
+  errno: -4078,
+  code: 'ECONNREFUSED',
+  syscall: 'connect',
+  address: '127.0.0.1',
+  port: 6380
+}
+Error: connect ECONNREFUSED 127.0.0.1:6380
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16) {
+  errno: -4078,
+  code: 'ECONNREFUSED',
+  syscall: 'connect',
+  address: '127.0.0.1',
+  port: 6380
+}
+[32m[Nest] 18060  - [39m11/30/2026, 4:15:28 PM [32m    LOG[39m [38;5;3m[WorkflowEngine] [39m[32m{"event":"workflow_step","workflowRunId":"e17feff1-444c-4963-91a2-d52c6f0e3eec","projectId":"2e3dc231-409a-46a3-866e-4cd2e53d1cde","nodeId":"analysis_design","nodeType":"sub_workflow","status":"completed","durationMs":41099}[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:15:28 PM [32m    LOG[39m [38;5;3m[WorkflowEngine] [39m[32mTransitioned run e17feff1-444c-4963-91a2-d52c6f0e3eec to node breakdown[39m
+[32m[Nest] 18060  - [39m11/30/2026, 4:15:28 PM [32m    LOG[39m [38;5;3m[WorkflowEngine] [39m[32mProcessing workflow node: run=e17feff1-444c-4963-91a2-d52c6f0e3eec, node=breakdown[39m
+Error: connect ECONNREFUSED 127.0.0.1:6380
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16) {
+  errno: -4078,
+  code: 'ECONNREFUSED',
+  syscall: 'connect',
+  address: '127.0.0.1',
+  port: 6380
+}
+Error: connect ECONNREFUSED 127.0.0.1:6380
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16) {
+  errno: -4078,
+  code: 'ECONNREFUSED',
+  syscall: 'connect',
+  address: '127.0.0.1',
+  port: 6380
+}
+Error: connect ECONNREFUSED 127.0.0.1:6380
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16) {
+  errno: -4078,
+  code: 'ECONNREFUSED',
+  syscall: 'connect',
+  address: '127.0.0.1',
+  port: 6380
+}
+Error: connect ECONNREFUSED 127.0.0.1:6380
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16) {
+  errno: -4078,
+  code: 'ECONNREFUSED',
+  syscall: 'connect',
+  address: '127.0.0.1',
+  port: 6380
+}
+Error: connect ECONNREFUSED 127.0.0.1:6380
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16) {
+  errno: -4078,
+  code: 'ECONNREFUSED',
+  syscall: 'connect',
+  address: '127.0.0.1',
+  port: 6380
+}
+Error: connect ECONNREFUSED 127.0.0.1:6380
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16) {
+  errno: -4078,
+  code: 'ECONNREFUSED',
+  syscall: 'connect',
+  address: '127.0.0.1',
+  port: 6380
+}
+Error: connect ECONNREFUSED 127.0.0.1:6380
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16) {
+  errno: -4078,
+  code: 'ECONNREFUSED',
+  syscall: 'connect',
+  address: '127.0.0.1',
+  port: 6380
+}
+Error: connect ECONNREFUSED 127.0.0.1:6380
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16) {
+  errno: -4078,
+  code: 'ECONNREFUSED',
+  syscall: 'connect',
+  address: '127.0.0.1',
+  port: 6380
+}
+Error: connect ECONNREFUSED 127.0.0.1:6380
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16) {
+  errno: -4078,
+  code: 'ECONNREFUSED',
+  syscall: 'connect',
+  address: '127.0.0.1',
+  port: 6380
+}
+Error: connect ECONNREFUSED 127.0.0.1:6380
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16) {
+  errno: -4078,
+  code: 'ECONNREFUSED',
+  syscall: 'connect',
+  address: '127.0.0.1',
+  port: 6380
+}
+Error: connect ECONNREFUSED 127.0.0.1:6380
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16) {
+  errno: -4078,
+  code: 'ECONNREFUSED',
+  syscall: 'connect',
+  address: '127.0.0.1',
+  port: 6380
+}
+Error: connect ECONNREFUSED 127.0.0.1:6380
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16) {
+  errno: -4078,
+  code: 'ECONNREFUSED',
+  syscall: 'connect',
+  address: '127.0.0.1',
+  port: 6380
+}
+Error: connect ECONNREFUSED 127.0.0.1:6380
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16) {
+  errno: -4078,
+  code: 'ECONNREFUSED',
+  syscall: 'connect',
+  address: '127.0.0.1',
+  port: 6380
+}
+Error: connect ECONNREFUSED 127.0.0.1:6380
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16) {
+  errno: -4078,
+  code: 'ECONNREFUSED',
+  syscall: 'connect',
+  address: '127.0.0.1',
+  port: 6380
+}
+Error: connect ECONNREFUSED 127.0.0.1:6380
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16) {
+  errno: -4078,
+  code: 'ECONNREFUSED',
+  syscall: 'connect',
+  address: '127.0.0.1',
+  port: 6380
+}
+Error: connect ECONNREFUSED 127.0.0.1:6380
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16) {
+  errno: -4078,
+  code: 'ECONNREFUSED',
+  syscall: 'connect',
+  address: '127.0.0.1',
+  port: 6380
+}
+Error: connect ECONNREFUSED 127.0.0.1:6380
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16) {
+  errno: -4078,
+  code: 'ECONNREFUSED',
+  syscall: 'connect',
+  address: '127.0.0.1',
+  port: 6380
+}
+Error: connect ECONNREFUSED 127.0.0.1:6380
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16) {
+  errno: -4078,
+  code: 'ECONNREFUSED',
+  syscall: 'connect',
+  address: '127.0.0.1',
+  port: 6380
+}
+Error: connect ECONNREFUSED 127.0.0.1:6380
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16) {
+  errno: -4078,
+  code: 'ECONNREFUSED',
+  syscall: 'connect',
+  address: '127.0.0.1',
+  port: 6380
+}
+Error: connect ECONNREFUSED 127.0.0.1:6380
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16) {
+  errno: -4078,
+  code: 'ECONNREFUSED',
+  syscall: 'connect',
+  address: '127.0.0.1',
+  port: 6380
+}
+Error: connect ECONNREFUSED 127.0.0.1:6380
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16) {
+  errno: -4078,
+  code: 'ECONNREFUSED',
+  syscall: 'connect',
+  address: '127.0.0.1',
+  port: 6380
+}
+[31m[Nest] 18060  - [39m11/30/2026, 4:15:42 PM [31m  ERROR[39m [38;5;3m[ExceptionsHandler] [39m[31m
+Invalid `this.prisma.user.findUnique()` invocation in
+D:\AI_CORP\AI-CORP\apps\api\dist\modules\auth\jwt.strategy.js:30:45
+
+  27     this.prisma = prisma;
+  28 }
+  29 async validate(payload) {
+→ 30     const user = await this.prisma.user.findUnique(
+Server has closed the connection.[39m
+PrismaClientKnownRequestError: 
+Invalid `this.prisma.user.findUnique()` invocation in
+D:\AI_CORP\AI-CORP\apps\api\dist\modules\auth\jwt.strategy.js:30:45
+
+  27     this.prisma = prisma;
+  28 }
+  29 async validate(payload) {
+→ 30     const user = await this.prisma.user.findUnique(
+Server has closed the connection.
+    at si.handleRequestError (D:\AI_CORP\AI-CORP\node_modules\.pnpm\@prisma+client@5.7.0_prisma@5.7.0\node_modules\@prisma\client\runtime\library.js:125:6817)
+    at si.handleAndLogRequestError (D:\AI_CORP\AI-CORP\node_modules\.pnpm\@prisma+client@5.7.0_prisma@5.7.0\node_modules\@prisma\client\runtime\library.js:125:6151)
+    at si.request (D:\AI_CORP\AI-CORP\node_modules\.pnpm\@prisma+client@5.7.0_prisma@5.7.0\node_modules\@prisma\client\runtime\library.js:125:5859)
+    at async l (D:\AI_CORP\AI-CORP\node_modules\.pnpm\@prisma+client@5.7.0_prisma@5.7.0\node_modules\@prisma\client\runtime\library.js:130:10025)
+    at async JwtStrategy.validate (D:\AI_CORP\AI-CORP\apps\api\dist\modules\auth\jwt.strategy.js:30:22)
+    at async JwtStrategy.callback [as _verify] (D:\AI_CORP\AI-CORP\node_modules\.pnpm\@nestjs+passport@10.0.0_@nestjs+common@10.2.0_passport@0.7.0\node_modules\@nestjs\passport\dist\passport\passport.strategy.js:11:44)
+Error: connect ECONNREFUSED 127.0.0.1:6380
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16) {
+  errno: -4078,
+  code: 'ECONNREFUSED',
+  syscall: 'connect',
+  address: '127.0.0.1',
+  port: 6380
+}
+Error: connect ECONNREFUSED 127.0.0.1:6380
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16) {
+  errno: -4078,
+  code: 'ECONNREFUSED',
+  syscall: 'connect',
+  address: '127.0.0.1',
+  port: 6380
+}
+Error: connect ECONNREFUSED 127.0.0.1:6380
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16) {
+  errno: -4078,
+  code: 'ECONNREFUSED',
+  syscall: 'connect',
+  address: '127.0.0.1',
+  port: 6380
+}
+[33m[Nest] 18060  - [39m11/30/2026, 4:15:55 PM [33m   WARN[39m [38;5;3m[NineRouterHealthService] [39m[33mNineRouter health check failed: connect ECONNREFUSED 127.0.0.1:20129[39m
+[33m[Nest] 18060  - [39m11/30/2026, 4:16:00 PM [33m   WARN[39m [38;5;3m[NineRouterHealthService] [39m[33mFailed to read gateway status from DB: 
+Invalid `this.prisma.lLMGatewayStatus.findUnique()` invocation in
+D:\AI_CORP\AI-CORP\apps\api\dist\modules\llm\nine-router-health.service.js:114:63
+
+  111 async handleFailure(errorMsg) {
+  112     let currentFailures = 1;
+  113     try {
+→ 114         const record = await this.prisma.lLMGatewayStatus.findUnique(
+Can't reach database server at `localhost`:`5432`
+
+Please make sure your database server is running at `localhost`:`5432`.[39m
+[33m[Nest] 18060  - [39m11/30/2026, 4:16:04 PM [33m   WARN[39m [38;5;3m[NineRouterHealthService] [39m[33mFailed to update gateway status in DB: 
+Invalid `this.prisma.lLMGatewayStatus.upsert()` invocation in
+D:\AI_CORP\AI-CORP\apps\api\dist\modules\llm\nine-router-health.service.js:152:48
+
+  149     });
+  150 }
+  151 try {
+→ 152     await this.prisma.lLMGatewayStatus.upsert(
+Can't reach database server at `localhost`:`5432`
+
+Please make sure your database server is running at `localhost`:`5432`.[39m
+Error: connect ECONNREFUSED 127.0.0.1:6380
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16) {
+  errno: -4078,
+  code: 'ECONNREFUSED',
+  syscall: 'connect',
+  address: '127.0.0.1',
+  port: 6380
+}
+Error: connect ECONNREFUSED 127.0.0.1:6380
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16) {
+  errno: -4078,
+  code: 'ECONNREFUSED',
+  syscall: 'connect',
+  address: '127.0.0.1',
+  port: 6380
+}
+Error: connect ECONNREFUSED 127.0.0.1:6380
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16) {
+  errno: -4078,
+  code: 'ECONNREFUSED',
+  syscall: 'connect',
+  address: '127.0.0.1',
+  port: 6380
+}
+Error: Missing key for job e17feff1-444c-4963-91a2-d52c6f0e3eec-analysis_design. failed
+    at Scripts.finishedErrors (D:\AI_CORP\AI-CORP\node_modules\.pnpm\bullmq@5.2.0\node_modules\bullmq\dist\cjs\classes\scripts.js:273:24)
+    at Job.moveToFailed (D:\AI_CORP\AI-CORP\node_modules\.pnpm\bullmq@5.2.0\node_modules\bullmq\dist\cjs\classes\job.js:436:32)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async handleFailed (D:\AI_CORP\AI-CORP\node_modules\.pnpm\bullmq@5.2.0\node_modules\bullmq\dist\cjs\classes\worker.js:374:21)
+    at async Worker.retryIfFailed (D:\AI_CORP\AI-CORP\node_modules\.pnpm\bullmq@5.2.0\node_modules\bullmq\dist\cjs\classes\worker.js:578:24)
+[33m[Nest] 18060  - [39m11/30/2026, 4:16:25 PM [33m   WARN[39m [38;5;3m[NineRouterHealthService] [39m[33mNineRouter health check failed: connect ECONNREFUSED 127.0.0.1:20129[39m
+[31m[Nest] 18060  - [39m11/30/2026, 4:16:26 PM [31m  ERROR[39m [38;5;3m[WorkflowEngine] [39m[31mWorkflow job e17feff1-444c-4963-91a2-d52c6f0e3eec-breakdown failed: 
+Invalid `this.prisma.workflowRun.findUnique()` invocation in
+D:\AI_CORP\AI-CORP\apps\api\dist\modules\workflow\persistence\prisma-workflow-engine.repository.js:28:40
+
+  25     return this.prisma.workflowRun.create({ data });
+  26 }
+  27 findRunById(runId) {
+→ 28     return this.prisma.workflowRun.findUnique(
+Error in connector: Error querying the database: FATAL: the database system is starting up[39m
+[33m[Nest] 18060  - [39m11/30/2026, 4:16:26 PM [33m   WARN[39m [38;5;3m[NineRouterHealthService] [39m[33mFailed to read gateway status from DB: 
+Invalid `this.prisma.lLMGatewayStatus.findUnique()` invocation in
+D:\AI_CORP\AI-CORP\apps\api\dist\modules\llm\nine-router-health.service.js:114:63
+
+  111 async handleFailure(errorMsg) {
+  112     let currentFailures = 1;
+  113     try {
+→ 114         const record = await this.prisma.lLMGatewayStatus.findUnique(
+Error in connector: Error querying the database: FATAL: the database system is starting up[39m
+[33m[Nest] 18060  - [39m11/30/2026, 4:16:26 PM [33m   WARN[39m [38;5;3m[NineRouterHealthService] [39m[33mFailed to update gateway status in DB: 
+Invalid `this.prisma.lLMGatewayStatus.upsert()` invocation in
+D:\AI_CORP\AI-CORP\apps\api\dist\modules\llm\nine-router-health.service.js:152:48
+
+  149     });
+  150 }
+  151 try {
+→ 152     await this.prisma.lLMGatewayStatus.upsert(
+Error in connector: Error querying the database: FATAL: the database system is starting up[39m
+[33m[Nest] 18060  - [39m11/30/2026, 4:16:55 PM [33m   WARN[39m [38;5;3m[NineRouterHealthService] [39m[33mNineRouter health check failed: connect ECONNREFUSED 127.0.0.1:20129[39m

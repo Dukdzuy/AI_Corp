@@ -1,0 +1,149 @@
+{
+  "projects": [
+    {
+      "id": "7b488bdf-d958-43e9-ab11-0393498944be",
+      "name": "Shop 1",
+      "description": "Customers browse a catalog, place orders, cancel them before shipping and pay invoices.",
+      "goal": "Build an online shop where customers order, cancel and pay",
+      "status": "completed",
+      "budget": null,
+      "costAccrued": 0,
+      "createdById": "1ec3738f-453f-4ecb-8b90-190f15b0feba",
+      "createdAt": "2026-11-30T10:12:39.654Z",
+      "updatedAt": "2026-11-30T10:12:39.654Z",
+      "workflowStarted": true
+    },
+    {
+      "id": "bd8405be-b689-4668-93d4-5c20b86de6ef",
+      "name": "Shop 2",
+      "description": "Customers browse a catalog, place orders, cancel them before shipping and pay invoices. Customers browse a catalog, place orders, cancel them before shipping and pay invoices.",
+      "goal": "Build an online shop where customers order, cancel and pay",
+      "status": "completed",
+      "budget": null,
+      "costAccrued": 0,
+      "createdById": "1ec3738f-453f-4ecb-8b90-190f15b0feba",
+      "createdAt": "2026-11-30T10:13:49.418Z",
+      "updatedAt": "2026-11-30T10:13:49.418Z",
+      "workflowStarted": true
+    },
+    {
+      "id": "7b087658-1d65-45d2-8aae-ed33cb537dab",
+      "name": "Shop 3",
+      "description": "Customers browse a catalog, place orders, cancel them before shipping and pay invoices. Customers browse a catalog, place orders, cancel them before shipping and pay invoices. Customers browse a catalog, place orders, cancel them before shipping and pay invoices.",
+      "goal": "Build an online shop where customers order, cancel and pay",
+      "status": "completed",
+      "budget": null,
+      "costAccrued": 0,
+      "createdById": "1ec3738f-453f-4ecb-8b90-190f15b0feba",
+      "createdAt": "2026-11-30T10:14:57.281Z",
+      "updatedAt": "2026-11-30T10:14:57.281Z",
+      "workflowStarted": true
+    },
+    {
+      "id": "3402bb16-2818-4e75-a0d0-39b3d79d8d22",
+      "name": "Legacy Billing",
+      "description": "Customers browse a catalog, place orders, cancel them before shipping and pay invoices. Customers browse a catalog, place orders, cancel them before shipping and pay invoices. Customers browse a catalog, place orders, cancel them before shipping and pay invoices. Customers browse a catalog, place orders, cancel them before shipping and pay invoices.",
+      "goal": "Build an online shop where customers order, cancel and pay",
+      "status": "completed",
+      "budget": null,
+      "costAccrued": 0,
+      "createdById": "1ec3738f-453f-4ecb-8b90-190f15b0feba",
+      "createdAt": "2026-11-30T10:16:30.708Z",
+      "updatedAt": "2026-11-30T10:16:30.708Z",
+      "workflowStarted": true
+    },
+    {
+      "id": "03e83dff-25e0-49e9-baaa-ade2d49227d0",
+      "name": "Shop 5",
+      "description": "Customers browse a catalog, place orders, cancel them before shipping and pay invoices. Customers browse a catalog, place orders, cancel them before shipping and pay invoices. Customers browse a catalog, place orders, cancel them before shipping and pay invoices. Customers browse a catalog, place orders, cancel them before shipping and pay invoices. Customers browse a catalog, place orders, cancel them before shipping and pay invoices. Customers browse a catalog, place orders, cancel them before shipping and pay invoices.",
+      "goal": "Build an online shop where customers order, cancel and pay",
+      "status": "completed",
+      "budget": null,
+      "costAccrued": 0,
+      "createdById": "1ec3738f-453f-4ecb-8b90-190f15b0feba",
+      "createdAt": "2026-11-30T10:17:38.255Z",
+      "updatedAt": "2026-11-30T10:17:38.255Z",
+      "workflowStarted": true
+    },
+    {
+      "id": "6768d366-6363-49a0-98f3-cdf3ae4dddf9",
+      "name": "Unsafe Portal",
+      "description": "Customers browse a catalog, place orders, cancel them before shipping and pay invoices. Customers browse a catalog, place orders, cancel them before shipping and pay invoices. Customers browse a catalog, place orders, cancel them before shipping and pay invoices. Customers browse a catalog, place orders, cancel them before shipping and pay invoices. Customers browse a catalog, place orders, cancel them before shipping and pay invoices. Customers browse a catalog, place orders, cancel them before shipping and pay invoices. Customers browse a catalog, place orders, cancel them before shipping and pay invoices. Customers browse a catalog, place orders, cancel them before shipping and pay invoices.",
+      "goal": "Build an online shop where customers order, cancel and pay",
+      "status": "completed",
+      "budget": null,
+      "costAccrued": 0,
+      "createdById": "1ec3738f-453f-4ecb-8b90-190f15b0feba",
+      "createdAt": "2026-11-30T10:18:50.427Z",
+      "updatedAt": "2026-11-30T10:18:50.427Z",
+      "workflowStarted": true
+    },
+    {
+      "id": "f23ed26e-9b58-46a5-b9e1-3e1389cd7cf1",
+      "name": "Shop 7",
+      "description": "Customers browse a catalog, place orders, cancel them before shipping and pay invoices. Customers browse a catalog, place orders, cancel them before shipping and pay invoices. Customers browse a catalog, place orders, cancel them before shipping and pay invoices. Customers browse a catalog, place orders, cancel them before shipping and pay invoices. Customers browse a catalog, place orders, cancel them before shipping and pay invoices. Customers browse a catalog, place orders, cancel them before shipping and pay invoices. Customers browse a catalog, place orders, cancel them before shipping and pay invoices. Customers browse a catalog, place orders, cancel them before shipping and pay invoices. Customers browse a catalog, place orders, cancel them before shipping and pay invoices. Customers browse a catalog, place orders, cancel them before shipping and pay invoices.",
+      "goal": "Build an online shop where customers order, cancel and pay",
+      "status": "failed",
+      "budget": null,
+      "costAccrued": 0,
+      "createdById": "1ec3738f-453f-4ecb-8b90-190f15b0feba",
+      "createdAt": "2026-11-30T10:20:19.064Z",
+      "updatedAt": "2026-11-30T10:20:19.064Z",
+      "workflowStarted": true
+    },
+    {
+      "id": "9e91de85-1185-48d4-a57b-5cfdb977b923",
+      "name": "Shop 8",
+      "description": "Customers browse a catalog, place orders, cancel them before shipping and pay invoices. Customers browse a catalog, place orders, cancel them before shipping and pay invoices. Customers browse a catalog, place orders, cancel them before shipping and pay invoices. Customers browse a catalog, place orders, cancel them before shipping and pay invoices. Customers browse a catalog, place orders, cancel them before shipping and pay invoices. Customers browse a catalog, place orders, cancel them before shipping and pay invoices. Customers browse a catalog, place orders, cancel them before shipping and pay invoices. Customers browse a catalog, place orders, cancel them before shipping and pay invoices. Customers browse a catalog, place orders, cancel them before shipping and pay invoices. Customers browse a catalog, place orders, cancel them before shipping and pay invoices. Customers browse a catalog, place orders, cancel them before shipping and pay invoices. Customers browse a catalog, place orders, cancel them before shipping and pay invoices.",
+      "goal": "Build an online shop where customers order, cancel and pay",
+      "status": "failed",
+      "budget": null,
+      "costAccrued": 0,
+      "createdById": "1ec3738f-453f-4ecb-8b90-190f15b0feba",
+      "createdAt": "2026-11-30T10:23:12.555Z",
+      "updatedAt": "2026-11-30T10:23:12.555Z",
+      "workflowStarted": true
+    }
+  ],
+  "failed": [
+    {
+      "id": "0195671b-e79e-478e-afc4-782370e7a857",
+      "name": "Outage 1",
+      "description": "Customers browse a catalog, place orders, cancel them before shipping and pay invoices.",
+      "goal": "Build an online shop where customers order, cancel and pay",
+      "status": "failed",
+      "budget": null,
+      "costAccrued": 0,
+      "createdById": "1ec3738f-453f-4ecb-8b90-190f15b0feba",
+      "createdAt": "2026-11-30T10:24:48.306Z",
+      "updatedAt": "2026-11-30T10:24:48.306Z",
+      "workflowStarted": true
+    },
+    {
+      "id": "abd3b0f0-a66c-48bd-a937-12c2ee9f7341",
+      "name": "Outage 2",
+      "description": "Customers browse a catalog, place orders, cancel them before shipping and pay invoices.",
+      "goal": "Build an online shop where customers order, cancel and pay",
+      "status": "failed",
+      "budget": null,
+      "costAccrued": 0,
+      "createdById": "1ec3738f-453f-4ecb-8b90-190f15b0feba",
+      "createdAt": "2026-11-30T10:26:06.682Z",
+      "updatedAt": "2026-11-30T10:26:06.682Z",
+      "workflowStarted": true
+    },
+    {
+      "id": "6c00d6a5-ae52-4515-97ea-31835be2b6aa",
+      "name": "Outage 3",
+      "description": "Customers browse a catalog, place orders, cancel them before shipping and pay invoices.",
+      "goal": "Build an online shop where customers order, cancel and pay",
+      "status": "failed",
+      "budget": null,
+      "costAccrued": 0,
+      "createdById": "1ec3738f-453f-4ecb-8b90-190f15b0feba",
+      "createdAt": "2026-11-30T10:27:31.751Z",
+      "updatedAt": "2026-11-30T10:27:31.751Z",
+      "workflowStarted": true
+    }
+  ]
+}

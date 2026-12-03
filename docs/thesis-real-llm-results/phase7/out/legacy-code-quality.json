@@ -1,0 +1,268 @@
+{
+  "score": 99,
+  "files": [
+    {
+      "path": "src/application/services/AccountantService.ts",
+      "score": 95,
+      "loc": 16,
+      "maxComplexity": 2,
+      "maintainabilityIndex": 55.3,
+      "findings": [
+        {
+          "kind": "traceability",
+          "rule": "use-case-reference",
+          "line": 1,
+          "message": "application service without a // UC-xxx reference"
+        }
+      ]
+    },
+    {
+      "path": "src/application/services/OrderService.ts",
+      "score": 95,
+      "loc": 16,
+      "maxComplexity": 2,
+      "maintainabilityIndex": 55.3,
+      "findings": [
+        {
+          "kind": "traceability",
+          "rule": "use-case-reference",
+          "line": 1,
+          "message": "application service without a // UC-xxx reference"
+        }
+      ]
+    },
+    {
+      "path": "src/application/services/OverdueInvoiceRegistryService.ts",
+      "score": 95,
+      "loc": 16,
+      "maxComplexity": 2,
+      "maintainabilityIndex": 55.3,
+      "findings": [
+        {
+          "kind": "traceability",
+          "rule": "use-case-reference",
+          "line": 1,
+          "message": "application service without a // UC-xxx reference"
+        }
+      ]
+    },
+    {
+      "path": "src/application/services/PaymentService.ts",
+      "score": 95,
+      "loc": 16,
+      "maxComplexity": 2,
+      "maintainabilityIndex": 55.3,
+      "findings": [
+        {
+          "kind": "traceability",
+          "rule": "use-case-reference",
+          "line": 1,
+          "message": "application service without a // UC-xxx reference"
+        }
+      ]
+    },
+    {
+      "path": "src/application/services/InvoiceService.ts",
+      "score": 100,
+      "loc": 41,
+      "maxComplexity": 2,
+      "maintainabilityIndex": 45.7,
+      "findings": []
+    },
+    {
+      "path": "src/composition-root.ts",
+      "score": 100,
+      "loc": 38,
+      "maxComplexity": 1,
+      "maintainabilityIndex": 43.3,
+      "findings": []
+    },
+    {
+      "path": "src/domain/entities/Accountant.ts",
+      "score": 100,
+      "loc": 29,
+      "maxComplexity": 1,
+      "maintainabilityIndex": 48.3,
+      "findings": []
+    },
+    {
+      "path": "src/domain/entities/Invoice.ts",
+      "score": 100,
+      "loc": 53,
+      "maxComplexity": 3,
+      "maintainabilityIndex": 37.2,
+      "findings": []
+    },
+    {
+      "path": "src/domain/entities/Order.ts",
+      "score": 100,
+      "loc": 15,
+      "maxComplexity": 1,
+      "maintainabilityIndex": 56.8,
+      "findings": []
+    },
+    {
+      "path": "src/domain/entities/OverdueInvoiceRegistry.ts",
+      "score": 100,
+      "loc": 10,
+      "maxComplexity": 1,
+      "maintainabilityIndex": 60.3,
+      "findings": []
+    },
+    {
+      "path": "src/domain/entities/Payment.ts",
+      "score": 100,
+      "loc": 8,
+      "maxComplexity": 1,
+      "maintainabilityIndex": 64.9,
+      "findings": []
+    },
+    {
+      "path": "src/domain/repositories/IAccountantRepository.ts",
+      "score": 100,
+      "loc": 7,
+      "maxComplexity": 0,
+      "maintainabilityIndex": 64.2,
+      "findings": []
+    },
+    {
+      "path": "src/domain/repositories/IInvoiceRepository.ts",
+      "score": 100,
+      "loc": 7,
+      "maxComplexity": 0,
+      "maintainabilityIndex": 64.2,
+      "findings": []
+    },
+    {
+      "path": "src/domain/repositories/IOrderRepository.ts",
+      "score": 100,
+      "loc": 7,
+      "maxComplexity": 0,
+      "maintainabilityIndex": 64.2,
+      "findings": []
+    },
+    {
+      "path": "src/domain/repositories/IOverdueInvoiceRegistryRepository.ts",
+      "score": 100,
+      "loc": 7,
+      "maxComplexity": 0,
+      "maintainabilityIndex": 64.2,
+      "findings": []
+    },
+    {
+      "path": "src/domain/repositories/IPaymentRepository.ts",
+      "score": 100,
+      "loc": 7,
+      "maxComplexity": 0,
+      "maintainabilityIndex": 64.2,
+      "findings": []
+    },
+    {
+      "path": "src/domain/value-objects/InvoiceStatus.ts",
+      "score": 100,
+      "loc": 15,
+      "maxComplexity": 1,
+      "maintainabilityIndex": 56.2,
+      "findings": []
+    },
+    {
+      "path": "src/domain/value-objects/Money.ts",
+      "score": 100,
+      "loc": 19,
+      "maxComplexity": 2,
+      "maintainabilityIndex": 51.5,
+      "findings": []
+    },
+    {
+      "path": "src/infrastructure/persistence/InMemoryAccountantRepository.ts",
+      "score": 100,
+      "loc": 17,
+      "maxComplexity": 2,
+      "maintainabilityIndex": 52.2,
+      "findings": []
+    },
+    {
+      "path": "src/infrastructure/persistence/InMemoryInvoiceRepository.ts",
+      "score": 100,
+      "loc": 17,
+      "maxComplexity": 2,
+      "maintainabilityIndex": 52.2,
+      "findings": []
+    },
+    {
+      "path": "src/infrastructure/persistence/InMemoryOrderRepository.ts",
+      "score": 100,
+      "loc": 17,
+      "maxComplexity": 2,
+      "maintainabilityIndex": 52.2,
+      "findings": []
+    },
+    {
+      "path": "src/infrastructure/persistence/InMemoryOverdueInvoiceRegistryRepository.ts",
+      "score": 100,
+      "loc": 17,
+      "maxComplexity": 2,
+      "maintainabilityIndex": 52.2,
+      "findings": []
+    },
+    {
+      "path": "src/infrastructure/persistence/InMemoryPaymentRepository.ts",
+      "score": 100,
+      "loc": 17,
+      "maxComplexity": 2,
+      "maintainabilityIndex": 52.2,
+      "findings": []
+    },
+    {
+      "path": "src/presentation/controllers/AccountantController.ts",
+      "score": 100,
+      "loc": 8,
+      "maxComplexity": 1,
+      "maintainabilityIndex": 66.5,
+      "findings": []
+    },
+    {
+      "path": "src/presentation/controllers/InvoiceController.ts",
+      "score": 100,
+      "loc": 33,
+      "maxComplexity": 1,
+      "maintainabilityIndex": 46,
+      "findings": []
+    },
+    {
+      "path": "src/presentation/controllers/OrderController.ts",
+      "score": 100,
+      "loc": 8,
+      "maxComplexity": 1,
+      "maintainabilityIndex": 66.5,
+      "findings": []
+    },
+    {
+      "path": "src/presentation/controllers/OverdueInvoiceRegistryController.ts",
+      "score": 100,
+      "loc": 8,
+      "maxComplexity": 1,
+      "maintainabilityIndex": 66.5,
+      "findings": []
+    },
+    {
+      "path": "src/presentation/controllers/PaymentController.ts",
+      "score": 100,
+      "loc": 8,
+      "maxComplexity": 1,
+      "maintainabilityIndex": 66.5,
+      "findings": []
+    }
+  ],
+  "totals": {
+    "syntax": 0,
+    "complexity": 0,
+    "maintainability": 0,
+    "security": 0,
+    "layering": 0,
+    "traceability": 4
+  },
+  "predictedQaVerdict": "pass",
+  "reasons": [],
+  "threshold": 70
+}
